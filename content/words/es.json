@@ -1,0 +1,809 @@
+[
+  {
+    "lemma": "hola",
+    "pos": "intj",
+    "ipa": "/ˈola/",
+    "gender": null,
+    "frequencyRank": 88,
+    "forms": []
+  },
+  {
+    "lemma": "adiós",
+    "pos": "intj",
+    "ipa": "/aˈdjos/",
+    "gender": null,
+    "frequencyRank": 297,
+    "forms": []
+  },
+  {
+    "lemma": "gracias",
+    "pos": "intj",
+    "ipa": "/ˈɡɾaθjas/ [ˈɡɾa.θjas]",
+    "gender": null,
+    "frequencyRank": 70,
+    "forms": []
+  },
+  {
+    "lemma": "por favor",
+    "pos": "intj",
+    "ipa": "/poɾ faˈboɾ/",
+    "gender": null,
+    "frequencyRank": null,
+    "forms": []
+  },
+  {
+    "lemma": "buenos días",
+    "pos": "intj",
+    "ipa": "/ˌbwenos ˈdias/",
+    "gender": null,
+    "frequencyRank": null,
+    "forms": []
+  },
+  {
+    "lemma": "buenas noches",
+    "pos": "intj",
+    "ipa": "/ˌbwenas ˈnot͡ʃes/",
+    "gender": null,
+    "frequencyRank": null,
+    "forms": []
+  },
+  {
+    "lemma": "sí",
+    "pos": "particle",
+    "ipa": "/ˈsi/",
+    "gender": null,
+    "frequencyRank": 24,
+    "forms": []
+  },
+  {
+    "lemma": "no",
+    "pos": "adv",
+    "ipa": "/ˈno/",
+    "gender": null,
+    "frequencyRank": 3,
+    "forms": []
+  },
+  {
+    "lemma": "yo",
+    "pos": "pron",
+    "ipa": "/ˈʝo/",
+    "gender": null,
+    "frequencyRank": 30,
+    "forms": []
+  },
+  {
+    "lemma": "tú",
+    "pos": "pron",
+    "ipa": "/ˈtu/",
+    "gender": null,
+    "frequencyRank": 56,
+    "forms": []
+  },
+  {
+    "lemma": "ser",
+    "pos": "verb",
+    "ipa": "/ˈseɾ/",
+    "gender": null,
+    "frequencyRank": 63,
+    "forms": [
+      { "form": "soy", "tags": "first-person indicative present singular" },
+      { "form": "eres", "tags": "indicative present second-person singular" },
+      { "form": "es", "tags": "indicative present singular third-person" },
+      { "form": "somos", "tags": "first-person indicative plural present" },
+      { "form": "sois", "tags": "indicative plural present second-person" },
+      { "form": "son", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "quién",
+    "pos": "pron",
+    "ipa": "/ˈkjen/",
+    "gender": null,
+    "frequencyRank": 93,
+    "forms": []
+  },
+  {
+    "lemma": "nombre",
+    "pos": "noun",
+    "ipa": "/ˈnombɾe/",
+    "gender": "m",
+    "frequencyRank": 216,
+    "forms": [{ "form": "nombres", "tags": "plural" }]
+  },
+  {
+    "lemma": "amigo",
+    "pos": "noun",
+    "ipa": "/aˈmiɡo/",
+    "gender": "m",
+    "frequencyRank": 192,
+    "forms": [
+      { "form": "amigos", "tags": "plural" },
+      { "form": "amiga", "tags": "feminine" },
+      { "form": "amigas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "estudiante",
+    "pos": "noun",
+    "ipa": "/estuˈdjante/",
+    "gender": null,
+    "frequencyRank": 2250,
+    "forms": [{ "form": "estudiantes", "tags": "plural" }]
+  },
+  {
+    "lemma": "él",
+    "pos": "pron",
+    "ipa": "/ˈel/",
+    "gender": null,
+    "frequencyRank": 52,
+    "forms": []
+  },
+  {
+    "lemma": "ella",
+    "pos": "pron",
+    "ipa": "/ˈeʝa/",
+    "gender": null,
+    "frequencyRank": 66,
+    "forms": []
+  },
+  {
+    "lemma": "hombre",
+    "pos": "noun",
+    "ipa": "/ˈombɾe/",
+    "gender": "m",
+    "frequencyRank": 121,
+    "forms": [{ "form": "hombres", "tags": "plural" }]
+  },
+  {
+    "lemma": "mujer",
+    "pos": "noun",
+    "ipa": "/muˈxeɾ/",
+    "gender": "f",
+    "frequencyRank": 195,
+    "forms": [{ "form": "mujeres", "tags": "plural" }]
+  },
+  {
+    "lemma": "niño",
+    "pos": "noun",
+    "ipa": "/ˈniɲo/",
+    "gender": "m",
+    "frequencyRank": 375,
+    "forms": [
+      { "form": "niños", "tags": "plural" },
+      { "form": "niña", "tags": "feminine" },
+      { "form": "niñas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "niña",
+    "pos": "noun",
+    "ipa": "/ˈniɲa/",
+    "gender": "f",
+    "frequencyRank": 592,
+    "forms": [
+      { "form": "niñas", "tags": "plural" },
+      { "form": "niño", "tags": "masculine" },
+      { "form": "niños", "tags": "masculine plural" }
+    ]
+  },
+  {
+    "lemma": "persona",
+    "pos": "noun",
+    "ipa": "/peɾˈsona/",
+    "gender": "f",
+    "frequencyRank": 310,
+    "forms": [{ "form": "personas", "tags": "plural" }]
+  },
+  {
+    "lemma": "estar",
+    "pos": "verb",
+    "ipa": "/esˈtaɾ/",
+    "gender": null,
+    "frequencyRank": 131,
+    "forms": [
+      { "form": "estoy", "tags": "first-person indicative present singular" },
+      { "form": "estás", "tags": "indicative present second-person singular" },
+      { "form": "está", "tags": "indicative present singular third-person" },
+      { "form": "estamos", "tags": "first-person indicative plural present" },
+      { "form": "estáis", "tags": "indicative plural present second-person" },
+      { "form": "están", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "cómo",
+    "pos": "adv",
+    "ipa": "/ˈkomo/",
+    "gender": null,
+    "frequencyRank": 59,
+    "forms": []
+  },
+  {
+    "lemma": "bien",
+    "pos": "adv",
+    "ipa": "/ˈbjen/",
+    "gender": null,
+    "frequencyRank": 26,
+    "forms": []
+  },
+  {
+    "lemma": "mal",
+    "pos": "adv",
+    "ipa": "/ˈmal/",
+    "gender": null,
+    "frequencyRank": 219,
+    "forms": []
+  },
+  {
+    "lemma": "muy",
+    "pos": "adv",
+    "ipa": "/ˈmwi/",
+    "gender": null,
+    "frequencyRank": 43,
+    "forms": []
+  },
+  {
+    "lemma": "cansado",
+    "pos": "adj",
+    "ipa": "/kanˈsado/",
+    "gender": null,
+    "frequencyRank": 1469,
+    "forms": [
+      { "form": "cansada", "tags": "feminine" },
+      { "form": "cansados", "tags": "masculine plural" },
+      { "form": "cansadas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "feliz",
+    "pos": "adj",
+    "ipa": "/feˈliθ/",
+    "gender": null,
+    "frequencyRank": 338,
+    "forms": [{ "form": "felices", "tags": "feminine masculine plural" }]
+  },
+  {
+    "lemma": "comer",
+    "pos": "verb",
+    "ipa": "/koˈmeɾ/",
+    "gender": null,
+    "frequencyRank": 488,
+    "forms": [
+      { "form": "como", "tags": "first-person indicative present singular" },
+      { "form": "comes", "tags": "indicative present second-person singular" },
+      { "form": "come", "tags": "indicative present singular third-person" },
+      { "form": "comemos", "tags": "first-person indicative plural present" },
+      { "form": "coméis", "tags": "indicative plural present second-person" },
+      { "form": "comen", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "beber",
+    "pos": "verb",
+    "ipa": "/beˈbeɾ/",
+    "gender": null,
+    "frequencyRank": 1053,
+    "forms": [
+      { "form": "bebo", "tags": "first-person indicative present singular" },
+      { "form": "bebes", "tags": "indicative present second-person singular" },
+      { "form": "bebe", "tags": "indicative present singular third-person" },
+      { "form": "bebemos", "tags": "first-person indicative plural present" },
+      { "form": "bebéis", "tags": "indicative plural present second-person" },
+      { "form": "beben", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "pan",
+    "pos": "noun",
+    "ipa": "/ˈpan/",
+    "gender": "m",
+    "frequencyRank": 1549,
+    "forms": [{ "form": "panes", "tags": "plural" }]
+  },
+  {
+    "lemma": "agua",
+    "pos": "noun",
+    "ipa": "/ˈaɡwa/",
+    "gender": "f",
+    "frequencyRank": 358,
+    "forms": [{ "form": "aguas", "tags": "plural" }]
+  },
+  {
+    "lemma": "leche",
+    "pos": "noun",
+    "ipa": "/ˈlet͡ʃe/",
+    "gender": "f",
+    "frequencyRank": 1495,
+    "forms": [{ "form": "leches", "tags": "plural" }]
+  },
+  {
+    "lemma": "café",
+    "pos": "noun",
+    "ipa": "/kaˈfe/",
+    "gender": "m",
+    "frequencyRank": 617,
+    "forms": [{ "form": "cafés", "tags": "plural" }]
+  },
+  {
+    "lemma": "té",
+    "pos": "noun",
+    "ipa": "/ˈte/",
+    "gender": "m",
+    "frequencyRank": 1127,
+    "forms": [{ "form": "tés", "tags": "plural" }]
+  },
+  {
+    "lemma": "manzana",
+    "pos": "noun",
+    "ipa": "/manˈθana/",
+    "gender": "f",
+    "frequencyRank": 3475,
+    "forms": [{ "form": "manzanas", "tags": "plural" }]
+  },
+  {
+    "lemma": "naranja",
+    "pos": "noun",
+    "ipa": "/naˈɾanxa/",
+    "gender": "f",
+    "frequencyRank": 4068,
+    "forms": [{ "form": "naranjas", "tags": "plural" }]
+  },
+  {
+    "lemma": "fruta",
+    "pos": "noun",
+    "ipa": "/ˈfɾuta/",
+    "gender": "f",
+    "frequencyRank": 4693,
+    "forms": [{ "form": "frutas", "tags": "plural" }]
+  },
+  {
+    "lemma": "queso",
+    "pos": "noun",
+    "ipa": "/ˈkeso/",
+    "gender": "m",
+    "frequencyRank": 2030,
+    "forms": [{ "form": "quesos", "tags": "plural" }]
+  },
+  {
+    "lemma": "huevo",
+    "pos": "noun",
+    "ipa": "/ˈw̝ebo/",
+    "gender": "m",
+    "frequencyRank": 3193,
+    "forms": [{ "form": "huevos", "tags": "plural" }]
+  },
+  {
+    "lemma": "carne",
+    "pos": "noun",
+    "ipa": "/ˈkaɾne/",
+    "gender": "f",
+    "frequencyRank": 1032,
+    "forms": [{ "form": "carnes", "tags": "plural" }]
+  },
+  {
+    "lemma": "pescado",
+    "pos": "noun",
+    "ipa": "/pesˈkado/",
+    "gender": "m",
+    "frequencyRank": 2464,
+    "forms": [{ "form": "pescados", "tags": "plural" }]
+  },
+  {
+    "lemma": "querer",
+    "pos": "verb",
+    "ipa": "/keˈɾeɾ/",
+    "gender": null,
+    "frequencyRank": 1557,
+    "forms": [
+      { "form": "quiero", "tags": "first-person indicative present singular" },
+      {
+        "form": "quieres",
+        "tags": "indicative present second-person singular"
+      },
+      { "form": "quiere", "tags": "indicative present singular third-person" },
+      { "form": "queremos", "tags": "first-person indicative plural present" },
+      { "form": "queréis", "tags": "indicative plural present second-person" },
+      { "form": "quieren", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "gustar",
+    "pos": "verb",
+    "ipa": "/ɡusˈtaɾ/",
+    "gender": null,
+    "frequencyRank": 4220,
+    "forms": [
+      { "form": "gusto", "tags": "first-person indicative present singular" },
+      { "form": "gustas", "tags": "indicative present second-person singular" },
+      { "form": "gusta", "tags": "indicative present singular third-person" },
+      { "form": "gustamos", "tags": "first-person indicative plural present" },
+      { "form": "gustáis", "tags": "indicative plural present second-person" },
+      { "form": "gustan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "tener",
+    "pos": "verb",
+    "ipa": "/teˈneɾ/",
+    "gender": null,
+    "frequencyRank": 169,
+    "forms": [
+      { "form": "tengo", "tags": "first-person indicative present singular" },
+      { "form": "tienes", "tags": "indicative present second-person singular" },
+      { "form": "tiene", "tags": "indicative present singular third-person" },
+      { "form": "tenemos", "tags": "first-person indicative plural present" },
+      { "form": "tenéis", "tags": "indicative plural present second-person" },
+      { "form": "tienen", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "hambre",
+    "pos": "noun",
+    "ipa": "/ˈambɾe/",
+    "gender": "f",
+    "frequencyRank": 826,
+    "forms": [{ "form": "hambres", "tags": "plural" }]
+  },
+  {
+    "lemma": "sed",
+    "pos": "noun",
+    "ipa": "/ˈsed/",
+    "gender": "f",
+    "frequencyRank": 3476,
+    "forms": []
+  },
+  {
+    "lemma": "con",
+    "pos": "prep",
+    "ipa": "/kon/",
+    "gender": null,
+    "frequencyRank": 19,
+    "forms": []
+  },
+  {
+    "lemma": "o",
+    "pos": "conj",
+    "ipa": "/o/",
+    "gender": null,
+    "frequencyRank": 61,
+    "forms": []
+  },
+  {
+    "lemma": "restaurante",
+    "pos": "noun",
+    "ipa": "/restauˈɾante/",
+    "gender": "m",
+    "frequencyRank": 1488,
+    "forms": [{ "form": "restaurantes", "tags": "plural" }]
+  },
+  {
+    "lemma": "mesa",
+    "pos": "noun",
+    "ipa": "/ˈmesa/",
+    "gender": "f",
+    "frequencyRank": 828,
+    "forms": [{ "form": "mesas", "tags": "plural" }]
+  },
+  {
+    "lemma": "cuenta",
+    "pos": "noun",
+    "ipa": "/ˈkwenta/",
+    "gender": "f",
+    "frequencyRank": 262,
+    "forms": [{ "form": "cuentas", "tags": "plural" }]
+  },
+  {
+    "lemma": "cena",
+    "pos": "noun",
+    "ipa": "/ˈθena/",
+    "gender": "f",
+    "frequencyRank": 797,
+    "forms": [{ "form": "cenas", "tags": "plural" }]
+  },
+  {
+    "lemma": "desayuno",
+    "pos": "noun",
+    "ipa": "/desaˈʝuno/",
+    "gender": "m",
+    "frequencyRank": 1953,
+    "forms": [{ "form": "desayunos", "tags": "plural" }]
+  },
+  {
+    "lemma": "bueno",
+    "pos": "adj",
+    "ipa": "/ˈbweno/",
+    "gender": null,
+    "frequencyRank": 50,
+    "forms": [
+      { "form": "buen", "tags": "masculine singular" },
+      { "form": "buena", "tags": "feminine" },
+      { "form": "buenos", "tags": "masculine plural" },
+      { "form": "buenas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "caliente",
+    "pos": "adj",
+    "ipa": "/kaˈljente/",
+    "gender": null,
+    "frequencyRank": 1098,
+    "forms": [{ "form": "calientes", "tags": "feminine masculine plural" }]
+  },
+  {
+    "lemma": "familia",
+    "pos": "noun",
+    "ipa": "/faˈmilja/",
+    "gender": "f",
+    "frequencyRank": 254,
+    "forms": [{ "form": "familias", "tags": "plural" }]
+  },
+  {
+    "lemma": "madre",
+    "pos": "noun",
+    "ipa": "/ˈmadɾe/",
+    "gender": "f",
+    "frequencyRank": 175,
+    "forms": [
+      { "form": "madres", "tags": "plural" },
+      { "form": "padre", "tags": "masculine" },
+      { "form": "padres", "tags": "masculine plural" }
+    ]
+  },
+  {
+    "lemma": "padre",
+    "pos": "noun",
+    "ipa": "/ˈpadɾe/",
+    "gender": "m",
+    "frequencyRank": 147,
+    "forms": [
+      { "form": "padres", "tags": "plural" },
+      { "form": "madre", "tags": "feminine" },
+      { "form": "madres", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "hermano",
+    "pos": "noun",
+    "ipa": "/eɾˈmano/",
+    "gender": "m",
+    "frequencyRank": 271,
+    "forms": [
+      { "form": "hermanos", "tags": "plural" },
+      { "form": "hermana", "tags": "feminine" },
+      { "form": "hermanas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "hermana",
+    "pos": "noun",
+    "ipa": "/eɾˈmana/",
+    "gender": "f",
+    "frequencyRank": 457,
+    "forms": [
+      { "form": "hermanas", "tags": "plural" },
+      { "form": "hermano", "tags": "masculine" },
+      { "form": "hermanos", "tags": "masculine plural" }
+    ]
+  },
+  {
+    "lemma": "hijo",
+    "pos": "noun",
+    "ipa": "/ˈixo/",
+    "gender": "m",
+    "frequencyRank": 188,
+    "forms": [
+      { "form": "hijos", "tags": "plural" },
+      { "form": "hija", "tags": "feminine" },
+      { "form": "hijas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "hija",
+    "pos": "noun",
+    "ipa": "/ˈixa/",
+    "gender": "f",
+    "frequencyRank": 340,
+    "forms": [
+      { "form": "hijas", "tags": "plural" },
+      { "form": "hijo", "tags": "masculine" },
+      { "form": "hijos", "tags": "masculine plural" }
+    ]
+  },
+  {
+    "lemma": "casa",
+    "pos": "noun",
+    "ipa": "/ˈkasa/",
+    "gender": "f",
+    "frequencyRank": 91,
+    "forms": [{ "form": "casas", "tags": "plural" }]
+  },
+  {
+    "lemma": "puerta",
+    "pos": "noun",
+    "ipa": "/ˈpweɾta/",
+    "gender": "f",
+    "frequencyRank": 321,
+    "forms": [{ "form": "puertas", "tags": "plural" }]
+  },
+  {
+    "lemma": "ventana",
+    "pos": "noun",
+    "ipa": "/benˈtana/",
+    "gender": "f",
+    "frequencyRank": 1140,
+    "forms": [{ "form": "ventanas", "tags": "plural" }]
+  },
+  {
+    "lemma": "cocina",
+    "pos": "noun",
+    "ipa": "/koˈθina/",
+    "gender": "f",
+    "frequencyRank": 1017,
+    "forms": [{ "form": "cocinas", "tags": "plural" }]
+  },
+  {
+    "lemma": "cama",
+    "pos": "noun",
+    "ipa": "/ˈkama/",
+    "gender": "f",
+    "frequencyRank": 540,
+    "forms": [{ "form": "camas", "tags": "plural" }]
+  },
+  {
+    "lemma": "habitación",
+    "pos": "noun",
+    "ipa": "/abitaˈθjon/",
+    "gender": "f",
+    "frequencyRank": 496,
+    "forms": [{ "form": "habitaciones", "tags": "plural" }]
+  },
+  {
+    "lemma": "silla",
+    "pos": "noun",
+    "ipa": "/ˈsiʝa/",
+    "gender": "f",
+    "frequencyRank": 1579,
+    "forms": [{ "form": "sillas", "tags": "plural" }]
+  },
+  {
+    "lemma": "dónde",
+    "pos": "adv",
+    "ipa": "/ˈdonde/",
+    "gender": null,
+    "frequencyRank": 99,
+    "forms": []
+  },
+  {
+    "lemma": "aquí",
+    "pos": "adv",
+    "ipa": "/aˈki/",
+    "gender": null,
+    "frequencyRank": 33,
+    "forms": []
+  },
+  {
+    "lemma": "en",
+    "pos": "prep",
+    "ipa": "/en/",
+    "gender": null,
+    "frequencyRank": 9,
+    "forms": []
+  },
+  {
+    "lemma": "haber",
+    "pos": "verb",
+    "ipa": "/aˈbeɾ/",
+    "gender": null,
+    "frequencyRank": 210,
+    "forms": [
+      { "form": "he", "tags": "first-person indicative present singular" },
+      { "form": "has", "tags": "indicative present second-person singular" },
+      { "form": "ha", "tags": "indicative present singular third-person" },
+      { "form": "hay", "tags": "indicative present singular third-person" },
+      { "form": "hemos", "tags": "first-person indicative plural present" },
+      { "form": "habéis", "tags": "indicative plural present second-person" },
+      { "form": "han", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "vivir",
+    "pos": "verb",
+    "ipa": "/biˈbiɾ/",
+    "gender": null,
+    "frequencyRank": 454,
+    "forms": [
+      { "form": "vivo", "tags": "first-person indicative present singular" },
+      { "form": "vives", "tags": "indicative present second-person singular" },
+      { "form": "vive", "tags": "indicative present singular third-person" },
+      { "form": "vivimos", "tags": "first-person indicative plural present" },
+      { "form": "vivís", "tags": "indicative plural present second-person" },
+      { "form": "viven", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "grande",
+    "pos": "adj",
+    "ipa": "/ˈɡɾande/",
+    "gender": null,
+    "frequencyRank": 398,
+    "forms": [
+      { "form": "gran", "tags": "masculine singular" },
+      { "form": "grandes", "tags": "feminine masculine plural" }
+    ]
+  },
+  {
+    "lemma": "pequeño",
+    "pos": "adj",
+    "ipa": "/peˈkeɲo/",
+    "gender": null,
+    "frequencyRank": 414,
+    "forms": [
+      { "form": "pequeña", "tags": "feminine" },
+      { "form": "pequeños", "tags": "masculine plural" },
+      { "form": "pequeñas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "perro",
+    "pos": "noun",
+    "ipa": "/ˈpero/",
+    "gender": "m",
+    "frequencyRank": 622,
+    "forms": [
+      { "form": "perros", "tags": "plural" },
+      { "form": "perra", "tags": "feminine" },
+      { "form": "perras", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "gato",
+    "pos": "noun",
+    "ipa": "/ˈɡato/",
+    "gender": "m",
+    "frequencyRank": 1531,
+    "forms": [
+      { "form": "gatos", "tags": "plural" },
+      { "form": "gata", "tags": "feminine" },
+      { "form": "gatas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "uno",
+    "pos": "num",
+    "ipa": "/ˈuno/",
+    "gender": null,
+    "frequencyRank": 135,
+    "forms": []
+  },
+  {
+    "lemma": "dos",
+    "pos": "num",
+    "ipa": "/ˈdos/",
+    "gender": null,
+    "frequencyRank": 96,
+    "forms": []
+  },
+  {
+    "lemma": "tres",
+    "pos": "num",
+    "ipa": "/ˈtɾes/",
+    "gender": null,
+    "frequencyRank": 202,
+    "forms": []
+  },
+  {
+    "lemma": "cuatro",
+    "pos": "num",
+    "ipa": "/ˈkwatɾo/",
+    "gender": null,
+    "frequencyRank": 411,
+    "forms": []
+  },
+  {
+    "lemma": "cinco",
+    "pos": "num",
+    "ipa": "/ˈθinko/",
+    "gender": null,
+    "frequencyRank": 374,
+    "forms": []
+  }
+]

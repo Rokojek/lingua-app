@@ -1,0 +1,659 @@
+[
+  {
+    "id": "hr-1-1-1",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "text": "Dobar dan, molim kavu.",
+    "pl": "Dzień dobry, poproszę kawę.",
+    "en": "Good day, a coffee, please.",
+    "accept": ["Dobar dan, kavu, molim."]
+  },
+  {
+    "id": "hr-1-1-2",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "text": "Da, hvala.",
+    "pl": "Tak, dziękuję.",
+    "en": "Yes, thank you."
+  },
+  {
+    "id": "hr-1-1-3",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "text": "Ne, hvala.",
+    "pl": "Nie, dziękuję.",
+    "en": "No, thank you."
+  },
+  {
+    "id": "hr-1-1-4",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "text": "Hvala i doviđenja!",
+    "pl": "Dziękuję i do widzenia!",
+    "en": "Thank you and goodbye!"
+  },
+  {
+    "id": "hr-1-1-5",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "text": "Hvala i laku noć!",
+    "pl": "Dziękuję i dobranoc!",
+    "en": "Thank you and good night!"
+  },
+  {
+    "id": "hr-1-2-1",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "text": "Kako se zoveš?",
+    "pl": "Jak masz na imię?",
+    "en": "What is your name?",
+    "accept": ["Kako se ti zoveš?", "Kako ti je ime?", "Koje je tvoje ime?"],
+    "acceptEn": ["Kako se zovete?"]
+  },
+  {
+    "id": "hr-1-2-2",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "text": "Zovem se Ana.",
+    "pl": "Mam na imię Ana.",
+    "en": "My name is Ana.",
+    "accept": ["Ja se zovem Ana.", "Moje ime je Ana.", "Ime mi je Ana."]
+  },
+  {
+    "id": "hr-1-2-3",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "text": "Tko je to?",
+    "pl": "Kto to jest?",
+    "en": "Who is it?",
+    "accept": ["Tko je ovo?"]
+  },
+  {
+    "id": "hr-1-2-4",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "text": "Ja sam student, a ti?",
+    "pl": "Jestem studentem, a ty?",
+    "en": "I am a student, and you?",
+    "accept": ["Student sam, a ti?"],
+    "acceptEn": ["Ja sam studentica, a ti?", "Studentica sam, a ti?"]
+  },
+  {
+    "id": "hr-1-2-5",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "text": "To je moj prijatelj.",
+    "pl": "To jest mój przyjaciel.",
+    "en": "This is my friend.",
+    "accept": ["Ovo je moj prijatelj."],
+    "acceptEn": ["To je moja prijateljica.", "Ovo je moja prijateljica."]
+  },
+  {
+    "id": "hr-1-2-6",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "text": "Ti si moj prijatelj.",
+    "pl": "Jesteś moim przyjacielem.",
+    "en": "You are my friend.",
+    "accept": ["Moj si prijatelj."],
+    "acceptEn": ["Ti si moja prijateljica."]
+  },
+  {
+    "id": "hr-1-3-1",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "text": "Tko je ona?",
+    "pl": "Kim ona jest?",
+    "en": "Who is she?"
+  },
+  {
+    "id": "hr-1-3-2",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "text": "On je moj prijatelj.",
+    "pl": "On jest moim przyjacielem.",
+    "en": "He is my friend."
+  },
+  {
+    "id": "hr-1-3-3",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "text": "Taj muškarac je student.",
+    "pl": "Ten mężczyzna jest studentem.",
+    "en": "That man is a student.",
+    "accept": [
+      "Ovaj muškarac je student.",
+      "Taj je muškarac student.",
+      "Ovaj je muškarac student."
+    ]
+  },
+  {
+    "id": "hr-1-3-4",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "text": "Ta žena se zove Ana.",
+    "pl": "Ta kobieta ma na imię Ana.",
+    "en": "That woman is called Ana.",
+    "accept": ["Ova žena se zove Ana.", "Ta se žena zove Ana.", "Ova se žena zove Ana."]
+  },
+  {
+    "id": "hr-1-3-5",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "text": "Dječak se zove Ivan.",
+    "pl": "Chłopiec ma na imię Ivan.",
+    "en": "The boy is called Ivan.",
+    "accept": ["Ime dječaka je Ivan."]
+  },
+  {
+    "id": "hr-1-3-6",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "text": "On je dobar čovjek.",
+    "pl": "On jest dobrym człowiekiem.",
+    "en": "He is a good man.",
+    "accept": ["Dobar je čovjek."],
+    "acceptEn": ["On je dobar muškarac."]
+  },
+  {
+    "id": "hr-1-3-7",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "text": "To je djevojčica, a ne dječak.",
+    "pl": "To jest dziewczynka, a nie chłopiec.",
+    "en": "It is a girl, not a boy.",
+    "accept": ["To je djevojčica, ne dječak.", "Ovo je djevojčica, a ne dječak."]
+  },
+  {
+    "id": "hr-1-4-1",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "text": "Kako si danas?",
+    "pl": "Jak się dzisiaj masz?",
+    "en": "How are you today?",
+    "accept": ["Kako si ti danas?"],
+    "acceptEn": ["Kako ste danas?"]
+  },
+  {
+    "id": "hr-1-4-2",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "text": "Dobro sam, hvala.",
+    "pl": "Dobrze, dziękuję.",
+    "en": "I am well, thank you.",
+    "accept": ["Ja sam dobro, hvala.", "Dobro, hvala."]
+  },
+  {
+    "id": "hr-1-4-3",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "text": "Danas sam vrlo umoran.",
+    "pl": "Dzisiaj jestem bardzo zmęczony.",
+    "en": "Today I am very tired.",
+    "accept": [
+      "Vrlo sam umoran danas.",
+      "Danas sam jako umoran.",
+      "Ja sam danas vrlo umoran.",
+      "Jako sam umoran danas."
+    ],
+    "acceptEn": ["Danas sam vrlo umorna.", "Danas sam jako umorna."]
+  },
+  {
+    "id": "hr-1-4-4",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "text": "On nije sretan.",
+    "pl": "On nie jest szczęśliwy.",
+    "en": "He is not happy."
+  },
+  {
+    "id": "hr-1-4-5",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "text": "Jesi li sretan?",
+    "pl": "Jesteś szczęśliwy?",
+    "en": "Are you happy?",
+    "accept": ["Jesi li ti sretan?", "Jesi sretan?"],
+    "acceptEn": ["Jesi li sretna?", "Jeste li sretni?"]
+  },
+  {
+    "id": "hr-1-4-6",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "text": "Nije loše!",
+    "pl": "Nieźle!",
+    "en": "Not bad!"
+  },
+  {
+    "id": "hr-2-1-1",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "text": "Pijem kavu s mlijekom.",
+    "pl": "Piję kawę z mlekiem.",
+    "en": "I drink coffee with milk.",
+    "accept": ["Ja pijem kavu s mlijekom."]
+  },
+  {
+    "id": "hr-2-1-2",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "text": "Žena jede kruh.",
+    "pl": "Kobieta je chleb.",
+    "en": "The woman is eating bread."
+  },
+  {
+    "id": "hr-2-1-3",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "text": "Dječak pije mlijeko.",
+    "pl": "Chłopiec pije mleko.",
+    "en": "The boy is drinking milk."
+  },
+  {
+    "id": "hr-2-1-4",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "text": "Ne pijem čaj.",
+    "pl": "Nie piję herbaty.",
+    "en": "I do not drink tea.",
+    "accept": ["Ja ne pijem čaj."]
+  },
+  {
+    "id": "hr-2-1-5",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "text": "Piješ li kavu?",
+    "pl": "Pijesz kawę?",
+    "en": "Do you drink coffee?",
+    "accept": ["Ti piješ kavu?", "Piješ kavu?", "Piješ li ti kavu?"],
+    "acceptEn": ["Pijete li kavu?"]
+  },
+  {
+    "id": "hr-2-1-6",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "text": "Vodu, molim.",
+    "pl": "Poproszę wodę.",
+    "en": "Water, please.",
+    "accept": ["Molim vodu."]
+  },
+  {
+    "id": "hr-2-2-1",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "text": "Djevojčica jede jabuku.",
+    "pl": "Dziewczynka je jabłko.",
+    "en": "The girl is eating an apple."
+  },
+  {
+    "id": "hr-2-2-2",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "text": "Jedeš li meso?",
+    "pl": "Jesz mięso?",
+    "en": "Do you eat meat?",
+    "accept": ["Jedeš meso?", "Ti jedeš meso?"],
+    "acceptEn": ["Jedete li meso?"]
+  },
+  {
+    "id": "hr-2-2-3",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "text": "Ne jedem ribu.",
+    "pl": "Nie jem ryb.",
+    "en": "I do not eat fish.",
+    "accept": ["Ja ne jedem ribu.", "Ne jedem ribe."]
+  },
+  {
+    "id": "hr-2-2-4",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "text": "Kruh, sir i jaje, molim.",
+    "pl": "Poproszę chleb, ser i jajko.",
+    "en": "Bread, cheese and an egg, please.",
+    "accept": ["Molim kruh, sir i jaje."]
+  },
+  {
+    "id": "hr-2-2-5",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "text": "Naranča je voće.",
+    "pl": "Pomarańcza to owoc.",
+    "en": "An orange is a fruit."
+  },
+  {
+    "id": "hr-2-2-6",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "text": "Jabuka je dobra.",
+    "pl": "Jabłko jest dobre.",
+    "en": "The apple is good."
+  },
+  {
+    "id": "hr-2-3-1",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "text": "Želim kruh sa sirom.",
+    "pl": "Chcę chleb z serem.",
+    "en": "I want bread with cheese.",
+    "accept": ["Ja želim kruh sa sirom.", "Hoću kruh sa sirom."]
+  },
+  {
+    "id": "hr-2-3-2",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "text": "Želiš li kavu ili čaj?",
+    "pl": "Chcesz kawę czy herbatę?",
+    "en": "Do you want coffee or tea?",
+    "accept": ["Želiš kavu ili čaj?", "Hoćeš li kavu ili čaj?", "Hoćeš kavu ili čaj?"],
+    "acceptEn": ["Želite li kavu ili čaj?"]
+  },
+  {
+    "id": "hr-2-3-3",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "text": "Volim kavu s mlijekom.",
+    "pl": "Lubię kawę z mlekiem.",
+    "en": "I like coffee with milk.",
+    "accept": ["Ja volim kavu s mlijekom."]
+  },
+  {
+    "id": "hr-2-3-4",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "text": "Gladan sam i žedan.",
+    "pl": "Jestem głodny i spragniony.",
+    "en": "I am hungry and thirsty.",
+    "accept": ["Ja sam gladan i žedan.", "Gladan i žedan sam."],
+    "acceptEn": ["Gladna sam i žedna.", "Ja sam gladna i žedna."]
+  },
+  {
+    "id": "hr-2-3-5",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "text": "Nisam gladan.",
+    "pl": "Nie jestem głodny.",
+    "en": "I am not hungry.",
+    "accept": ["Ja nisam gladan."],
+    "acceptEn": ["Nisam gladna.", "Ja nisam gladna."]
+  },
+  {
+    "id": "hr-2-3-6",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "text": "Imate li ribu?",
+    "pl": "Czy mają państwo rybę?",
+    "en": "Do you have fish?",
+    "accept": ["Da li imate ribu?", "Imate ribu?"],
+    "acceptEn": ["Imaš li ribu?"]
+  },
+  {
+    "id": "hr-2-4-1",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "text": "Račun, molim.",
+    "pl": "Poproszę rachunek.",
+    "en": "The bill, please.",
+    "accept": ["Molim račun.", "Molim vas račun.", "Račun, molim vas."]
+  },
+  {
+    "id": "hr-2-4-2",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "text": "Stol za dvoje, molim.",
+    "pl": "Poproszę stolik dla dwojga.",
+    "en": "A table for two, please.",
+    "accept": ["Molim stol za dvoje."],
+    "acceptEn": ["Stol za dva, molim."]
+  },
+  {
+    "id": "hr-2-4-3",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "text": "Kava je vruća.",
+    "pl": "Kawa jest gorąca.",
+    "en": "The coffee is hot.",
+    "accept": ["Ova kava je vruća."]
+  },
+  {
+    "id": "hr-2-4-4",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "text": "Večera je vrlo dobra.",
+    "pl": "Kolacja jest bardzo dobra.",
+    "en": "The dinner is very good.",
+    "accept": ["Večera je jako dobra.", "Večera je vrlo ukusna."]
+  },
+  {
+    "id": "hr-2-4-5",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "text": "To je dobar restoran.",
+    "pl": "To jest dobra restauracja.",
+    "en": "This is a good restaurant.",
+    "accept": ["Ovo je dobar restoran."]
+  },
+  {
+    "id": "hr-2-4-6",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "text": "Za doručak jedem jaja.",
+    "pl": "Na śniadanie jem jajka.",
+    "en": "For breakfast I eat eggs.",
+    "accept": ["Jedem jaja za doručak."]
+  },
+  {
+    "id": "hr-3-1-1",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "text": "Imam brata i sestru.",
+    "pl": "Mam brata i siostrę.",
+    "en": "I have a brother and a sister.",
+    "accept": ["Ja imam brata i sestru.", "Imam sestru i brata."]
+  },
+  {
+    "id": "hr-3-1-2",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "text": "Moja majka voli čaj.",
+    "pl": "Moja mama lubi herbatę.",
+    "en": "My mother likes tea.",
+    "accept": ["Moja mama voli čaj."]
+  },
+  {
+    "id": "hr-3-1-3",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "text": "Moj otac se zove Marko.",
+    "pl": "Mój ojciec ma na imię Marko.",
+    "en": "My father is called Marko.",
+    "accept": ["Moj se otac zove Marko.", "Moj tata se zove Marko."]
+  },
+  {
+    "id": "hr-3-1-4",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "text": "Ona ima sina i kćer.",
+    "pl": "Ona ma syna i córkę.",
+    "en": "She has a son and a daughter.",
+    "accept": ["Ona ima sina i kćerku.", "Ima sina i kćer."]
+  },
+  {
+    "id": "hr-3-1-5",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "text": "Ovo je moja obitelj.",
+    "pl": "To jest moja rodzina.",
+    "en": "This is my family.",
+    "accept": ["To je moja obitelj."]
+  },
+  {
+    "id": "hr-3-1-6",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "text": "Imaš li brata?",
+    "pl": "Masz brata?",
+    "en": "Do you have a brother?",
+    "accept": ["Imaš brata?", "Imaš li ti brata?"],
+    "acceptEn": ["Imate li brata?"]
+  },
+  {
+    "id": "hr-3-2-1",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "text": "Majka je u kuhinji.",
+    "pl": "Mama jest w kuchni.",
+    "en": "Mother is in the kitchen.",
+    "accept": ["Mama je u kuhinji."]
+  },
+  {
+    "id": "hr-3-2-2",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "text": "Soba ima jedan prozor.",
+    "pl": "Pokój ma jedno okno.",
+    "en": "The room has one window."
+  },
+  {
+    "id": "hr-3-2-3",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "text": "Stol i stolica su u sobi.",
+    "pl": "Stół i krzesło są w pokoju.",
+    "en": "The table and the chair are in the room.",
+    "accept": ["U sobi su stol i stolica."]
+  },
+  {
+    "id": "hr-3-2-4",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "text": "Vrata su otvorena.",
+    "pl": "Drzwi są otwarte.",
+    "en": "The door is open."
+  },
+  {
+    "id": "hr-3-2-5",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "text": "Moja kuća je velika.",
+    "pl": "Mój dom jest duży.",
+    "en": "My house is big.",
+    "accept": ["Moja je kuća velika.", "Moj dom je velik."]
+  },
+  {
+    "id": "hr-3-2-6",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "text": "Želim dobar krevet.",
+    "pl": "Chcę dobre łóżko.",
+    "en": "I want a good bed.",
+    "accept": ["Ja želim dobar krevet.", "Hoću dobar krevet."]
+  },
+  {
+    "id": "hr-3-3-1",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "text": "Gdje živiš?",
+    "pl": "Gdzie mieszkasz?",
+    "en": "Where do you live?",
+    "accept": ["Gdje ti živiš?", "Gdje stanuješ?"],
+    "acceptEn": ["Gdje živite?"]
+  },
+  {
+    "id": "hr-3-3-2",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "text": "Živim u Zagrebu.",
+    "pl": "Mieszkam w Zagrzebiu.",
+    "en": "I live in Zagreb.",
+    "accept": ["Ja živim u Zagrebu.", "Stanujem u Zagrebu."]
+  },
+  {
+    "id": "hr-3-3-3",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "text": "Jabuka je na stolu.",
+    "pl": "Jabłko jest na stole.",
+    "en": "The apple is on the table.",
+    "accept": ["Na stolu je jabuka."]
+  },
+  {
+    "id": "hr-3-3-4",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "text": "Moja soba je mala.",
+    "pl": "Mój pokój jest mały.",
+    "en": "My room is small.",
+    "accept": ["Moja je soba mala."]
+  },
+  {
+    "id": "hr-3-3-5",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "text": "Ovdje je moja kuća.",
+    "pl": "Tutaj jest mój dom.",
+    "en": "Here is my house.",
+    "accept": ["Moja kuća je ovdje.", "Tu je moja kuća."]
+  },
+  {
+    "id": "hr-3-3-6",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "text": "Gdje je kuhinja?",
+    "pl": "Gdzie jest kuchnia?",
+    "en": "Where is the kitchen?"
+  },
+  {
+    "id": "hr-3-4-1",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "text": "Imam psa i mačku.",
+    "pl": "Mam psa i kota.",
+    "en": "I have a dog and a cat.",
+    "accept": ["Ja imam psa i mačku.", "Imam mačku i psa."]
+  },
+  {
+    "id": "hr-3-4-2",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "text": "Mačka je na krevetu.",
+    "pl": "Kot jest na łóżku.",
+    "en": "The cat is on the bed.",
+    "accept": ["Na krevetu je mačka."]
+  },
+  {
+    "id": "hr-3-4-3",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "text": "Pas pije vodu.",
+    "pl": "Pies pije wodę.",
+    "en": "The dog is drinking water."
+  },
+  {
+    "id": "hr-3-4-4",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "text": "Imamo dva psa.",
+    "pl": "Mamy dwa psy.",
+    "en": "We have two dogs.",
+    "accept": ["Mi imamo dva psa."]
+  },
+  {
+    "id": "hr-3-4-5",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "text": "Molim tri jabuke.",
+    "pl": "Poproszę trzy jabłka.",
+    "en": "Three apples, please.",
+    "accept": ["Tri jabuke, molim."]
+  },
+  {
+    "id": "hr-3-4-6",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "text": "Moj pas je mali.",
+    "pl": "Mój pies jest mały.",
+    "en": "My dog is small.",
+    "accept": ["Moj pas je malen.", "Moj je pas malen."]
+  }
+]

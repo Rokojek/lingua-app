@@ -1,0 +1,1423 @@
+[
+  {
+    "lemma": "bok",
+    "pos": "intj",
+    "ipa": "/bok/",
+    "gender": null,
+    "frequencyRank": 243,
+    "forms": []
+  },
+  {
+    "lemma": "hvala",
+    "pos": "intj",
+    "ipa": "/xʋǎːla/",
+    "gender": null,
+    "frequencyRank": 58,
+    "forms": []
+  },
+  {
+    "lemma": "molim",
+    "pos": "verb",
+    "ipa": null,
+    "gender": null,
+    "frequencyRank": 88,
+    "forms": []
+  },
+  {
+    "lemma": "da",
+    "pos": "particle",
+    "ipa": null,
+    "gender": null,
+    "frequencyRank": 2,
+    "forms": []
+  },
+  {
+    "lemma": "ne",
+    "pos": "particle",
+    "ipa": "/ne/",
+    "gender": null,
+    "frequencyRank": 3,
+    "forms": []
+  },
+  {
+    "lemma": "dobar dan",
+    "pos": "phrase",
+    "ipa": "/dôbar dâːn/",
+    "gender": null,
+    "frequencyRank": null,
+    "forms": []
+  },
+  {
+    "lemma": "laku noć",
+    "pos": "phrase",
+    "ipa": null,
+    "gender": null,
+    "frequencyRank": null,
+    "forms": []
+  },
+  {
+    "lemma": "doviđenja",
+    "pos": "intj",
+    "ipa": "/doʋid͡ʑěːɲa/",
+    "gender": null,
+    "frequencyRank": 1842,
+    "forms": []
+  },
+  {
+    "lemma": "ja",
+    "pos": "pron",
+    "ipa": "/jâː/",
+    "gender": null,
+    "frequencyRank": 16,
+    "forms": [
+      { "form": "mi", "tags": "nominative plural" },
+      { "form": "mene", "tags": "genitive singular" },
+      { "form": "me", "tags": "genitive singular" },
+      { "form": "nas", "tags": "genitive plural" },
+      { "form": "meni", "tags": "dative singular" },
+      { "form": "nama", "tags": "dative plural" },
+      { "form": "nam", "tags": "dative plural" },
+      { "form": "mnom", "tags": "instrumental singular" },
+      { "form": "mnome", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "ti",
+    "pos": "pron",
+    "ipa": "/tîː/",
+    "gender": null,
+    "frequencyRank": 11,
+    "forms": [
+      { "form": "vi", "tags": "nominative plural" },
+      { "form": "tebe", "tags": "genitive singular" },
+      { "form": "te", "tags": "genitive singular" },
+      { "form": "vas", "tags": "genitive plural" },
+      { "form": "tebi", "tags": "dative singular" },
+      { "form": "vama", "tags": "dative plural" },
+      { "form": "vam", "tags": "dative plural" },
+      { "form": "tobom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "biti",
+    "pos": "verb",
+    "ipa": "/bîti/",
+    "gender": null,
+    "frequencyRank": 39,
+    "forms": [
+      { "form": "jesam", "tags": "emphatic imperfective present singular" },
+      { "form": "sam", "tags": "imperfective present singular" },
+      { "form": "budem", "tags": "perfective present singular" },
+      { "form": "jesi", "tags": "emphatic imperfective present singular" },
+      { "form": "si", "tags": "imperfective present singular" },
+      { "form": "budeš", "tags": "perfective present singular" },
+      { "form": "jeste", "tags": "present singular third-person" },
+      { "form": "jest", "tags": "emphatic imperfective present singular third-person" },
+      { "form": "je", "tags": "imperfective present singular third-person" },
+      { "form": "bude", "tags": "perfective present singular third-person" },
+      { "form": "jesmo", "tags": "emphatic imperfective plural present" },
+      { "form": "smo", "tags": "imperfective plural present" },
+      { "form": "budemo", "tags": "perfective plural present" },
+      { "form": "ste", "tags": "imperfective plural present" },
+      { "form": "budete", "tags": "perfective plural present" },
+      { "form": "jesu", "tags": "emphatic imperfective plural present third-person" },
+      { "form": "su", "tags": "imperfective plural present third-person" },
+      { "form": "budu", "tags": "perfective plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "zvati se",
+    "pos": "verb",
+    "ipa": "/zʋâti/",
+    "gender": null,
+    "frequencyRank": 1115,
+    "forms": [
+      { "form": "zovem", "tags": "present singular" },
+      { "form": "zoveš", "tags": "present singular" },
+      { "form": "zove", "tags": "present singular third-person" },
+      { "form": "zovemo", "tags": "plural present" },
+      { "form": "zovete", "tags": "plural present" },
+      { "form": "zovu", "tags": "plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "ime",
+    "pos": "noun",
+    "ipa": "/îme/",
+    "gender": "n",
+    "frequencyRank": 213,
+    "forms": [
+      { "form": "imena", "tags": "nominative plural" },
+      { "form": "imenu", "tags": "dative singular" },
+      { "form": "imenima", "tags": "dative plural" },
+      { "form": "imenom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "prijatelj",
+    "pos": "noun",
+    "ipa": "/prîjateʎ/",
+    "gender": "m",
+    "frequencyRank": 415,
+    "forms": [
+      { "form": "prijatelji", "tags": "nominative plural" },
+      { "form": "prijatelja", "tags": "genitive singular" },
+      { "form": "prijatelju", "tags": "dative singular" },
+      { "form": "prijateljima", "tags": "dative plural" },
+      { "form": "prijatelje", "tags": "accusative plural" },
+      { "form": "prijateljem", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "student",
+    "pos": "noun",
+    "ipa": "/stǔdent/",
+    "gender": "m",
+    "frequencyRank": 5037,
+    "forms": [
+      { "form": "studenti", "tags": "nominative plural" },
+      { "form": "studenta", "tags": "genitive singular" },
+      { "form": "studenata", "tags": "genitive plural" },
+      { "form": "studentu", "tags": "dative singular" },
+      { "form": "studentima", "tags": "dative plural" },
+      { "form": "studente", "tags": "accusative plural" },
+      { "form": "studentom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "tko",
+    "pos": "pron",
+    "ipa": "/tkô/",
+    "gender": null,
+    "frequencyRank": 73,
+    "forms": [
+      { "form": "ko", "tags": "nominative plural singular" },
+      { "form": "kog", "tags": "genitive plural singular" },
+      { "form": "koga", "tags": "genitive plural singular" },
+      { "form": "kom", "tags": "dative plural singular" },
+      { "form": "komu", "tags": "dative plural singular" },
+      { "form": "kome", "tags": "dative plural singular" },
+      { "form": "kim", "tags": "instrumental plural singular" },
+      { "form": "kime", "tags": "instrumental plural singular" }
+    ]
+  },
+  {
+    "lemma": "on",
+    "pos": "pron",
+    "ipa": "/ôːn/",
+    "gender": null,
+    "frequencyRank": 49,
+    "forms": [
+      { "form": "ona", "tags": "feminine nominative singular" },
+      { "form": "ono", "tags": "neuter nominative singular" },
+      { "form": "oni", "tags": "masculine nominative plural" },
+      { "form": "one", "tags": "feminine nominative plural" },
+      { "form": "njega", "tags": "genitive masculine singular" },
+      { "form": "ga", "tags": "genitive masculine singular" },
+      { "form": "nje", "tags": "feminine genitive singular" },
+      { "form": "je", "tags": "feminine genitive singular" },
+      { "form": "njih", "tags": "genitive masculine plural" },
+      { "form": "ih", "tags": "genitive masculine plural" },
+      { "form": "njemu", "tags": "dative masculine singular" },
+      { "form": "mu", "tags": "dative masculine singular" },
+      { "form": "njoj", "tags": "dative feminine singular" },
+      { "form": "joj", "tags": "dative feminine singular" },
+      { "form": "njima", "tags": "dative masculine plural" },
+      { "form": "im", "tags": "dative masculine plural" },
+      { "form": "nj", "tags": "accusative masculine singular" },
+      { "form": "nju", "tags": "accusative feminine singular" },
+      { "form": "ju", "tags": "accusative feminine singular" },
+      { "form": "njem", "tags": "locative masculine singular" },
+      { "form": "njim", "tags": "instrumental masculine singular" },
+      { "form": "njime", "tags": "instrumental masculine singular" },
+      { "form": "njom", "tags": "feminine instrumental singular" },
+      { "form": "njome", "tags": "feminine instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "ona",
+    "pos": "pron",
+    "ipa": "/ǒna/",
+    "gender": null,
+    "frequencyRank": 82,
+    "forms": [
+      { "form": "on", "tags": "masculine nominative singular" },
+      { "form": "ono", "tags": "neuter nominative singular" },
+      { "form": "oni", "tags": "masculine nominative plural" },
+      { "form": "one", "tags": "feminine nominative plural" },
+      { "form": "njega", "tags": "genitive masculine singular" },
+      { "form": "ga", "tags": "genitive masculine singular" },
+      { "form": "nje", "tags": "feminine genitive singular" },
+      { "form": "je", "tags": "feminine genitive singular" },
+      { "form": "njih", "tags": "genitive masculine plural" },
+      { "form": "ih", "tags": "genitive masculine plural" },
+      { "form": "njemu", "tags": "dative masculine singular" },
+      { "form": "mu", "tags": "dative masculine singular" },
+      { "form": "njoj", "tags": "dative feminine singular" },
+      { "form": "joj", "tags": "dative feminine singular" },
+      { "form": "njima", "tags": "dative masculine plural" },
+      { "form": "im", "tags": "dative masculine plural" },
+      { "form": "nj", "tags": "accusative masculine singular" },
+      { "form": "nju", "tags": "accusative feminine singular" },
+      { "form": "ju", "tags": "accusative feminine singular" },
+      { "form": "njem", "tags": "locative masculine singular" },
+      { "form": "njim", "tags": "instrumental masculine singular" },
+      { "form": "njime", "tags": "instrumental masculine singular" },
+      { "form": "njom", "tags": "feminine instrumental singular" },
+      { "form": "njome", "tags": "feminine instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "muškarac",
+    "pos": "noun",
+    "ipa": "/muʃkǎːrat͡s/",
+    "gender": "m",
+    "frequencyRank": 1104,
+    "forms": [
+      { "form": "muškarci", "tags": "nominative plural" },
+      { "form": "muškarca", "tags": "genitive singular" },
+      { "form": "muškaraca", "tags": "genitive plural" },
+      { "form": "muškarcu", "tags": "dative singular" },
+      { "form": "muškarcima", "tags": "dative plural" },
+      { "form": "muškarce", "tags": "accusative plural" },
+      { "form": "muškarče", "tags": "singular vocative" },
+      { "form": "muškarcem", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "žena",
+    "pos": "noun",
+    "ipa": "/ʒěna/",
+    "gender": "f",
+    "frequencyRank": 242,
+    "forms": [
+      { "form": "žene", "tags": "nominative plural" },
+      { "form": "ženi", "tags": "dative singular" },
+      { "form": "ženama", "tags": "dative plural" },
+      { "form": "ženu", "tags": "accusative singular" },
+      { "form": "ženo", "tags": "singular vocative" },
+      { "form": "ženom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "dječak",
+    "pos": "noun",
+    "ipa": "/djět͡ʃaːk/",
+    "gender": "m",
+    "frequencyRank": 1233,
+    "forms": [
+      { "form": "dječaci", "tags": "nominative plural" },
+      { "form": "dječaka", "tags": "genitive singular" },
+      { "form": "dječaku", "tags": "dative singular" },
+      { "form": "dječacima", "tags": "dative plural" },
+      { "form": "dječake", "tags": "accusative plural" },
+      { "form": "dječače", "tags": "singular vocative" },
+      { "form": "dječakom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "djevojčica",
+    "pos": "noun",
+    "ipa": "/djeʋǒjt͡ʃit͡sa/",
+    "gender": "f",
+    "frequencyRank": 2132,
+    "forms": [
+      { "form": "djevojčice", "tags": "nominative plural" },
+      { "form": "djevojčici", "tags": "dative singular" },
+      { "form": "djevojčicama", "tags": "dative plural" },
+      { "form": "djevojčicu", "tags": "accusative singular" },
+      { "form": "djevojčicom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "čovjek",
+    "pos": "noun",
+    "ipa": "/t͡ʃǒʋjek/",
+    "gender": null,
+    "frequencyRank": 223,
+    "forms": [
+      { "form": "ljudi", "tags": "nominative plural" },
+      { "form": "čovjeka", "tags": "genitive singular" },
+      { "form": "čovjeku", "tags": "dative singular" },
+      { "form": "ljudima", "tags": "dative plural" },
+      { "form": "ljude", "tags": "accusative plural" },
+      { "form": "čovječe", "tags": "singular vocative" },
+      { "form": "čovjekom", "tags": "instrumental singular" },
+      { "form": "čovjeci", "tags": "nominative plural" },
+      { "form": "čovjecima", "tags": "dative plural" },
+      { "form": "čovjeke", "tags": "accusative plural" }
+    ]
+  },
+  {
+    "lemma": "kako",
+    "pos": "adv",
+    "ipa": "/kâko/",
+    "gender": null,
+    "frequencyRank": 28,
+    "forms": []
+  },
+  {
+    "lemma": "dobro",
+    "pos": "adv",
+    "ipa": "/dǒbro/",
+    "gender": null,
+    "frequencyRank": 32,
+    "forms": []
+  },
+  {
+    "lemma": "loše",
+    "pos": "adj",
+    "ipa": null,
+    "gender": null,
+    "frequencyRank": 350,
+    "forms": []
+  },
+  {
+    "lemma": "vrlo",
+    "pos": "adv",
+    "ipa": "/ʋr̂lo/",
+    "gender": null,
+    "frequencyRank": 207,
+    "forms": []
+  },
+  {
+    "lemma": "umoran",
+    "pos": "adj",
+    "ipa": "/ûmoːran/",
+    "gender": null,
+    "frequencyRank": 2108,
+    "forms": [
+      { "form": "umorna", "tags": "feminine indefinite nominative positive singular" },
+      { "form": "umorno", "tags": "indefinite neuter nominative positive singular" },
+      { "form": "umorne", "tags": "feminine genitive indefinite positive singular" },
+      { "form": "umornu", "tags": "dative indefinite masculine positive singular" },
+      { "form": "umornoj", "tags": "dative feminine indefinite positive singular" },
+      {
+        "form": "umornim",
+        "tags": "indefinite instrumental masculine positive singular"
+      },
+      { "form": "umornom", "tags": "feminine indefinite instrumental positive singular" },
+      { "form": "umorni", "tags": "indefinite masculine nominative plural positive" },
+      { "form": "umornih", "tags": "genitive indefinite masculine plural positive" },
+      { "form": "umornima", "tags": "dative indefinite masculine plural positive" },
+      { "form": "umornog", "tags": "definite genitive masculine positive singular" },
+      { "form": "umornoga", "tags": "definite genitive masculine positive singular" },
+      { "form": "umornomu", "tags": "dative definite masculine positive singular" },
+      { "form": "umornome", "tags": "dative definite masculine positive singular" },
+      { "form": "umorniji", "tags": "comparative masculine nominative singular" },
+      { "form": "umornija", "tags": "comparative feminine nominative singular" },
+      { "form": "umornije", "tags": "comparative neuter nominative singular" },
+      { "form": "umornijeg", "tags": "comparative genitive masculine singular" },
+      { "form": "umornijega", "tags": "comparative genitive masculine singular" },
+      { "form": "umornijem", "tags": "comparative dative masculine singular" },
+      { "form": "umornijemu", "tags": "comparative dative masculine singular" },
+      { "form": "umornijoj", "tags": "comparative dative feminine singular" },
+      { "form": "umorniju", "tags": "accusative comparative feminine singular" },
+      { "form": "umornijim", "tags": "comparative instrumental masculine singular" },
+      { "form": "umornijom", "tags": "comparative feminine instrumental singular" },
+      { "form": "umornijih", "tags": "comparative genitive masculine plural" },
+      { "form": "umornijima", "tags": "comparative dative masculine plural" },
+      { "form": "najumorniji", "tags": "masculine nominative singular superlative" },
+      { "form": "najumornija", "tags": "feminine nominative singular superlative" },
+      { "form": "najumornije", "tags": "neuter nominative singular superlative" },
+      { "form": "najumornijeg", "tags": "genitive masculine singular superlative" },
+      { "form": "najumornijega", "tags": "genitive masculine singular superlative" },
+      { "form": "najumornijem", "tags": "dative masculine singular superlative" },
+      { "form": "najumornijemu", "tags": "dative masculine singular superlative" },
+      { "form": "najumornijoj", "tags": "dative feminine singular superlative" },
+      { "form": "najumorniju", "tags": "accusative feminine singular superlative" },
+      { "form": "najumornijim", "tags": "instrumental masculine singular superlative" },
+      { "form": "najumornijom", "tags": "feminine instrumental singular superlative" },
+      { "form": "najumornijih", "tags": "genitive masculine plural superlative" },
+      { "form": "najumornijima", "tags": "dative masculine plural superlative" }
+    ]
+  },
+  {
+    "lemma": "sretan",
+    "pos": "adj",
+    "ipa": "/srêtan/",
+    "gender": null,
+    "frequencyRank": 549,
+    "forms": [
+      { "form": "sretna", "tags": "feminine indefinite nominative positive singular" },
+      { "form": "sretno", "tags": "indefinite neuter nominative positive singular" },
+      { "form": "sretne", "tags": "feminine genitive indefinite positive singular" },
+      { "form": "sretnu", "tags": "dative indefinite masculine positive singular" },
+      { "form": "sretnoj", "tags": "dative feminine indefinite positive singular" },
+      {
+        "form": "sretnim",
+        "tags": "indefinite instrumental masculine positive singular"
+      },
+      { "form": "sretnom", "tags": "feminine indefinite instrumental positive singular" },
+      { "form": "sretni", "tags": "indefinite masculine nominative plural positive" },
+      { "form": "sretnih", "tags": "genitive indefinite masculine plural positive" },
+      { "form": "sretnima", "tags": "dative indefinite masculine plural positive" },
+      { "form": "sretnog", "tags": "definite genitive masculine positive singular" },
+      { "form": "sretnoga", "tags": "definite genitive masculine positive singular" },
+      { "form": "sretnomu", "tags": "dative definite masculine positive singular" },
+      { "form": "sretnome", "tags": "dative definite masculine positive singular" },
+      { "form": "sretniji", "tags": "comparative masculine nominative singular" },
+      { "form": "sretnija", "tags": "comparative feminine nominative singular" },
+      { "form": "sretnije", "tags": "comparative neuter nominative singular" },
+      { "form": "sretnijeg", "tags": "comparative genitive masculine singular" },
+      { "form": "sretnijega", "tags": "comparative genitive masculine singular" },
+      { "form": "sretnijem", "tags": "comparative dative masculine singular" },
+      { "form": "sretnijemu", "tags": "comparative dative masculine singular" },
+      { "form": "sretnijoj", "tags": "comparative dative feminine singular" },
+      { "form": "sretniju", "tags": "accusative comparative feminine singular" },
+      { "form": "sretnijim", "tags": "comparative instrumental masculine singular" },
+      { "form": "sretnijom", "tags": "comparative feminine instrumental singular" },
+      { "form": "sretnijih", "tags": "comparative genitive masculine plural" },
+      { "form": "sretnijima", "tags": "comparative dative masculine plural" },
+      { "form": "najsretniji", "tags": "masculine nominative singular superlative" },
+      { "form": "najsretnija", "tags": "feminine nominative singular superlative" },
+      { "form": "najsretnije", "tags": "neuter nominative singular superlative" },
+      { "form": "najsretnijeg", "tags": "genitive masculine singular superlative" },
+      { "form": "najsretnijega", "tags": "genitive masculine singular superlative" },
+      { "form": "najsretnijem", "tags": "dative masculine singular superlative" },
+      { "form": "najsretnijemu", "tags": "dative masculine singular superlative" },
+      { "form": "najsretnijoj", "tags": "dative feminine singular superlative" },
+      { "form": "najsretniju", "tags": "accusative feminine singular superlative" },
+      { "form": "najsretnijim", "tags": "instrumental masculine singular superlative" },
+      { "form": "najsretnijom", "tags": "feminine instrumental singular superlative" },
+      { "form": "najsretnijih", "tags": "genitive masculine plural superlative" },
+      { "form": "najsretnijima", "tags": "dative masculine plural superlative" }
+    ]
+  },
+  {
+    "lemma": "danas",
+    "pos": "adv",
+    "ipa": "/dǎnas/",
+    "gender": null,
+    "frequencyRank": 200,
+    "forms": []
+  },
+  {
+    "lemma": "jesti",
+    "pos": "verb",
+    "ipa": "/jêsti/",
+    "gender": null,
+    "frequencyRank": 1037,
+    "forms": [
+      { "form": "jedem", "tags": "present singular" },
+      { "form": "jedeš", "tags": "present singular" },
+      { "form": "jede", "tags": "present singular third-person" },
+      { "form": "jedemo", "tags": "plural present" },
+      { "form": "jedete", "tags": "plural present" },
+      { "form": "jedu", "tags": "plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "piti",
+    "pos": "verb",
+    "ipa": "/pîti/",
+    "gender": null,
+    "frequencyRank": 1875,
+    "forms": [
+      { "form": "pijem", "tags": "present singular" },
+      { "form": "piješ", "tags": "present singular" },
+      { "form": "pije", "tags": "present singular third-person" },
+      { "form": "pijemo", "tags": "plural present" },
+      { "form": "pijete", "tags": "plural present" },
+      { "form": "piju", "tags": "plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "kruh",
+    "pos": "noun",
+    "ipa": "/krûx/",
+    "gender": "m",
+    "frequencyRank": 4059,
+    "forms": [
+      { "form": "kruhovi", "tags": "nominative plural" },
+      { "form": "kruha", "tags": "genitive singular" },
+      { "form": "kruhova", "tags": "genitive plural" },
+      { "form": "kruhu", "tags": "dative singular" },
+      { "form": "kruhovima", "tags": "dative plural" },
+      { "form": "kruhove", "tags": "accusative plural" },
+      { "form": "kruše", "tags": "singular vocative" },
+      { "form": "kruhom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "voda",
+    "pos": "noun",
+    "ipa": "/ʋǒda/",
+    "gender": "f",
+    "frequencyRank": 1307,
+    "forms": [
+      { "form": "vode", "tags": "nominative plural" },
+      { "form": "vodi", "tags": "dative singular" },
+      { "form": "vodama", "tags": "dative plural" },
+      { "form": "vodu", "tags": "accusative singular" },
+      { "form": "vodo", "tags": "singular vocative" },
+      { "form": "vodom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "mlijeko",
+    "pos": "noun",
+    "ipa": "/mljěːko/",
+    "gender": "n",
+    "frequencyRank": 3245,
+    "forms": [
+      { "form": "mlijeka", "tags": "genitive singular" },
+      { "form": "mlijeku", "tags": "dative singular" },
+      { "form": "mlijekom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "kava",
+    "pos": "noun",
+    "ipa": "/kǎʋa/",
+    "gender": "f",
+    "frequencyRank": 3107,
+    "forms": [
+      { "form": "kave", "tags": "nominative plural" },
+      { "form": "kavi", "tags": "dative singular" },
+      { "form": "kavama", "tags": "dative plural" },
+      { "form": "kavu", "tags": "accusative singular" },
+      { "form": "kavo", "tags": "singular vocative" },
+      { "form": "kavom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "čaj",
+    "pos": "noun",
+    "ipa": "/t͡ʃâj/",
+    "gender": "m",
+    "frequencyRank": 1554,
+    "forms": [
+      { "form": "čajevi", "tags": "nominative plural" },
+      { "form": "čaja", "tags": "genitive singular" },
+      { "form": "čajeva", "tags": "genitive plural" },
+      { "form": "čaju", "tags": "dative singular" },
+      { "form": "čajevima", "tags": "dative plural" },
+      { "form": "čajeve", "tags": "accusative plural" },
+      { "form": "čajem", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "jabuka",
+    "pos": "noun",
+    "ipa": "/jâbuka/",
+    "gender": "f",
+    "frequencyRank": 7299,
+    "forms": [
+      { "form": "jabuke", "tags": "nominative plural" },
+      { "form": "jabuci", "tags": "dative singular" },
+      { "form": "jabukama", "tags": "dative plural" },
+      { "form": "jabuku", "tags": "accusative singular" },
+      { "form": "jabuko", "tags": "singular vocative" },
+      { "form": "jabukom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "naranča",
+    "pos": "noun",
+    "ipa": "/nǎraːnt͡ʃa/",
+    "gender": "f",
+    "frequencyRank": 45118,
+    "forms": [
+      { "form": "naranče", "tags": "nominative plural" },
+      { "form": "naranača", "tags": "genitive plural" },
+      { "form": "naranči", "tags": "genitive plural" },
+      { "form": "narančama", "tags": "dative plural" },
+      { "form": "naranču", "tags": "accusative singular" },
+      { "form": "narančo", "tags": "singular vocative" },
+      { "form": "narančom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "voće",
+    "pos": "noun",
+    "ipa": "/ʋǒt͡ɕe/",
+    "gender": "n",
+    "frequencyRank": 6425,
+    "forms": [
+      { "form": "voća", "tags": "genitive singular" },
+      { "form": "voću", "tags": "dative singular" },
+      { "form": "voćem", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "sir",
+    "pos": "noun",
+    "ipa": "/sîr/",
+    "gender": "m",
+    "frequencyRank": 1048,
+    "forms": [
+      { "form": "sirevi", "tags": "nominative plural" },
+      { "form": "sira", "tags": "genitive singular" },
+      { "form": "sireva", "tags": "genitive plural" },
+      { "form": "siru", "tags": "dative singular" },
+      { "form": "sirevima", "tags": "dative plural" },
+      { "form": "sireve", "tags": "accusative plural" },
+      { "form": "sirom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "jaje",
+    "pos": "noun",
+    "ipa": "/jǎːje/",
+    "gender": "n",
+    "frequencyRank": 4485,
+    "forms": [
+      { "form": "jaja", "tags": "nominative plural" },
+      { "form": "jajeta", "tags": "genitive singular" },
+      { "form": "jajetu", "tags": "dative singular" },
+      { "form": "jajima", "tags": "dative plural" },
+      { "form": "jajetom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "meso",
+    "pos": "noun",
+    "ipa": "/mêːso/",
+    "gender": "n",
+    "frequencyRank": 2031,
+    "forms": [
+      { "form": "mesa", "tags": "nominative plural" },
+      { "form": "mesu", "tags": "dative singular" },
+      { "form": "mesima", "tags": "dative plural" },
+      { "form": "mesom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "riba",
+    "pos": "noun",
+    "ipa": "/rîba/",
+    "gender": "f",
+    "frequencyRank": 2638,
+    "forms": [
+      { "form": "ribe", "tags": "nominative plural" },
+      { "form": "ribi", "tags": "dative singular" },
+      { "form": "ribama", "tags": "dative plural" },
+      { "form": "ribu", "tags": "accusative singular" },
+      { "form": "ribo", "tags": "singular vocative" },
+      { "form": "ribom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "željeti",
+    "pos": "verb",
+    "ipa": "/ʒěʎeti/",
+    "gender": null,
+    "frequencyRank": 6848,
+    "forms": [
+      { "form": "želim", "tags": "present singular" },
+      { "form": "želiš", "tags": "present singular" },
+      { "form": "želi", "tags": "present singular third-person" },
+      { "form": "želimo", "tags": "plural present" },
+      { "form": "želite", "tags": "plural present" },
+      { "form": "žele", "tags": "plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "voljeti",
+    "pos": "verb",
+    "ipa": "/ʋǒʎeti/",
+    "gender": null,
+    "frequencyRank": 2184,
+    "forms": [
+      { "form": "volim", "tags": "present singular" },
+      { "form": "voliš", "tags": "present singular" },
+      { "form": "voli", "tags": "present singular third-person" },
+      { "form": "volimo", "tags": "plural present" },
+      { "form": "volite", "tags": "plural present" },
+      { "form": "vole", "tags": "plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "imati",
+    "pos": "verb",
+    "ipa": "/ǐmati/",
+    "gender": null,
+    "frequencyRank": 297,
+    "forms": [
+      { "form": "imam", "tags": "present singular" },
+      { "form": "imadem", "tags": "present singular" },
+      { "form": "imaš", "tags": "present singular" },
+      { "form": "imadeš", "tags": "present singular" },
+      { "form": "ima", "tags": "present singular third-person" },
+      { "form": "imade", "tags": "present singular third-person" },
+      { "form": "imamo", "tags": "plural present" },
+      { "form": "imademo", "tags": "plural present" },
+      { "form": "imate", "tags": "plural present" },
+      { "form": "imadete", "tags": "plural present" },
+      { "form": "imaju", "tags": "plural present third-person" },
+      { "form": "imadu", "tags": "plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "gladan",
+    "pos": "adj",
+    "ipa": "/ɡlǎːdan/",
+    "gender": null,
+    "frequencyRank": 1851,
+    "forms": [
+      { "form": "gladna", "tags": "feminine indefinite nominative positive singular" },
+      { "form": "gladno", "tags": "indefinite neuter nominative positive singular" },
+      { "form": "gladne", "tags": "feminine genitive indefinite positive singular" },
+      { "form": "gladnu", "tags": "dative indefinite masculine positive singular" },
+      { "form": "gladnoj", "tags": "dative feminine indefinite positive singular" },
+      {
+        "form": "gladnim",
+        "tags": "indefinite instrumental masculine positive singular"
+      },
+      { "form": "gladnom", "tags": "feminine indefinite instrumental positive singular" },
+      { "form": "gladni", "tags": "indefinite masculine nominative plural positive" },
+      { "form": "gladnih", "tags": "genitive indefinite masculine plural positive" },
+      { "form": "gladnima", "tags": "dative indefinite masculine plural positive" },
+      { "form": "gladnog", "tags": "definite genitive masculine positive singular" },
+      { "form": "gladnoga", "tags": "definite genitive masculine positive singular" },
+      { "form": "gladnomu", "tags": "dative definite masculine positive singular" },
+      { "form": "gladnome", "tags": "dative definite masculine positive singular" },
+      { "form": "gladniji", "tags": "comparative masculine nominative singular" },
+      { "form": "gladnija", "tags": "comparative feminine nominative singular" },
+      { "form": "gladnije", "tags": "comparative neuter nominative singular" },
+      { "form": "gladnijeg", "tags": "comparative genitive masculine singular" },
+      { "form": "gladnijega", "tags": "comparative genitive masculine singular" },
+      { "form": "gladnijem", "tags": "comparative dative masculine singular" },
+      { "form": "gladnijemu", "tags": "comparative dative masculine singular" },
+      { "form": "gladnijoj", "tags": "comparative dative feminine singular" },
+      { "form": "gladniju", "tags": "accusative comparative feminine singular" },
+      { "form": "gladnijim", "tags": "comparative instrumental masculine singular" },
+      { "form": "gladnijom", "tags": "comparative feminine instrumental singular" },
+      { "form": "gladnijih", "tags": "comparative genitive masculine plural" },
+      { "form": "gladnijima", "tags": "comparative dative masculine plural" },
+      { "form": "najgladniji", "tags": "masculine nominative singular superlative" },
+      { "form": "najgladnija", "tags": "feminine nominative singular superlative" },
+      { "form": "najgladnije", "tags": "neuter nominative singular superlative" },
+      { "form": "najgladnijeg", "tags": "genitive masculine singular superlative" },
+      { "form": "najgladnijega", "tags": "genitive masculine singular superlative" },
+      { "form": "najgladnijem", "tags": "dative masculine singular superlative" },
+      { "form": "najgladnijemu", "tags": "dative masculine singular superlative" },
+      { "form": "najgladnijoj", "tags": "dative feminine singular superlative" },
+      { "form": "najgladniju", "tags": "accusative feminine singular superlative" },
+      { "form": "najgladnijim", "tags": "instrumental masculine singular superlative" },
+      { "form": "najgladnijom", "tags": "feminine instrumental singular superlative" },
+      { "form": "najgladnijih", "tags": "genitive masculine plural superlative" },
+      { "form": "najgladnijima", "tags": "dative masculine plural superlative" }
+    ]
+  },
+  {
+    "lemma": "žedan",
+    "pos": "adj",
+    "ipa": "/ʒěːdan/",
+    "gender": null,
+    "frequencyRank": 8499,
+    "forms": [
+      { "form": "žedna", "tags": "feminine indefinite nominative positive singular" },
+      { "form": "žedno", "tags": "indefinite neuter nominative positive singular" },
+      { "form": "žedne", "tags": "feminine genitive indefinite positive singular" },
+      { "form": "žednu", "tags": "dative indefinite masculine positive singular" },
+      { "form": "žednoj", "tags": "dative feminine indefinite positive singular" },
+      { "form": "žednim", "tags": "indefinite instrumental masculine positive singular" },
+      { "form": "žednom", "tags": "feminine indefinite instrumental positive singular" },
+      { "form": "žedni", "tags": "indefinite masculine nominative plural positive" },
+      { "form": "žednih", "tags": "genitive indefinite masculine plural positive" },
+      { "form": "žednima", "tags": "dative indefinite masculine plural positive" },
+      { "form": "žednog", "tags": "definite genitive masculine positive singular" },
+      { "form": "žednoga", "tags": "definite genitive masculine positive singular" },
+      { "form": "žednomu", "tags": "dative definite masculine positive singular" },
+      { "form": "žednome", "tags": "dative definite masculine positive singular" },
+      { "form": "žedniji", "tags": "comparative masculine nominative singular" },
+      { "form": "žednija", "tags": "comparative feminine nominative singular" },
+      { "form": "žednije", "tags": "comparative neuter nominative singular" },
+      { "form": "žednijeg", "tags": "comparative genitive masculine singular" },
+      { "form": "žednijega", "tags": "comparative genitive masculine singular" },
+      { "form": "žednijem", "tags": "comparative dative masculine singular" },
+      { "form": "žednijemu", "tags": "comparative dative masculine singular" },
+      { "form": "žednijoj", "tags": "comparative dative feminine singular" },
+      { "form": "žedniju", "tags": "accusative comparative feminine singular" },
+      { "form": "žednijim", "tags": "comparative instrumental masculine singular" },
+      { "form": "žednijom", "tags": "comparative feminine instrumental singular" },
+      { "form": "žednijih", "tags": "comparative genitive masculine plural" },
+      { "form": "žednijima", "tags": "comparative dative masculine plural" },
+      { "form": "najžedniji", "tags": "masculine nominative singular superlative" },
+      { "form": "najžednija", "tags": "feminine nominative singular superlative" },
+      { "form": "najžednije", "tags": "neuter nominative singular superlative" },
+      { "form": "najžednijeg", "tags": "genitive masculine singular superlative" },
+      { "form": "najžednijega", "tags": "genitive masculine singular superlative" },
+      { "form": "najžednijem", "tags": "dative masculine singular superlative" },
+      { "form": "najžednijemu", "tags": "dative masculine singular superlative" },
+      { "form": "najžednijoj", "tags": "dative feminine singular superlative" },
+      { "form": "najžedniju", "tags": "accusative feminine singular superlative" },
+      { "form": "najžednijim", "tags": "instrumental masculine singular superlative" },
+      { "form": "najžednijom", "tags": "feminine instrumental singular superlative" },
+      { "form": "najžednijih", "tags": "genitive masculine plural superlative" },
+      { "form": "najžednijima", "tags": "dative masculine plural superlative" }
+    ]
+  },
+  {
+    "lemma": "s",
+    "pos": "prep",
+    "ipa": "/s/",
+    "gender": null,
+    "frequencyRank": 20,
+    "forms": []
+  },
+  {
+    "lemma": "ili",
+    "pos": "conj",
+    "ipa": "/îli/",
+    "gender": null,
+    "frequencyRank": 60,
+    "forms": []
+  },
+  {
+    "lemma": "restoran",
+    "pos": "noun",
+    "ipa": null,
+    "gender": "m",
+    "frequencyRank": 2245,
+    "forms": [
+      { "form": "restorani", "tags": "nominative plural" },
+      { "form": "restorana", "tags": "genitive singular" },
+      { "form": "restoranu", "tags": "dative singular" },
+      { "form": "restoranima", "tags": "dative plural" },
+      { "form": "restorane", "tags": "accusative plural" },
+      { "form": "restoranom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "stol",
+    "pos": "noun",
+    "ipa": "/stôːl/",
+    "gender": "m",
+    "frequencyRank": 1491,
+    "forms": [
+      { "form": "sto", "tags": "nominative singular" },
+      { "form": "stolovi", "tags": "nominative plural" },
+      { "form": "stola", "tags": "genitive singular" },
+      { "form": "stolova", "tags": "genitive plural" },
+      { "form": "stolu", "tags": "dative singular" },
+      { "form": "stolovima", "tags": "dative plural" },
+      { "form": "stolove", "tags": "accusative plural" },
+      { "form": "stole", "tags": "singular vocative" },
+      { "form": "stolom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "račun",
+    "pos": "noun",
+    "ipa": "/rǎt͡ʃuːn/",
+    "gender": "m",
+    "frequencyRank": 1282,
+    "forms": [
+      { "form": "računi", "tags": "nominative plural" },
+      { "form": "računa", "tags": "genitive singular" },
+      { "form": "računu", "tags": "dative singular" },
+      { "form": "računima", "tags": "dative plural" },
+      { "form": "račune", "tags": "accusative plural" },
+      { "form": "računom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "večera",
+    "pos": "noun",
+    "ipa": "/ʋět͡ʃera/",
+    "gender": "f",
+    "frequencyRank": 2129,
+    "forms": [
+      { "form": "večere", "tags": "nominative plural" },
+      { "form": "večeri", "tags": "dative singular" },
+      { "form": "večerama", "tags": "dative plural" },
+      { "form": "večeru", "tags": "accusative singular" },
+      { "form": "večero", "tags": "singular vocative" },
+      { "form": "večerom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "doručak",
+    "pos": "noun",
+    "ipa": "/dǒrut͡ʃak/",
+    "gender": "m",
+    "frequencyRank": 1816,
+    "forms": [
+      { "form": "doručci", "tags": "nominative plural" },
+      { "form": "doručka", "tags": "genitive singular" },
+      { "form": "doručaka", "tags": "genitive plural" },
+      { "form": "doručku", "tags": "dative singular" },
+      { "form": "doručcima", "tags": "dative plural" },
+      { "form": "doručke", "tags": "accusative plural" },
+      { "form": "doručkom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "dobar",
+    "pos": "adj",
+    "ipa": "/dôbar/",
+    "gender": null,
+    "frequencyRank": 180,
+    "forms": [
+      { "form": "dobra", "tags": "feminine indefinite nominative positive singular" },
+      { "form": "dobro", "tags": "indefinite neuter nominative positive singular" },
+      { "form": "dobre", "tags": "feminine genitive indefinite positive singular" },
+      { "form": "dobru", "tags": "dative indefinite masculine positive singular" },
+      { "form": "dobroj", "tags": "dative feminine indefinite positive singular" },
+      { "form": "dobrim", "tags": "indefinite instrumental masculine positive singular" },
+      { "form": "dobrom", "tags": "feminine indefinite instrumental positive singular" },
+      { "form": "dobri", "tags": "indefinite masculine nominative plural positive" },
+      { "form": "dobrih", "tags": "genitive indefinite masculine plural positive" },
+      { "form": "dobrima", "tags": "dative indefinite masculine plural positive" },
+      { "form": "dobrog", "tags": "definite genitive masculine positive singular" },
+      { "form": "dobroga", "tags": "definite genitive masculine positive singular" },
+      { "form": "dobromu", "tags": "dative definite masculine positive singular" },
+      { "form": "dobrome", "tags": "dative definite masculine positive singular" },
+      { "form": "bolji", "tags": "comparative masculine nominative singular" },
+      { "form": "bolja", "tags": "comparative feminine nominative singular" },
+      { "form": "bolje", "tags": "comparative neuter nominative singular" },
+      { "form": "boljeg", "tags": "comparative genitive masculine singular" },
+      { "form": "boljega", "tags": "comparative genitive masculine singular" },
+      { "form": "boljem", "tags": "comparative dative masculine singular" },
+      { "form": "boljemu", "tags": "comparative dative masculine singular" },
+      { "form": "boljoj", "tags": "comparative dative feminine singular" },
+      { "form": "bolju", "tags": "accusative comparative feminine singular" },
+      { "form": "boljim", "tags": "comparative instrumental masculine singular" },
+      { "form": "boljom", "tags": "comparative feminine instrumental singular" },
+      { "form": "boljih", "tags": "comparative genitive masculine plural" },
+      { "form": "boljima", "tags": "comparative dative masculine plural" },
+      { "form": "najbolji", "tags": "masculine nominative singular superlative" },
+      { "form": "najbolja", "tags": "feminine nominative singular superlative" },
+      { "form": "najbolje", "tags": "neuter nominative singular superlative" },
+      { "form": "najboljeg", "tags": "genitive masculine singular superlative" },
+      { "form": "najboljega", "tags": "genitive masculine singular superlative" },
+      { "form": "najboljem", "tags": "dative masculine singular superlative" },
+      { "form": "najboljemu", "tags": "dative masculine singular superlative" },
+      { "form": "najboljoj", "tags": "dative feminine singular superlative" },
+      { "form": "najbolju", "tags": "accusative feminine singular superlative" },
+      { "form": "najboljim", "tags": "instrumental masculine singular superlative" },
+      { "form": "najboljom", "tags": "feminine instrumental singular superlative" },
+      { "form": "najboljih", "tags": "genitive masculine plural superlative" },
+      { "form": "najboljima", "tags": "dative masculine plural superlative" }
+    ]
+  },
+  {
+    "lemma": "vruć",
+    "pos": "adj",
+    "ipa": null,
+    "gender": null,
+    "frequencyRank": 11951,
+    "forms": [
+      { "form": "vruća", "tags": "feminine nominative singular" },
+      { "form": "vruće", "tags": "neuter nominative singular" },
+      { "form": "vruću", "tags": "dative masculine singular" },
+      { "form": "vrućoj", "tags": "dative feminine singular" },
+      { "form": "vrućim", "tags": "instrumental masculine singular" },
+      { "form": "vrućom", "tags": "feminine instrumental singular" },
+      { "form": "vrući", "tags": "masculine nominative plural" },
+      { "form": "vrućih", "tags": "genitive masculine plural" },
+      { "form": "vrućima", "tags": "dative masculine plural" },
+      { "form": "vrućeg", "tags": "genitive masculine singular" },
+      { "form": "vrućega", "tags": "genitive masculine singular" },
+      { "form": "vrućem", "tags": "dative masculine singular" },
+      { "form": "vrućemu", "tags": "dative masculine singular" }
+    ]
+  },
+  {
+    "lemma": "obitelj",
+    "pos": "noun",
+    "ipa": "/obǐːteʎ/",
+    "gender": "f",
+    "frequencyRank": 433,
+    "forms": [
+      { "form": "obitelji", "tags": "nominative plural" },
+      { "form": "obiteljima", "tags": "dative plural" }
+    ]
+  },
+  {
+    "lemma": "majka",
+    "pos": "noun",
+    "ipa": "/mâːjka/",
+    "gender": "f",
+    "frequencyRank": 414,
+    "forms": [
+      { "form": "majke", "tags": "nominative plural" },
+      { "form": "majki", "tags": "genitive plural" },
+      { "form": "majci", "tags": "dative singular" },
+      { "form": "majkama", "tags": "dative plural" },
+      { "form": "majku", "tags": "accusative singular" },
+      { "form": "majko", "tags": "singular vocative" },
+      { "form": "majkom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "otac",
+    "pos": "noun",
+    "ipa": "/ǒtat͡s/",
+    "gender": "m",
+    "frequencyRank": 265,
+    "forms": [
+      { "form": "očevi", "tags": "nominative plural" },
+      { "form": "oci", "tags": "nominative plural" },
+      { "form": "oca", "tags": "genitive singular" },
+      { "form": "očeva", "tags": "genitive plural" },
+      { "form": "otaca", "tags": "genitive plural" },
+      { "form": "ocu", "tags": "dative singular" },
+      { "form": "očevima", "tags": "dative plural" },
+      { "form": "ocima", "tags": "dative plural" },
+      { "form": "očeve", "tags": "accusative plural" },
+      { "form": "oce", "tags": "accusative plural" },
+      { "form": "oče", "tags": "singular vocative" },
+      { "form": "ocem", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "brat",
+    "pos": "noun",
+    "ipa": "/brât/",
+    "gender": "m",
+    "frequencyRank": 589,
+    "forms": [
+      { "form": "brata", "tags": "genitive singular" },
+      { "form": "bratu", "tags": "dative singular" },
+      { "form": "brate", "tags": "singular vocative" },
+      { "form": "bratom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "sestra",
+    "pos": "noun",
+    "ipa": "/sěstra/",
+    "gender": "f",
+    "frequencyRank": 721,
+    "forms": [
+      { "form": "sestre", "tags": "nominative plural" },
+      { "form": "sestara", "tags": "genitive plural" },
+      { "form": "sestri", "tags": "dative singular" },
+      { "form": "sestrama", "tags": "dative plural" },
+      { "form": "sestru", "tags": "accusative singular" },
+      { "form": "sestro", "tags": "singular vocative" },
+      { "form": "sestrom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "sin",
+    "pos": "noun",
+    "ipa": "/sîːn/",
+    "gender": "m",
+    "frequencyRank": 471,
+    "forms": [
+      { "form": "sinovi", "tags": "nominative plural" },
+      { "form": "sina", "tags": "genitive singular" },
+      { "form": "sinova", "tags": "genitive plural" },
+      { "form": "sinu", "tags": "dative singular" },
+      { "form": "sinovima", "tags": "dative plural" },
+      { "form": "sinove", "tags": "accusative plural" },
+      { "form": "sine", "tags": "singular vocative" },
+      { "form": "sinom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "kći",
+    "pos": "noun",
+    "ipa": "/kt͡ɕîː/",
+    "gender": "f",
+    "frequencyRank": 1548,
+    "forms": [
+      { "form": "kćeri", "tags": "nominative plural" },
+      { "form": "kćerima", "tags": "dative plural" },
+      { "form": "kćer", "tags": "accusative singular" },
+      { "form": "kćerju", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "kuća",
+    "pos": "noun",
+    "ipa": "/kût͡ɕa/",
+    "gender": "f",
+    "frequencyRank": 748,
+    "forms": [
+      { "form": "kuće", "tags": "nominative plural" },
+      { "form": "kući", "tags": "dative singular" },
+      { "form": "kućama", "tags": "dative plural" },
+      { "form": "kuću", "tags": "accusative singular" },
+      { "form": "kućo", "tags": "singular vocative" },
+      { "form": "kućom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "vrata",
+    "pos": "noun",
+    "ipa": "/ʋrǎːta/",
+    "gender": "n",
+    "frequencyRank": 276,
+    "forms": [{ "form": "vratima", "tags": "dative plural" }]
+  },
+  {
+    "lemma": "prozor",
+    "pos": "noun",
+    "ipa": "/prǒːzor/",
+    "gender": "m",
+    "frequencyRank": 1391,
+    "forms": [
+      { "form": "prozori", "tags": "nominative plural" },
+      { "form": "prozora", "tags": "genitive singular" },
+      { "form": "prozoru", "tags": "dative singular" },
+      { "form": "prozorima", "tags": "dative plural" },
+      { "form": "prozore", "tags": "accusative plural" },
+      { "form": "prozorom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "kuhinja",
+    "pos": "noun",
+    "ipa": "/kûxiɲa/",
+    "gender": "f",
+    "frequencyRank": 6624,
+    "forms": [
+      { "form": "kuhinje", "tags": "nominative plural" },
+      { "form": "kuhinji", "tags": "dative singular" },
+      { "form": "kuhinjama", "tags": "dative plural" },
+      { "form": "kuhinju", "tags": "accusative singular" },
+      { "form": "kuhinjo", "tags": "singular vocative" },
+      { "form": "kuhinjom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "krevet",
+    "pos": "noun",
+    "ipa": "/krěʋet/",
+    "gender": "m",
+    "frequencyRank": 855,
+    "forms": [
+      { "form": "kreveti", "tags": "nominative plural" },
+      { "form": "kreveta", "tags": "genitive singular" },
+      { "form": "krevetu", "tags": "dative singular" },
+      { "form": "krevetima", "tags": "dative plural" },
+      { "form": "krevete", "tags": "accusative plural" },
+      { "form": "krevetom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "soba",
+    "pos": "noun",
+    "ipa": null,
+    "gender": "f",
+    "frequencyRank": 1123,
+    "forms": [
+      { "form": "sobe", "tags": "nominative plural" },
+      { "form": "sobi", "tags": "dative singular" },
+      { "form": "sobama", "tags": "dative plural" },
+      { "form": "sobu", "tags": "accusative singular" },
+      { "form": "sobo", "tags": "singular vocative" },
+      { "form": "sobom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "stolica",
+    "pos": "noun",
+    "ipa": "/stǒlit͡sa/",
+    "gender": "f",
+    "frequencyRank": 7140,
+    "forms": [
+      { "form": "stolice", "tags": "nominative plural" },
+      { "form": "stolici", "tags": "dative singular" },
+      { "form": "stolicama", "tags": "dative plural" },
+      { "form": "stolicu", "tags": "accusative singular" },
+      { "form": "stolicom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "gdje",
+    "pos": "adv",
+    "ipa": "/ɡdjê/",
+    "gender": null,
+    "frequencyRank": 63,
+    "forms": []
+  },
+  {
+    "lemma": "ovdje",
+    "pos": "adv",
+    "ipa": "/ǒːʋdje/",
+    "gender": null,
+    "frequencyRank": 44,
+    "forms": []
+  },
+  {
+    "lemma": "u",
+    "pos": "prep",
+    "ipa": "/u/",
+    "gender": null,
+    "frequencyRank": 6,
+    "forms": []
+  },
+  {
+    "lemma": "na",
+    "pos": "prep",
+    "ipa": "/na/",
+    "gender": null,
+    "frequencyRank": 10,
+    "forms": []
+  },
+  {
+    "lemma": "živjeti",
+    "pos": "verb",
+    "ipa": "/ʒǐːʋjeti/",
+    "gender": null,
+    "frequencyRank": 718,
+    "forms": [
+      { "form": "živim", "tags": "present singular" },
+      { "form": "živiš", "tags": "present singular" },
+      { "form": "živi", "tags": "present singular third-person" },
+      { "form": "živimo", "tags": "plural present" },
+      { "form": "živite", "tags": "plural present" },
+      { "form": "žive", "tags": "plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "velik",
+    "pos": "adj",
+    "ipa": "/ʋělik/",
+    "gender": null,
+    "frequencyRank": 1747,
+    "forms": [
+      { "form": "velika", "tags": "feminine indefinite nominative positive singular" },
+      { "form": "veliko", "tags": "indefinite neuter nominative positive singular" },
+      { "form": "velike", "tags": "feminine genitive indefinite positive singular" },
+      { "form": "veliku", "tags": "dative indefinite masculine positive singular" },
+      { "form": "velikoj", "tags": "dative feminine indefinite positive singular" },
+      {
+        "form": "velikim",
+        "tags": "indefinite instrumental masculine positive singular"
+      },
+      { "form": "velikom", "tags": "feminine indefinite instrumental positive singular" },
+      { "form": "veliki", "tags": "indefinite masculine nominative plural positive" },
+      { "form": "velikih", "tags": "genitive indefinite masculine plural positive" },
+      { "form": "velikima", "tags": "dative indefinite masculine plural positive" },
+      { "form": "velikog", "tags": "definite genitive masculine positive singular" },
+      { "form": "velikoga", "tags": "definite genitive masculine positive singular" },
+      { "form": "velikomu", "tags": "dative definite masculine positive singular" },
+      { "form": "velikome", "tags": "dative definite masculine positive singular" },
+      { "form": "veći", "tags": "comparative masculine nominative singular" },
+      { "form": "veća", "tags": "comparative feminine nominative singular" },
+      { "form": "veće", "tags": "comparative neuter nominative singular" },
+      { "form": "većeg", "tags": "comparative genitive masculine singular" },
+      { "form": "većega", "tags": "comparative genitive masculine singular" },
+      { "form": "većem", "tags": "comparative dative masculine singular" },
+      { "form": "većemu", "tags": "comparative dative masculine singular" },
+      { "form": "većoj", "tags": "comparative dative feminine singular" },
+      { "form": "veću", "tags": "accusative comparative feminine singular" },
+      { "form": "većim", "tags": "comparative instrumental masculine singular" },
+      { "form": "većom", "tags": "comparative feminine instrumental singular" },
+      { "form": "većih", "tags": "comparative genitive masculine plural" },
+      { "form": "većima", "tags": "comparative dative masculine plural" },
+      { "form": "najveći", "tags": "masculine nominative singular superlative" },
+      { "form": "najveća", "tags": "feminine nominative singular superlative" },
+      { "form": "najveće", "tags": "neuter nominative singular superlative" },
+      { "form": "najvećeg", "tags": "genitive masculine singular superlative" },
+      { "form": "najvećega", "tags": "genitive masculine singular superlative" },
+      { "form": "najvećem", "tags": "dative masculine singular superlative" },
+      { "form": "najvećemu", "tags": "dative masculine singular superlative" },
+      { "form": "najvećoj", "tags": "dative feminine singular superlative" },
+      { "form": "najveću", "tags": "accusative feminine singular superlative" },
+      { "form": "najvećim", "tags": "instrumental masculine singular superlative" },
+      { "form": "najvećom", "tags": "feminine instrumental singular superlative" },
+      { "form": "najvećih", "tags": "genitive masculine plural superlative" },
+      { "form": "najvećima", "tags": "dative masculine plural superlative" }
+    ]
+  },
+  {
+    "lemma": "mali",
+    "pos": "adj",
+    "ipa": null,
+    "gender": null,
+    "frequencyRank": 377,
+    "forms": []
+  },
+  {
+    "lemma": "pas",
+    "pos": "noun",
+    "ipa": "/pâs/",
+    "gender": "m",
+    "frequencyRank": 1028,
+    "forms": [
+      { "form": "psi", "tags": "nominative plural" },
+      { "form": "psa", "tags": "genitive singular" },
+      { "form": "pasa", "tags": "genitive plural" },
+      { "form": "psu", "tags": "dative singular" },
+      { "form": "psima", "tags": "dative plural" },
+      { "form": "pse", "tags": "accusative plural" },
+      { "form": "psom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "mačka",
+    "pos": "noun",
+    "ipa": "/mât͡ʃka/",
+    "gender": "f",
+    "frequencyRank": 3125,
+    "forms": [
+      { "form": "mačke", "tags": "nominative plural" },
+      { "form": "mačaka", "tags": "genitive plural" },
+      { "form": "mački", "tags": "genitive plural" },
+      { "form": "mačkama", "tags": "dative plural" },
+      { "form": "mačku", "tags": "accusative singular" },
+      { "form": "mačko", "tags": "singular vocative" },
+      { "form": "mačkom", "tags": "instrumental singular" }
+    ]
+  },
+  {
+    "lemma": "jedan",
+    "pos": "num",
+    "ipa": "/jědan/",
+    "gender": null,
+    "frequencyRank": 115,
+    "forms": [
+      { "form": "jedna", "tags": "feminine nominative singular" },
+      { "form": "jedno", "tags": "neuter nominative singular" },
+      { "form": "jedne", "tags": "feminine genitive singular" },
+      { "form": "jednu", "tags": "dative masculine singular" },
+      { "form": "jednoj", "tags": "dative feminine singular" },
+      { "form": "jednim", "tags": "instrumental masculine singular" },
+      { "form": "jednom", "tags": "feminine instrumental singular" },
+      { "form": "jedni", "tags": "masculine nominative plural" },
+      { "form": "jednih", "tags": "genitive masculine plural" },
+      { "form": "jednima", "tags": "dative masculine plural" },
+      { "form": "jednog", "tags": "genitive masculine singular" },
+      { "form": "jednoga", "tags": "genitive masculine singular" },
+      { "form": "jednomu", "tags": "dative masculine singular" },
+      { "form": "jednome", "tags": "dative masculine singular" }
+    ]
+  },
+  {
+    "lemma": "dva",
+    "pos": "num",
+    "ipa": "/dʋâː/",
+    "gender": null,
+    "frequencyRank": 181,
+    "forms": []
+  },
+  {
+    "lemma": "tri",
+    "pos": "num",
+    "ipa": "/trîː/",
+    "gender": null,
+    "frequencyRank": 216,
+    "forms": [
+      { "form": "triju", "tags": "genitive singular" },
+      { "form": "trima", "tags": "dative singular" }
+    ]
+  },
+  {
+    "lemma": "četiri",
+    "pos": "num",
+    "ipa": "/t͡ʃětri/",
+    "gender": null,
+    "frequencyRank": 563,
+    "forms": [
+      { "form": "četiriju", "tags": "genitive singular" },
+      { "form": "četirima", "tags": "dative singular" }
+    ]
+  },
+  {
+    "lemma": "pet",
+    "pos": "num",
+    "ipa": "/pêːt/",
+    "gender": null,
+    "frequencyRank": 425,
+    "forms": []
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "lemma": "prijatelj",
+    "pos": "noun",
+    "query": "friends laughing",
+    "id": 1835901,
+    "notWith": ["muškarac", "student", "sretan", "obitelj", "otac", "restoran"]
+  },
+  {
+    "lemma": "student",
+    "pos": "noun",
+    "query": "young woman smiling",
+    "id": 1807505,
+    "notWith": ["muškarac", "žena", "sretan", "obitelj"]
+  },
+  {
+    "lemma": "muškarac",
+    "pos": "noun",
+    "query": "man smiling beard",
+    "id": 1690965,
+    "notWith": ["sretan", "otac", "obitelj"]
+  },
+  {
+    "lemma": "žena",
+    "pos": "noun",
+    "query": "young woman smiling",
+    "id": 1839955,
+    "notWith": ["sretan", "majka", "obitelj", "piti", "jesti", "student"]
+  },
+  {
+    "lemma": "dječak",
+    "pos": "noun",
+    "query": "boy smiling",
+    "id": 1854308,
+    "notWith": ["umoran", "sretan", "otac", "majka", "obitelj"]
+  },
+  {
+    "lemma": "djevojčica",
+    "pos": "noun",
+    "query": "girl smiling",
+    "id": 3194977,
+    "notWith": ["umoran", "sretan", "majka", "otac", "obitelj"]
+  },
+  {
+    "lemma": "umoran",
+    "pos": "adj",
+    "query": "tired yawning",
+    "id": 470069,
+    "notWith": ["sretan"],
+    "crop": "centre"
+  },
+  {
+    "lemma": "sretan",
+    "pos": "adj",
+    "query": "happy laughing",
+    "id": 1868750,
+    "notWith": ["obitelj", "otac", "majka", "piti"]
+  },
+  {
+    "lemma": "jesti",
+    "pos": "verb",
+    "query": "eating food",
+    "id": 1560353,
+    "notWith": ["restoran", "večera", "doručak"]
+  },
+  {
+    "lemma": "piti",
+    "pos": "verb",
+    "query": "woman drinking water bottle",
+    "id": 4868160,
+    "notWith": ["voda"]
+  },
+  { "lemma": "kruh", "pos": "noun", "query": "bread loaf", "id": 9865309 },
+  { "lemma": "voda", "pos": "noun", "query": "glass of water", "id": 2032980 },
+  { "lemma": "mlijeko", "pos": "noun", "query": "glass milk", "id": 2474993 },
+  { "lemma": "kava", "pos": "noun", "query": "coffee cup", "id": 2714970 },
+  { "lemma": "čaj", "pos": "noun", "query": "tea cup", "id": 2325722 },
+  { "lemma": "jabuka", "pos": "noun", "query": "red apple", "id": 2788599 },
+  { "lemma": "naranča", "pos": "noun", "query": "orange fruit", "id": 1995056 },
+  {
+    "lemma": "voće",
+    "pos": "noun",
+    "query": "fruits",
+    "id": 4234047,
+    "notWith": ["jabuka", "naranča"]
+  },
+  { "lemma": "sir", "pos": "noun", "query": "cheese", "id": 10394798 },
+  { "lemma": "jaje", "pos": "noun", "query": "eggs", "id": 6035549 },
+  { "lemma": "meso", "pos": "noun", "query": "raw meat", "id": 4336736 },
+  { "lemma": "riba", "pos": "noun", "query": "cooked fish plate", "id": 4709068 },
+  {
+    "lemma": "restoran",
+    "pos": "noun",
+    "query": "restaurant tables people",
+    "id": 4298285,
+    "notWith": ["stol", "stolica"]
+  },
+  {
+    "lemma": "stol",
+    "pos": "noun",
+    "query": "wooden table furniture",
+    "id": 961102,
+    "crop": "whole"
+  },
+  {
+    "lemma": "večera",
+    "pos": "noun",
+    "query": "dinner table",
+    "id": 1433494,
+    "notWith": ["restoran", "stol", "stolica"]
+  },
+  {
+    "lemma": "doručak",
+    "pos": "noun",
+    "query": "breakfast",
+    "id": 1834984,
+    "notWith": ["kava", "jaje", "kruh", "meso", "večera", "restoran", "stol"]
+  },
+  {
+    "lemma": "obitelj",
+    "pos": "noun",
+    "query": "family together",
+    "id": 6398107,
+    "notWith": ["majka", "otac"]
+  },
+  { "lemma": "majka", "pos": "noun", "query": "mother child", "id": 3046494 },
+  { "lemma": "otac", "pos": "noun", "query": "father child", "id": 1835730 },
+  {
+    "lemma": "kuća",
+    "pos": "noun",
+    "query": "house",
+    "id": 1836070,
+    "notWith": ["vrata", "prozor"]
+  },
+  {
+    "lemma": "vrata",
+    "pos": "noun",
+    "query": "front door",
+    "id": 2788439,
+    "crop": "whole"
+  },
+  { "lemma": "prozor", "pos": "noun", "query": "window", "id": 2563976 },
+  {
+    "lemma": "kuhinja",
+    "pos": "noun",
+    "query": "kitchen interior",
+    "id": 2165756,
+    "notWith": ["stol", "stolica", "prozor"]
+  },
+  {
+    "lemma": "krevet",
+    "pos": "noun",
+    "query": "bed bedroom",
+    "id": 5664221,
+    "notWith": ["prozor", "stolica"]
+  },
+  {
+    "lemma": "soba",
+    "pos": "noun",
+    "query": "living room interior",
+    "id": 1835923,
+    "notWith": ["krevet", "stolica", "stol", "prozor", "kuhinja", "vrata", "kuća"]
+  },
+  { "lemma": "stolica", "pos": "noun", "query": "wooden chair", "id": 1840011 },
+  { "lemma": "pas", "pos": "noun", "query": "dog", "id": 1903313 },
+  { "lemma": "mačka", "pos": "noun", "query": "cat", "id": 8618301 }
+]

@@ -1,0 +1,186 @@
+{
+  "slug": "meeting-people",
+  "position": 1,
+  "cefrLevel": "A1",
+  "title": { "en": "Meeting people", "pl": "Pierwsze spotkanie" },
+  "grammarNote": {
+    "en": "## Sam, si, je\n\n| | to be |\n|---|---|\n| ja (I) | sam |\n| ti (you) | si |\n| on, ona (he, she) | je |\n\nYou usually leave the pronoun out: *Umoran sam* (I am tired). The short **sam, si, je** never comes first in a sentence, so say *Dobro sam*, not *Sam dobro*.\n\n## I am not\n\nThe negative is **nisam, nisi, nije**: *Nisam student* (I am not a student).\n\n## How to read it\n\n| Letter | Sounds like |\n|---|---|\n| č, ć | ch in church |\n| š | sh in she |\n| ž | s in pleasure |\n| đ | j in jeans |\n| j | y in yes |\n| c | ts in cats |",
+    "pl": "## Sam, si, je\n\n| | być |\n|---|---|\n| ja | sam |\n| ti | si |\n| on, ona | je |\n\nZaimek zwykle pomijasz, tak jak po polsku: *Umoran sam* (Jestem zmęczony). Krótkie **sam, si, je** nigdy nie stoi na początku zdania, dlatego mówimy *Dobro sam*, a nie *Sam dobro*.\n\n## Nie jestem\n\nPrzeczenie to **nisam, nisi, nije**: *Nisam student* (Nie jestem studentem).\n\n## Jak to czytać\n\n| Litera | Czytaj |\n|---|---|\n| č, ć | cz, ć |\n| š, ž | sz, ż |\n| đ | dź |\n| h | ch |\n| v | w |\n| lj, nj | l z i, ń |"
+  },
+  "lessons": [
+    {
+      "title": { "en": "Hello!", "pl": "Cześć!" },
+      "words": [
+        {
+          "lemma": "bok",
+          "pos": "intj",
+          "translation": { "en": "hi", "pl": "cześć" },
+          "accept": ["zdravo", "ćao"],
+          "tip": {
+            "en": "You say it both when you meet and when you leave.",
+            "pl": "Mówisz tak na powitanie i na pożegnanie."
+          }
+        },
+        {
+          "lemma": "hvala",
+          "pos": "intj",
+          "translation": { "en": "thank you", "pl": "dziękuję" },
+          "tip": { "pl": "Brzmi jak „chwała”." }
+        },
+        {
+          "lemma": "molim",
+          "pos": "verb",
+          "translation": { "en": "please", "pl": "proszę" }
+        },
+        {
+          "lemma": "da",
+          "pos": "particle",
+          "translation": { "en": "yes", "pl": "tak" },
+          "tip": { "pl": "Uwaga: to nie „daj”, tylko „tak”." }
+        },
+        { "lemma": "ne", "pos": "particle", "translation": { "en": "no", "pl": "nie" } },
+        {
+          "lemma": "dobar dan",
+          "pos": "phrase",
+          "translation": { "en": "good day", "pl": "dzień dobry" },
+          "tip": { "pl": "Kolejność jak w „dobry dzień”." }
+        },
+        {
+          "lemma": "laku noć",
+          "pos": "phrase",
+          "translation": { "en": "good night", "pl": "dobranoc" },
+          "tip": {
+            "en": "It literally means \"light night\".",
+            "pl": "Dosłownie „lekkiej nocy”."
+          }
+        },
+        {
+          "lemma": "doviđenja",
+          "pos": "intj",
+          "translation": { "en": "goodbye", "pl": "do widzenia" },
+          "tip": { "pl": "Prawie jak po polsku, tylko razem." }
+        }
+      ]
+    },
+    {
+      "title": { "en": "Who is it?", "pl": "Kto to jest?" },
+      "words": [
+        { "lemma": "ja", "pos": "pron", "translation": { "en": "I", "pl": "ja" } },
+        { "lemma": "ti", "pos": "pron", "translation": { "en": "you", "pl": "ty" } },
+        { "lemma": "biti", "pos": "verb", "translation": { "en": "to be", "pl": "być" } },
+        {
+          "lemma": "zvati se",
+          "pos": "verb",
+          "translation": { "en": "to be called", "pl": "nazywać się" },
+          "lookup": "zvati",
+          "tip": {
+            "en": "Zovem se Ana = my name is Ana.",
+            "pl": "Zovem se Ana = mam na imię Ana."
+          }
+        },
+        { "lemma": "ime", "pos": "noun", "translation": { "en": "name", "pl": "imię" } },
+        {
+          "lemma": "prijatelj",
+          "pos": "noun",
+          "translation": { "en": "friend", "pl": "przyjaciel" },
+          "tip": { "pl": "Czytaj „prijatel”, z miękkim l." },
+          "image": true
+        },
+        {
+          "lemma": "student",
+          "pos": "noun",
+          "translation": { "en": "student", "pl": "student" },
+          "image": true
+        },
+        {
+          "lemma": "tko",
+          "pos": "pron",
+          "translation": { "en": "who", "pl": "kto" },
+          "tip": { "pl": "To samo co „kto”, tylko litery zamieniły się miejscami." }
+        }
+      ]
+    },
+    {
+      "title": { "en": "He and she", "pl": "On i ona" },
+      "words": [
+        { "lemma": "on", "pos": "pron", "translation": { "en": "he", "pl": "on" } },
+        { "lemma": "ona", "pos": "pron", "translation": { "en": "she", "pl": "ona" } },
+        {
+          "lemma": "muškarac",
+          "pos": "noun",
+          "translation": { "en": "man", "pl": "mężczyzna" },
+          "image": true
+        },
+        {
+          "lemma": "žena",
+          "pos": "noun",
+          "translation": { "en": "woman", "pl": "kobieta" },
+          "tip": { "en": "It also means \"wife\".", "pl": "Znaczy też „żona”." },
+          "image": true
+        },
+        {
+          "lemma": "dječak",
+          "pos": "noun",
+          "translation": { "en": "boy", "pl": "chłopiec" },
+          "image": true
+        },
+        {
+          "lemma": "djevojčica",
+          "pos": "noun",
+          "translation": { "en": "girl", "pl": "dziewczynka" },
+          "image": true
+        },
+        {
+          "lemma": "čovjek",
+          "pos": "noun",
+          "translation": { "en": "person, man", "pl": "człowiek" }
+        }
+      ]
+    },
+    {
+      "title": { "en": "How are you?", "pl": "Jak się masz?" },
+      "words": [
+        {
+          "lemma": "kako",
+          "pos": "adv",
+          "translation": { "en": "how", "pl": "jak" },
+          "tip": { "pl": "Jako tako? Po chorwacku pytasz „kako”." }
+        },
+        {
+          "lemma": "dobro",
+          "pos": "adv",
+          "translation": { "en": "well", "pl": "dobrze" }
+        },
+        { "lemma": "loše", "pos": "adj", "translation": { "en": "badly", "pl": "źle" } },
+        {
+          "lemma": "vrlo",
+          "pos": "adv",
+          "translation": { "en": "very", "pl": "bardzo" },
+          "accept": ["jako"]
+        },
+        {
+          "lemma": "umoran",
+          "pos": "adj",
+          "translation": { "en": "tired", "pl": "zmęczony" },
+          "tip": { "pl": "Pomyśl o słowie „umordowany”." },
+          "image": true
+        },
+        {
+          "lemma": "sretan",
+          "pos": "adj",
+          "translation": { "en": "happy", "pl": "szczęśliwy" },
+          "image": true
+        },
+        {
+          "lemma": "danas",
+          "pos": "adv",
+          "translation": { "en": "today", "pl": "dzisiaj" },
+          "tip": {
+            "en": "Dan means day, so danas is today.",
+            "pl": "Dan to dzień, więc danas to dziś."
+          }
+        }
+      ]
+    }
+  ]
+}

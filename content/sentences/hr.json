@@ -1,0 +1,935 @@
+[
+  {
+    "id": "hr-1-1-1",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "pl": "Dzień dobry, poproszę kawę.",
+    "accept": ["Dobar dan, kavu, molim."],
+    "text": "Dobar dan, molim kavu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-1-1-1-en",
+      "text": "Good day, a coffee, please.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-1-2",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "pl": "Tak, dziękuję.",
+    "text": "Da, hvala.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-1-1-2-en", "text": "Yes, thank you.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-1-3",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "pl": "Nie, dziękuję.",
+    "text": "Ne, hvala.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-1-1-3-en", "text": "No, thank you.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-1-4",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "pl": "Dziękuję i do widzenia!",
+    "text": "Hvala i doviđenja!",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-1-1-4-en",
+      "text": "Thank you and goodbye!",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-1-5",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "pl": "Dziękuję i dobranoc!",
+    "text": "Hvala i laku noć!",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-1-1-5-en",
+      "text": "Thank you and good night!",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-2-1",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "Jak masz na imię?",
+    "accept": ["Kako se ti zoveš?", "Kako ti je ime?", "Koje je tvoje ime?"],
+    "acceptEn": ["Kako se zovete?"],
+    "text": "Kako se zoveš?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-1-2-1-en", "text": "What is your name?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-2-2",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "Mam na imię Ana.",
+    "accept": ["Ja se zovem Ana.", "Moje ime je Ana.", "Ime mi je Ana."],
+    "text": "Zovem se Ana.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-1-2-2-en", "text": "My name is Ana.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-2-3",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "Kto to jest?",
+    "accept": ["Tko je ovo?"],
+    "text": "Tko je to?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-1-2-3-en", "text": "Who is it?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-2-4",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "Jestem studentem, a ty?",
+    "accept": ["Student sam, a ti?"],
+    "acceptEn": ["Ja sam studentica, a ti?", "Studentica sam, a ti?"],
+    "text": "Ja sam student, a ti?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-1-2-4-en",
+      "text": "I am a student, and you?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-2-5",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "To jest mój przyjaciel.",
+    "accept": ["Ovo je moj prijatelj."],
+    "acceptEn": ["To je moja prijateljica.", "Ovo je moja prijateljica."],
+    "text": "To je moj prijatelj.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-1-2-5-en", "text": "This is my friend.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-2-6",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "Jesteś moim przyjacielem.",
+    "accept": ["Moj si prijatelj."],
+    "acceptEn": ["Ti si moja prijateljica."],
+    "text": "Ti si moj prijatelj.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-1-2-6-en", "text": "You are my friend.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-3-1",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "Kim ona jest?",
+    "text": "Tko je ona?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-1-3-1-en", "text": "Who is she?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-3-2",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "On jest moim przyjacielem.",
+    "text": "On je moj prijatelj.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-1-3-2-en", "text": "He is my friend.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-3-3",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "Ten mężczyzna jest studentem.",
+    "accept": [
+      "Ovaj muškarac je student.",
+      "Taj je muškarac student.",
+      "Ovaj je muškarac student."
+    ],
+    "text": "Taj muškarac je student.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-1-3-3-en",
+      "text": "That man is a student.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-3-4",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "Ta kobieta ma na imię Ana.",
+    "accept": ["Ova žena se zove Ana.", "Ta se žena zove Ana.", "Ova se žena zove Ana."],
+    "text": "Ta žena se zove Ana.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-1-3-4-en",
+      "text": "That woman is called Ana.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-3-5",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "Chłopiec ma na imię Ivan.",
+    "accept": ["Ime dječaka je Ivan."],
+    "text": "Dječak se zove Ivan.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-1-3-5-en",
+      "text": "The boy is called Ivan.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-3-6",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "On jest dobrym człowiekiem.",
+    "accept": ["Dobar je čovjek."],
+    "acceptEn": ["On je dobar muškarac."],
+    "text": "On je dobar čovjek.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-1-3-6-en", "text": "He is a good man.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-3-7",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "To jest dziewczynka, a nie chłopiec.",
+    "accept": ["To je djevojčica, ne dječak.", "Ovo je djevojčica, a ne dječak."],
+    "text": "To je djevojčica, a ne dječak.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-1-3-7-en",
+      "text": "It is a girl, not a boy.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-4-1",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Jak się dzisiaj masz?",
+    "accept": ["Kako si ti danas?"],
+    "acceptEn": ["Kako ste danas?"],
+    "text": "Kako si danas?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-1-4-1-en", "text": "How are you today?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-4-2",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Dobrze, dziękuję.",
+    "accept": ["Ja sam dobro, hvala.", "Dobro, hvala."],
+    "text": "Dobro sam, hvala.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-1-4-2-en", "text": "I am well, thank you.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-4-3",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Dzisiaj jestem bardzo zmęczony.",
+    "accept": [
+      "Vrlo sam umoran danas.",
+      "Danas sam jako umoran.",
+      "Ja sam danas vrlo umoran.",
+      "Jako sam umoran danas."
+    ],
+    "acceptEn": ["Danas sam vrlo umorna.", "Danas sam jako umorna."],
+    "text": "Danas sam vrlo umoran.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-1-4-3-en",
+      "text": "Today I am very tired.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-4-4",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "On nie jest szczęśliwy.",
+    "text": "On nije sretan.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-1-4-4-en", "text": "He is not happy.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-4-5",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Jesteś szczęśliwy?",
+    "accept": ["Jesi li ti sretan?", "Jesi sretan?"],
+    "acceptEn": ["Jesi li sretna?", "Jeste li sretni?"],
+    "text": "Jesi li sretan?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-1-4-5-en", "text": "Are you happy?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-1-4-6",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Nieźle!",
+    "text": "Nije loše!",
+    "author": "LinguaApp",
+    "en": { "id": "hr-1-4-6-en", "text": "Not bad!", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-1-1",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Piję kawę z mlekiem.",
+    "accept": ["Ja pijem kavu s mlijekom."],
+    "text": "Pijem kavu s mlijekom.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-2-1-1-en",
+      "text": "I drink coffee with milk.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-1-2",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Kobieta je chleb.",
+    "text": "Žena jede kruh.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-2-1-2-en",
+      "text": "The woman is eating bread.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-1-3",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Chłopiec pije mleko.",
+    "text": "Dječak pije mlijeko.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-2-1-3-en",
+      "text": "The boy is drinking milk.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-1-4",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Nie piję herbaty.",
+    "accept": ["Ja ne pijem čaj."],
+    "text": "Ne pijem čaj.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-2-1-4-en", "text": "I do not drink tea.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-1-5",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Pijesz kawę?",
+    "accept": ["Ti piješ kavu?", "Piješ kavu?", "Piješ li ti kavu?"],
+    "acceptEn": ["Pijete li kavu?"],
+    "text": "Piješ li kavu?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-2-1-5-en", "text": "Do you drink coffee?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-1-6",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Poproszę wodę.",
+    "accept": ["Molim vodu."],
+    "text": "Vodu, molim.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-2-1-6-en", "text": "Water, please.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-2-1",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Dziewczynka je jabłko.",
+    "text": "Djevojčica jede jabuku.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-2-2-1-en",
+      "text": "The girl is eating an apple.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-2-2",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Jesz mięso?",
+    "accept": ["Jedeš meso?", "Ti jedeš meso?"],
+    "acceptEn": ["Jedete li meso?"],
+    "text": "Jedeš li meso?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-2-2-2-en", "text": "Do you eat meat?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-2-3",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Nie jem ryb.",
+    "accept": ["Ja ne jedem ribu.", "Ne jedem ribe."],
+    "text": "Ne jedem ribu.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-2-2-3-en", "text": "I do not eat fish.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-2-4",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Poproszę chleb, ser i jajko.",
+    "accept": ["Molim kruh, sir i jaje."],
+    "text": "Kruh, sir i jaje, molim.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-2-2-4-en",
+      "text": "Bread, cheese and an egg, please.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-2-5",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Pomarańcza to owoc.",
+    "text": "Naranča je voće.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-2-2-5-en", "text": "An orange is a fruit.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-2-6",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Jabłko jest dobre.",
+    "text": "Jabuka je dobra.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-2-2-6-en", "text": "The apple is good.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-3-1",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "Chcę chleb z serem.",
+    "accept": ["Ja želim kruh sa sirom.", "Hoću kruh sa sirom."],
+    "text": "Želim kruh sa sirom.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-2-3-1-en",
+      "text": "I want bread with cheese.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-3-2",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "Chcesz kawę czy herbatę?",
+    "accept": ["Želiš kavu ili čaj?", "Hoćeš li kavu ili čaj?", "Hoćeš kavu ili čaj?"],
+    "acceptEn": ["Želite li kavu ili čaj?"],
+    "text": "Želiš li kavu ili čaj?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-2-3-2-en",
+      "text": "Do you want coffee or tea?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-3-3",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "Lubię kawę z mlekiem.",
+    "accept": ["Ja volim kavu s mlijekom."],
+    "text": "Volim kavu s mlijekom.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-2-3-3-en",
+      "text": "I like coffee with milk.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-3-4",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "Jestem głodny i spragniony.",
+    "accept": ["Ja sam gladan i žedan.", "Gladan i žedan sam."],
+    "acceptEn": ["Gladna sam i žedna.", "Ja sam gladna i žedna."],
+    "text": "Gladan sam i žedan.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-2-3-4-en",
+      "text": "I am hungry and thirsty.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-3-5",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "Nie jestem głodny.",
+    "accept": ["Ja nisam gladan."],
+    "acceptEn": ["Nisam gladna.", "Ja nisam gladna."],
+    "text": "Nisam gladan.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-2-3-5-en", "text": "I am not hungry.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-3-6",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "Czy mają państwo rybę?",
+    "accept": ["Da li imate ribu?", "Imate ribu?"],
+    "acceptEn": ["Imaš li ribu?"],
+    "text": "Imate li ribu?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-2-3-6-en", "text": "Do you have fish?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-4-1",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Poproszę rachunek.",
+    "accept": ["Molim račun.", "Molim vas račun.", "Račun, molim vas."],
+    "text": "Račun, molim.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-2-4-1-en", "text": "The bill, please.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-4-2",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Poproszę stolik dla dwojga.",
+    "accept": ["Molim stol za dvoje."],
+    "acceptEn": ["Stol za dva, molim."],
+    "text": "Stol za dvoje, molim.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-2-4-2-en",
+      "text": "A table for two, please.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-4-3",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Kawa jest gorąca.",
+    "accept": ["Ova kava je vruća."],
+    "text": "Kava je vruća.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-2-4-3-en", "text": "The coffee is hot.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-4-4",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Kolacja jest bardzo dobra.",
+    "accept": ["Večera je jako dobra.", "Večera je vrlo ukusna."],
+    "text": "Večera je vrlo dobra.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-2-4-4-en",
+      "text": "The dinner is very good.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-4-5",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "To jest dobra restauracja.",
+    "accept": ["Ovo je dobar restoran."],
+    "text": "To je dobar restoran.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-2-4-5-en",
+      "text": "This is a good restaurant.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-2-4-6",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Na śniadanie jem jajka.",
+    "accept": ["Jedem jaja za doručak."],
+    "text": "Za doručak jedem jaja.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-2-4-6-en",
+      "text": "For breakfast I eat eggs.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-1-1",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Mam brata i siostrę.",
+    "accept": ["Ja imam brata i sestru.", "Imam sestru i brata."],
+    "text": "Imam brata i sestru.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-3-1-1-en",
+      "text": "I have a brother and a sister.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-1-2",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Moja mama lubi herbatę.",
+    "accept": ["Moja mama voli čaj."],
+    "text": "Moja majka voli čaj.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-3-1-2-en", "text": "My mother likes tea.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-1-3",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Mój ojciec ma na imię Marko.",
+    "accept": ["Moj se otac zove Marko.", "Moj tata se zove Marko."],
+    "text": "Moj otac se zove Marko.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-3-1-3-en",
+      "text": "My father is called Marko.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-1-4",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Ona ma syna i córkę.",
+    "accept": ["Ona ima sina i kćerku.", "Ima sina i kćer."],
+    "text": "Ona ima sina i kćer.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-3-1-4-en",
+      "text": "She has a son and a daughter.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-1-5",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "To jest moja rodzina.",
+    "accept": ["To je moja obitelj."],
+    "text": "Ovo je moja obitelj.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-3-1-5-en", "text": "This is my family.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-1-6",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Masz brata?",
+    "accept": ["Imaš brata?", "Imaš li ti brata?"],
+    "acceptEn": ["Imate li brata?"],
+    "text": "Imaš li brata?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-3-1-6-en",
+      "text": "Do you have a brother?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-2-1",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "Mama jest w kuchni.",
+    "accept": ["Mama je u kuhinji."],
+    "text": "Majka je u kuhinji.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-3-2-1-en",
+      "text": "Mother is in the kitchen.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-2-2",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "Pokój ma jedno okno.",
+    "text": "Soba ima jedan prozor.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-3-2-2-en",
+      "text": "The room has one window.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-2-3",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "Stół i krzesło są w pokoju.",
+    "accept": ["U sobi su stol i stolica."],
+    "text": "Stol i stolica su u sobi.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-3-2-3-en",
+      "text": "The table and the chair are in the room.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-2-4",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "Drzwi są otwarte.",
+    "text": "Vrata su otvorena.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-3-2-4-en", "text": "The door is open.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-2-5",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "Mój dom jest duży.",
+    "accept": ["Moja je kuća velika.", "Moj dom je velik."],
+    "text": "Moja kuća je velika.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-3-2-5-en", "text": "My house is big.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-2-6",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "Chcę dobre łóżko.",
+    "accept": ["Ja želim dobar krevet.", "Hoću dobar krevet."],
+    "text": "Želim dobar krevet.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-3-2-6-en", "text": "I want a good bed.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-3-1",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Gdzie mieszkasz?",
+    "accept": ["Gdje ti živiš?", "Gdje stanuješ?"],
+    "acceptEn": ["Gdje živite?"],
+    "text": "Gdje živiš?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-3-3-1-en", "text": "Where do you live?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-3-2",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Mieszkam w Zagrzebiu.",
+    "accept": ["Ja živim u Zagrebu.", "Stanujem u Zagrebu."],
+    "text": "Živim u Zagrebu.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-3-3-2-en", "text": "I live in Zagreb.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-3-3",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Jabłko jest na stole.",
+    "accept": ["Na stolu je jabuka."],
+    "text": "Jabuka je na stolu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-3-3-3-en",
+      "text": "The apple is on the table.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-3-4",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Mój pokój jest mały.",
+    "accept": ["Moja je soba mala."],
+    "text": "Moja soba je mala.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-3-3-4-en", "text": "My room is small.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-3-5",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Tutaj jest mój dom.",
+    "accept": ["Moja kuća je ovdje.", "Tu je moja kuća."],
+    "text": "Ovdje je moja kuća.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-3-3-5-en", "text": "Here is my house.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-3-6",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Gdzie jest kuchnia?",
+    "text": "Gdje je kuhinja?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-3-3-6-en", "text": "Where is the kitchen?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-4-1",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Mam psa i kota.",
+    "accept": ["Ja imam psa i mačku.", "Imam mačku i psa."],
+    "text": "Imam psa i mačku.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-3-4-1-en",
+      "text": "I have a dog and a cat.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-4-2",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Kot jest na łóżku.",
+    "accept": ["Na krevetu je mačka."],
+    "text": "Mačka je na krevetu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-3-4-2-en",
+      "text": "The cat is on the bed.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-4-3",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Pies pije wodę.",
+    "text": "Pas pije vodu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-3-4-3-en",
+      "text": "The dog is drinking water.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-4-4",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Mamy dwa psy.",
+    "accept": ["Mi imamo dva psa."],
+    "text": "Imamo dva psa.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-3-4-4-en", "text": "We have two dogs.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-4-5",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Poproszę trzy jabłka.",
+    "accept": ["Tri jabuke, molim."],
+    "text": "Molim tri jabuke.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-3-4-5-en", "text": "Three apples, please.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-3-4-6",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Mój pies jest mały.",
+    "accept": ["Moj pas je malen.", "Moj je pas malen."],
+    "text": "Moj pas je mali.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-3-4-6-en", "text": "My dog is small.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  }
+]

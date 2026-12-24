@@ -1,0 +1,6 @@
+.next
+src/generated
+prisma/migrations
+package-lock.json
+CLAUDE.md
+AGENTS.md

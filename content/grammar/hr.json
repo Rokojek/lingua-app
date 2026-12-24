@@ -1,0 +1,722 @@
+[
+  {
+    "unit": "meeting-people",
+    "lesson": 1,
+    "title": {
+      "pl": "Dobar, dobra, dobro",
+      "en": "Good: dobar, dobra, dobro"
+    },
+    "rule": {
+      "pl": "Męskie: dobar. Żeńskie: dobra. Nijakie: dobro.",
+      "en": "Masculine: dobar. Feminine: dobra. Neuter: dobro."
+    },
+    "note": {
+      "pl": "Przymiotnik dopasowuje się do rzeczy, tak jak po polsku: *dobry*, *dobra*, *dobre*.\n\n| Rodzaj | Przykład |\n|---|---|\n| męski | dob**ar** dan |\n| żeński | dob**ra** večer |\n| nijaki | dob**ro** jutro |",
+      "en": "Every Croatian noun is masculine, feminine or neuter. The word for \"good\" changes with it.\n\n| Gender | Example |\n|---|---|\n| masculine | dob**ar** dan (good day) |\n| feminine | dob**ra** večer (good evening) |\n| neuter | dob**ro** jutro (good morning) |"
+    },
+    "questions": [
+      {
+        "text": "___ dan!",
+        "pl": "Dzień dobry!",
+        "en": "Good day!",
+        "answer": "Dobar",
+        "wrong": ["Dobra", "Dobro"]
+      },
+      {
+        "text": "___ jutro!",
+        "pl": "Dzień dobry! (rano)",
+        "en": "Good morning!",
+        "answer": "Dobro",
+        "wrong": ["Dobar", "Dobra"]
+      },
+      {
+        "text": "___ večer!",
+        "pl": "Dobry wieczór!",
+        "en": "Good evening!",
+        "answer": "Dobra",
+        "wrong": ["Dobar", "Dobro"]
+      },
+      {
+        "text": "To je ___ kava.",
+        "pl": "To jest dobra kawa.",
+        "en": "This is good coffee.",
+        "answer": "dobra",
+        "wrong": ["dobar", "dobro"]
+      },
+      {
+        "text": "To je ___ prijatelj.",
+        "pl": "To jest dobry przyjaciel.",
+        "en": "This is a good friend.",
+        "answer": "dobar",
+        "wrong": ["dobra", "dobro"]
+      },
+      {
+        "text": "To je ___ mlijeko.",
+        "pl": "To jest dobre mleko.",
+        "en": "This is good milk.",
+        "answer": "dobro",
+        "wrong": ["dobar", "dobra"]
+      }
+    ]
+  },
+  {
+    "unit": "meeting-people",
+    "lesson": 2,
+    "title": {
+      "pl": "Jestem, jesteś, jest",
+      "en": "I am, you are, he is"
+    },
+    "rule": {
+      "pl": "Ja sam, ti si, on je, ona je.",
+      "en": "Ja sam, ti si, on je, ona je."
+    },
+    "note": {
+      "pl": "| | być |\n|---|---|\n| ja | **sam** |\n| ti | **si** |\n| on, ona, to | **je** |\n\nTe krótkie słowa nie stoją na początku zdania. Mówisz *Ja sam Ana* albo *Student sam*, ale nigdy *Sam student*.",
+      "en": "| | to be |\n|---|---|\n| ja (I) | **sam** |\n| ti (you) | **si** |\n| on, ona, to (he, she, it) | **je** |\n\nThese short words never come first. Say *Ja sam Ana* or *Student sam*, but never *Sam student*."
+    },
+    "questions": [
+      {
+        "text": "Ja ___ student.",
+        "pl": "Jestem studentem.",
+        "en": "I am a student.",
+        "answer": "sam",
+        "wrong": ["si", "je"]
+      },
+      {
+        "text": "Ti ___ moj prijatelj.",
+        "pl": "Jesteś moim przyjacielem.",
+        "en": "You are my friend.",
+        "answer": "si",
+        "wrong": ["sam", "je"]
+      },
+      {
+        "text": "On ___ student.",
+        "pl": "On jest studentem.",
+        "en": "He is a student.",
+        "answer": "je",
+        "wrong": ["sam", "si"]
+      },
+      {
+        "text": "Tko ___ to?",
+        "pl": "Kto to jest?",
+        "en": "Who is it?",
+        "answer": "je",
+        "wrong": ["si", "sam"]
+      },
+      {
+        "text": "Ja ___ Ana.",
+        "pl": "Jestem Ana.",
+        "en": "I am Ana.",
+        "answer": "sam",
+        "wrong": ["je", "si"]
+      },
+      {
+        "text": "___",
+        "pl": "Jestem studentem.",
+        "en": "I am a student.",
+        "answer": "Student sam.",
+        "wrong": ["Sam student."]
+      }
+    ]
+  },
+  {
+    "unit": "meeting-people",
+    "lesson": 3,
+    "title": {
+      "pl": "Ten, ta, to",
+      "en": "That: taj, ta, to"
+    },
+    "rule": {
+      "pl": "Taj muškarac, ta žena, to ime.",
+      "en": "Taj muškarac, ta žena, to ime."
+    },
+    "note": {
+      "pl": "Prawie jak po polsku:\n\n| Polski | Chorwacki |\n|---|---|\n| ten mężczyzna | **taj** muškarac |\n| ta kobieta | **ta** žena |\n| to imię | **to** ime |",
+      "en": "The word for \"that\" changes with the gender of the noun:\n\n| Gender | Example |\n|---|---|\n| masculine | **taj** muškarac (that man) |\n| feminine | **ta** žena (that woman) |\n| neuter | **to** ime (that name) |"
+    },
+    "questions": [
+      {
+        "text": "___ muškarac je student.",
+        "pl": "Ten mężczyzna jest studentem.",
+        "en": "That man is a student.",
+        "answer": "Taj",
+        "wrong": ["Ta", "To"]
+      },
+      {
+        "text": "___ žena se zove Ana.",
+        "pl": "Ta kobieta ma na imię Ana.",
+        "en": "That woman is called Ana.",
+        "answer": "Ta",
+        "wrong": ["Taj", "To"]
+      },
+      {
+        "text": "___ dječak se zove Ivan.",
+        "pl": "Ten chłopiec ma na imię Ivan.",
+        "en": "That boy is called Ivan.",
+        "answer": "Taj",
+        "wrong": ["Ta", "To"]
+      },
+      {
+        "text": "___ djevojčica se zove Ana.",
+        "pl": "Ta dziewczynka ma na imię Ana.",
+        "en": "That girl is called Ana.",
+        "answer": "Ta",
+        "wrong": ["Taj", "To"]
+      },
+      {
+        "text": "___ čovjek je dobar.",
+        "pl": "Ten człowiek jest dobry.",
+        "en": "That man is good.",
+        "answer": "Taj",
+        "wrong": ["To", "Ta"]
+      },
+      {
+        "text": "___ ime je dobro.",
+        "pl": "To imię jest dobre.",
+        "en": "That name is good.",
+        "answer": "To",
+        "wrong": ["Taj", "Ta"]
+      }
+    ]
+  },
+  {
+    "unit": "meeting-people",
+    "lesson": 4,
+    "title": {
+      "pl": "Nie jestem",
+      "en": "I am not"
+    },
+    "rule": {
+      "pl": "Ja nisam, ti nisi, on nije, ona nije.",
+      "en": "Ja nisam, ti nisi, on nije, ona nije."
+    },
+    "note": {
+      "pl": "Przeczenie to jedno słowo:\n\n| Jestem | Nie jestem |\n|---|---|\n| sam | **nisam** |\n| si | **nisi** |\n| je | **nije** |\n\nTo słowo może stać na początku: *Nisam umoran.*",
+      "en": "The negative is one word:\n\n| I am | I am not |\n|---|---|\n| sam | **nisam** |\n| si | **nisi** |\n| je | **nije** |\n\nThis word can come first: *Nisam umoran.* (I am not tired.)"
+    },
+    "questions": [
+      {
+        "text": "Ja ___ umoran.",
+        "pl": "Nie jestem zmęczony.",
+        "en": "I am not tired.",
+        "answer": "nisam",
+        "wrong": ["nisi", "nije"]
+      },
+      {
+        "text": "Ti ___ student.",
+        "pl": "Nie jesteś studentem.",
+        "en": "You are not a student.",
+        "answer": "nisi",
+        "wrong": ["nisam", "nije"]
+      },
+      {
+        "text": "On ___ sretan.",
+        "pl": "On nie jest szczęśliwy.",
+        "en": "He is not happy.",
+        "answer": "nije",
+        "wrong": ["nisi", "nisam"]
+      },
+      {
+        "text": "To ___ moj prijatelj.",
+        "pl": "To nie jest mój przyjaciel.",
+        "en": "This is not my friend.",
+        "answer": "nije",
+        "wrong": ["nisam", "nisi"]
+      },
+      {
+        "text": "Danas ___ sretan.",
+        "pl": "Dzisiaj nie jestem szczęśliwy.",
+        "en": "Today I am not happy.",
+        "answer": "nisam",
+        "wrong": ["nije", "nisi"]
+      },
+      {
+        "text": "Ona ___ Ana.",
+        "pl": "Ona to nie Ana.",
+        "en": "She is not Ana.",
+        "answer": "nije",
+        "wrong": ["nisam", "nisi"]
+      }
+    ]
+  },
+  {
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "title": {
+      "pl": "Piję, pijesz, pije",
+      "en": "I drink, you drink, he drinks"
+    },
+    "rule": {
+      "pl": "Ja: -m. Ti: -š. On, ona: bez końcówki.",
+      "en": "Ja: -m. Ti: -š. On, ona: no ending."
+    },
+    "note": {
+      "pl": "Końcówka mówi, kto to robi:\n\n| | pić | jeść |\n|---|---|---|\n| ja | pije**m** | jede**m** |\n| ti | pije**š** | jede**š** |\n| on, ona | pije | jede |\n\nDlatego *ja* i *ti* możesz pominąć.",
+      "en": "The ending tells you who does it:\n\n| | to drink | to eat |\n|---|---|---|\n| ja (I) | pije**m** | jede**m** |\n| ti (you) | pije**š** | jede**š** |\n| on, ona (he, she) | pije | jede |\n\nThat is why you can leave out *ja* and *ti*."
+    },
+    "questions": [
+      {
+        "text": "Ja ___ vodu.",
+        "pl": "Piję wodę.",
+        "en": "I drink water.",
+        "answer": "pijem",
+        "wrong": ["piješ", "pije"]
+      },
+      {
+        "text": "Ti ___ kavu.",
+        "pl": "Pijesz kawę.",
+        "en": "You drink coffee.",
+        "answer": "piješ",
+        "wrong": ["pijem", "pije"]
+      },
+      {
+        "text": "Dječak ___ mlijeko.",
+        "pl": "Chłopiec pije mleko.",
+        "en": "The boy is drinking milk.",
+        "answer": "pije",
+        "wrong": ["pijem", "piješ"]
+      },
+      {
+        "text": "Žena ___ kruh.",
+        "pl": "Kobieta je chleb.",
+        "en": "The woman is eating bread.",
+        "answer": "jede",
+        "wrong": ["jedem", "jedeš"]
+      },
+      {
+        "text": "Ne ___ čaj.",
+        "pl": "Nie piję herbaty.",
+        "en": "I do not drink tea.",
+        "answer": "pijem",
+        "wrong": ["piješ", "pije"]
+      },
+      {
+        "text": "Ti ___ kruh.",
+        "pl": "Jesz chleb.",
+        "en": "You are eating bread.",
+        "answer": "jedeš",
+        "wrong": ["jede", "jedem"]
+      }
+    ]
+  },
+  {
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "title": {
+      "pl": "Kogo? Co? Kava, kavu",
+      "en": "Objects: kava, kavu"
+    },
+    "rule": {
+      "pl": "Gdy coś jesz, pijesz albo masz, żeńskie -a zmienia się w -u.",
+      "en": "When you eat, drink or have something, feminine -a becomes -u."
+    },
+    "note": {
+      "pl": "Po polsku mówisz *kawa*, ale *piję kawę*. Po chorwacku działa to tak samo:\n\n| Co to? | Co jem, co piję? |\n|---|---|\n| kav**a** | Pijem kav**u** |\n| rib**a** | Jedem rib**u** |\n| kruh | Jedem kruh |\n| mlijeko | Pijem mlijeko |\n\nZmienia się tylko końcówka **-a**.",
+      "en": "When you do something to a thing, the feminine ending **-a** becomes **-u**:\n\n| What is it? | What do I eat or drink? |\n|---|---|\n| kav**a** (coffee) | Pijem kav**u** |\n| rib**a** (fish) | Jedem rib**u** |\n| kruh (bread) | Jedem kruh |\n| mlijeko (milk) | Pijem mlijeko |\n\nThe other things stay the same."
+    },
+    "questions": [
+      {
+        "text": "Pijem ___.",
+        "pl": "Piję kawę.",
+        "en": "I drink coffee.",
+        "answer": "kavu",
+        "wrong": ["kava", "kavom"]
+      },
+      {
+        "text": "Djevojčica jede ___.",
+        "pl": "Dziewczynka je jabłko.",
+        "en": "The girl is eating an apple.",
+        "answer": "jabuku",
+        "wrong": ["jabuka", "jabukom"]
+      },
+      {
+        "text": "Ne jedem ___.",
+        "pl": "Nie jem ryb.",
+        "en": "I do not eat fish.",
+        "answer": "ribu",
+        "wrong": ["riba", "ribom"]
+      },
+      {
+        "text": "Jedem ___.",
+        "pl": "Jem chleb.",
+        "en": "I am eating bread.",
+        "answer": "kruh",
+        "wrong": ["kruhu", "kruhom"]
+      },
+      {
+        "text": "Pijem ___.",
+        "pl": "Piję wodę.",
+        "en": "I drink water.",
+        "answer": "vodu",
+        "wrong": ["voda", "vodom"]
+      },
+      {
+        "text": "Jedem ___.",
+        "pl": "Jem pomarańczę.",
+        "en": "I am eating an orange.",
+        "answer": "naranču",
+        "wrong": ["naranča", "narančom"]
+      }
+    ]
+  },
+  {
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "title": {
+      "pl": "Jak zadać pytanie?",
+      "en": "How to ask a question"
+    },
+    "rule": {
+      "pl": "Najpierw czasownik, zaraz po nim li.",
+      "en": "First the verb, then li right after it."
+    },
+    "note": {
+      "pl": "Polskie *czy* to chorwackie **li**. Stoi zaraz po czasowniku:\n\n| Zdanie | Pytanie |\n|---|---|\n| Želiš čaj. | Želiš **li** čaj? |\n| Imate ribu. | Imate **li** ribu? |\n| Gladan si. | Jesi **li** gladan? |\n\nW pytaniu krótkie *si* zmienia się w **jesi**.",
+      "en": "To ask a yes or no question, put **li** right after the verb:\n\n| Sentence | Question |\n|---|---|\n| Želiš čaj. | Želiš **li** čaj? (Do you want tea?) |\n| Imate ribu. | Imate **li** ribu? (Do you have fish?) |\n| Gladan si. | Jesi **li** gladan? (Are you hungry?) |\n\nIn a question the short *si* becomes **jesi**."
+    },
+    "questions": [
+      {
+        "text": "Želiš ___ čaj?",
+        "pl": "Chcesz herbatę?",
+        "en": "Do you want tea?",
+        "answer": "li",
+        "wrong": ["je", "ili"]
+      },
+      {
+        "text": "___",
+        "pl": "Chcesz kawę?",
+        "en": "Do you want coffee?",
+        "answer": "Želiš li kavu?",
+        "wrong": ["Li želiš kavu?", "Želiš kavu li?"]
+      },
+      {
+        "text": "___ li kruh?",
+        "pl": "Chcesz chleb?",
+        "en": "Do you want bread?",
+        "answer": "Želiš",
+        "wrong": ["Želim", "Željeti"]
+      },
+      {
+        "text": "___ li gladan?",
+        "pl": "Jesteś głodny?",
+        "en": "Are you hungry?",
+        "answer": "Jesi",
+        "wrong": ["Si", "Sam"]
+      },
+      {
+        "text": "Imate ___ ribu?",
+        "pl": "Czy mają państwo rybę?",
+        "en": "Do you have fish?",
+        "answer": "li",
+        "wrong": ["ili", "s"]
+      },
+      {
+        "text": "___",
+        "pl": "Lubisz mleko?",
+        "en": "Do you like milk?",
+        "answer": "Voliš li mlijeko?",
+        "wrong": ["Mlijeko voliš li?", "Li voliš mlijeko?"]
+      }
+    ]
+  },
+  {
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "title": {
+      "pl": "Gorący, gorąca, gorące",
+      "en": "Hot: vruć, vruća, vruće"
+    },
+    "rule": {
+      "pl": "Spójrz na koniec rzeczownika: spółgłoska, -a albo -o i -e.",
+      "en": "Look at the end of the noun: a consonant, -a, or -o and -e."
+    },
+    "note": {
+      "pl": "Przymiotnik pasuje do rzeczy także po *je*:\n\n| Rodzaj | Przykład |\n|---|---|\n| męski | Čaj je **vruć**. |\n| żeński | Kava je **vruća**. |\n| nijaki | Mlijeko je **vruće**. |",
+      "en": "The adjective matches the noun after *je* (is) too:\n\n| Gender | Example |\n|---|---|\n| masculine | Čaj je **vruć**. (The tea is hot.) |\n| feminine | Kava je **vruća**. (The coffee is hot.) |\n| neuter | Mlijeko je **vruće**. (The milk is hot.) |"
+    },
+    "questions": [
+      {
+        "text": "Kava je ___.",
+        "pl": "Kawa jest gorąca.",
+        "en": "The coffee is hot.",
+        "answer": "vruća",
+        "wrong": ["vruć", "vruće"]
+      },
+      {
+        "text": "Čaj je ___.",
+        "pl": "Herbata jest gorąca.",
+        "en": "The tea is hot.",
+        "answer": "vruć",
+        "wrong": ["vruća", "vruće"]
+      },
+      {
+        "text": "Mlijeko je ___.",
+        "pl": "Mleko jest gorące.",
+        "en": "The milk is hot.",
+        "answer": "vruće",
+        "wrong": ["vruća", "vruć"]
+      },
+      {
+        "text": "Večera je ___.",
+        "pl": "Kolacja jest dobra.",
+        "en": "The dinner is good.",
+        "answer": "dobra",
+        "wrong": ["dobar", "dobro"]
+      },
+      {
+        "text": "Restoran je ___.",
+        "pl": "Restauracja jest dobra.",
+        "en": "The restaurant is good.",
+        "answer": "dobar",
+        "wrong": ["dobra", "dobro"]
+      },
+      {
+        "text": "Meso je ___.",
+        "pl": "Mięso jest dobre.",
+        "en": "The meat is good.",
+        "answer": "dobro",
+        "wrong": ["dobar", "dobra"]
+      }
+    ]
+  },
+  {
+    "unit": "family-and-home",
+    "lesson": 1,
+    "title": {
+      "pl": "Mój, moja, moje",
+      "en": "My: moj, moja, moje"
+    },
+    "rule": {
+      "pl": "Moj otac, moja majka, moje ime.",
+      "en": "Moj otac, moja majka, moje ime."
+    },
+    "note": {
+      "pl": "Tak jak po polsku:\n\n| Rodzaj | Przykład |\n|---|---|\n| męski | **moj** otac |\n| żeński | **moja** majka |\n| nijaki | **moje** ime |\n\nUwaga: *obitelj* (rodzina) jest żeńska, choć nie kończy się na -a: **moja** obitelj.",
+      "en": "The word for \"my\" matches the noun:\n\n| Gender | Example |\n|---|---|\n| masculine | **moj** otac (my father) |\n| feminine | **moja** majka (my mother) |\n| neuter | **moje** ime (my name) |\n\nNote: *obitelj* (family) is feminine even without -a: **moja** obitelj."
+    },
+    "questions": [
+      {
+        "text": "___ majka voli čaj.",
+        "pl": "Moja mama lubi herbatę.",
+        "en": "My mother likes tea.",
+        "answer": "Moja",
+        "wrong": ["Moj", "Moje"]
+      },
+      {
+        "text": "___ otac se zove Marko.",
+        "pl": "Mój ojciec ma na imię Marko.",
+        "en": "My father is called Marko.",
+        "answer": "Moj",
+        "wrong": ["Moja", "Moje"]
+      },
+      {
+        "text": "Ovo je ___ sestra.",
+        "pl": "To jest moja siostra.",
+        "en": "This is my sister.",
+        "answer": "moja",
+        "wrong": ["moj", "moje"]
+      },
+      {
+        "text": "___ ime je Ana.",
+        "pl": "Mam na imię Ana.",
+        "en": "My name is Ana.",
+        "answer": "Moje",
+        "wrong": ["Moj", "Moja"]
+      },
+      {
+        "text": "Ovo je ___ obitelj.",
+        "pl": "To jest moja rodzina.",
+        "en": "This is my family.",
+        "answer": "moja",
+        "wrong": ["moj", "moje"]
+      },
+      {
+        "text": "Ovo je ___ brat.",
+        "pl": "To jest mój brat.",
+        "en": "This is my brother.",
+        "answer": "moj",
+        "wrong": ["moja", "moje"]
+      }
+    ]
+  },
+  {
+    "unit": "family-and-home",
+    "lesson": 2,
+    "title": {
+      "pl": "Jeden, jedna, jedno",
+      "en": "One: jedan, jedna, jedno"
+    },
+    "rule": {
+      "pl": "Spółgłoska na końcu: jedan. Końcówka -a: jedna. Końcówka -o lub -e: jedno.",
+      "en": "Ends in a consonant: jedan. Ends in -a: jedna. Ends in -o or -e: jedno."
+    },
+    "note": {
+      "pl": "Rodzaj zwykle widać po ostatniej literze:\n\n| Koniec słowa | Rodzaj | Przykład |\n|---|---|---|\n| spółgłoska | męski | jed**an** prozor |\n| -a | żeński | jed**na** soba |\n| -o, -e | nijaki | jed**no** jaje |\n\nWyjątek: *vrata* (drzwi) są w liczbie mnogiej, jak po polsku.",
+      "en": "You can usually see the gender in the last letter:\n\n| The word ends in | Gender | Example |\n|---|---|---|\n| a consonant | masculine | jed**an** prozor (one window) |\n| -a | feminine | jed**na** soba (one room) |\n| -o, -e | neuter | jed**no** jaje (one egg) |\n\nAn exception: *vrata* (door) is always plural."
+    },
+    "questions": [
+      {
+        "text": "Soba ima ___ prozor.",
+        "pl": "Pokój ma jedno okno.",
+        "en": "The room has one window.",
+        "answer": "jedan",
+        "wrong": ["jedna", "jedno"]
+      },
+      {
+        "text": "Ovdje je ___ stolica.",
+        "pl": "Tutaj jest jedno krzesło.",
+        "en": "Here is one chair.",
+        "answer": "jedna",
+        "wrong": ["jedan", "jedno"]
+      },
+      {
+        "text": "Ovdje je ___ krevet.",
+        "pl": "Tutaj jest jedno łóżko.",
+        "en": "Here is one bed.",
+        "answer": "jedan",
+        "wrong": ["jedna", "jedno"]
+      },
+      {
+        "text": "Ovdje je ___ jaje.",
+        "pl": "Tutaj jest jedno jajko.",
+        "en": "Here is one egg.",
+        "answer": "jedno",
+        "wrong": ["jedan", "jedna"]
+      },
+      {
+        "text": "To je ___ kuća.",
+        "pl": "To jest jeden dom.",
+        "en": "This is one house.",
+        "answer": "jedna",
+        "wrong": ["jedan", "jedno"]
+      },
+      {
+        "text": "Ovdje je ___ stol.",
+        "pl": "Tutaj jest jeden stół.",
+        "en": "Here is one table.",
+        "answer": "jedan",
+        "wrong": ["jedno", "jedna"]
+      }
+    ]
+  },
+  {
+    "unit": "family-and-home",
+    "lesson": 3,
+    "title": {
+      "pl": "Gdzie? U kuhinji, na stolu",
+      "en": "Where? U kuhinji, na stolu"
+    },
+    "rule": {
+      "pl": "Po u i na (gdzie?): -a zmienia się w -i, a męskie dostają -u.",
+      "en": "After u and na (where?): -a becomes -i, masculine words add -u."
+    },
+    "note": {
+      "pl": "**U** to „w”, a **na** to „na”. Końcówka się zmienia:\n\n| Co? | Gdzie? |\n|---|---|\n| kuhinj**a** | u kuhinj**i** |\n| sob**a** | u sob**i** |\n| stol | na stol**u** |\n| Zagreb | u Zagreb**u** |",
+      "en": "**U** means in, **na** means on. The ending changes:\n\n| What? | Where? |\n|---|---|\n| kuhinj**a** (kitchen) | u kuhinj**i** |\n| sob**a** (room) | u sob**i** |\n| stol (table) | na stol**u** |\n| Zagreb | u Zagreb**u** |"
+    },
+    "questions": [
+      {
+        "text": "Majka je u ___.",
+        "pl": "Mama jest w kuchni.",
+        "en": "Mother is in the kitchen.",
+        "answer": "kuhinji",
+        "wrong": ["kuhinja", "kuhinju"]
+      },
+      {
+        "text": "Jabuka je na ___.",
+        "pl": "Jabłko jest na stole.",
+        "en": "The apple is on the table.",
+        "answer": "stolu",
+        "wrong": ["stol", "stola"]
+      },
+      {
+        "text": "Živim u ___.",
+        "pl": "Mieszkam w Zagrzebiu.",
+        "en": "I live in Zagreb.",
+        "answer": "Zagrebu",
+        "wrong": ["Zagreb", "Zagreba"]
+      },
+      {
+        "text": "Stolica je u ___.",
+        "pl": "Krzesło jest w pokoju.",
+        "en": "The chair is in the room.",
+        "answer": "sobi",
+        "wrong": ["soba", "sobu"]
+      },
+      {
+        "text": "Mačka je na ___.",
+        "pl": "Kot jest na łóżku.",
+        "en": "The cat is on the bed.",
+        "answer": "krevetu",
+        "wrong": ["krevet", "kreveta"]
+      },
+      {
+        "text": "Živim u ___.",
+        "pl": "Mieszkam w domu.",
+        "en": "I live in a house.",
+        "answer": "kući",
+        "wrong": ["kuća", "kuću"]
+      }
+    ]
+  },
+  {
+    "unit": "family-and-home",
+    "lesson": 4,
+    "title": {
+      "pl": "Dwa psy, dwie kawy",
+      "en": "Two dogs, two coffees"
+    },
+    "rule": {
+      "pl": "Męskie: dva psa. Żeńskie: dvije mačke.",
+      "en": "Masculine: dva psa. Feminine: dvije mačke."
+    },
+    "note": {
+      "pl": "Po liczbach **2, 3, 4** zmienia się końcówka:\n\n| Rodzaj | Końcówka | Przykład |\n|---|---|---|\n| męski | **-a** | dva ps**a**, tri brat**a** |\n| żeński | **-e** | dvije mačk**e**, tri jabuk**e** |\n\n*Dwa* to **dva**, a *dwie* to **dvije**.",
+      "en": "After **2, 3 and 4** the ending changes:\n\n| Gender | Ending | Example |\n|---|---|---|\n| masculine | **-a** | dva ps**a** (two dogs), tri brat**a** |\n| feminine | **-e** | dvije mačk**e** (two cats), tri jabuk**e** |\n\nTwo is **dva** for masculine words and **dvije** for feminine ones."
+    },
+    "questions": [
+      {
+        "text": "Imamo dva ___.",
+        "pl": "Mamy dwa psy.",
+        "en": "We have two dogs.",
+        "answer": "psa",
+        "wrong": ["pas", "pse"]
+      },
+      {
+        "text": "Molim tri ___.",
+        "pl": "Poproszę trzy jabłka.",
+        "en": "Three apples, please.",
+        "answer": "jabuke",
+        "wrong": ["jabuka", "jabuku"]
+      },
+      {
+        "text": "Imam ___ mačke.",
+        "pl": "Mam dwa koty.",
+        "en": "I have two cats.",
+        "answer": "dvije",
+        "wrong": ["dva", "jedna"]
+      },
+      {
+        "text": "Imam dva ___.",
+        "pl": "Mam dwóch braci.",
+        "en": "I have two brothers.",
+        "answer": "brata",
+        "wrong": ["brat", "bratu"]
+      },
+      {
+        "text": "Molim dvije ___.",
+        "pl": "Poproszę dwie kawy.",
+        "en": "Two coffees, please.",
+        "answer": "kave",
+        "wrong": ["kava", "kavu"]
+      },
+      {
+        "text": "Imam ___ sestre.",
+        "pl": "Mam dwie siostry.",
+        "en": "I have two sisters.",
+        "answer": "dvije",
+        "wrong": ["dva", "jedan"]
+      }
+    ]
+  }
+]

@@ -1,0 +1,86 @@
+/** Datasets and services used by the import scripts (from stage 2 on). */
+export const sources = [
+  {
+    slug: "tatoeba",
+    name: "Tatoeba",
+    url: "https://tatoeba.org",
+    license: "CC BY 2.0 FR",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/fr/",
+    attribution:
+      "Sentences and translations by Tatoeba contributors. Recordings have their own license, set by each speaker.",
+  },
+  {
+    slug: "wiktionary",
+    name: "Wiktionary (via Wiktextract, kaikki.org)",
+    url: "https://kaikki.org",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    attribution: "Definitions, word forms and pronunciation by Wiktionary contributors.",
+  },
+  {
+    slug: "frequency-words",
+    name: "FrequencyWords",
+    url: "https://github.com/hermitdave/FrequencyWords",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    attribution: "Word frequency lists by Hermit Dave, based on OpenSubtitles.",
+  },
+  {
+    slug: "piper-es",
+    name: "Piper (davefx voice)",
+    url: "https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_ES/davefx/medium",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    attribution: "Recordings spoken by a computer voice trained on public domain data.",
+  },
+  {
+    slug: "gemini-tts",
+    name: "Gemini (Sulafat and Achird voices)",
+    url: "https://ai.google.dev/gemini-api/docs/speech-generation",
+    license: "Gemini API Terms",
+    licenseUrl: "https://ai.google.dev/gemini-api/terms",
+    attribution: "Croatian recordings spoken by Google's computer voices.",
+  },
+  {
+    slug: "linguaapp",
+    name: "LinguaApp",
+    url: "https://tatoeba.org",
+    license: "CC BY 2.0 FR",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/fr/",
+    attribution:
+      "Our own Croatian sentences, and Polish translations of sentences from Tatoeba.",
+  },
+  {
+    slug: "lingua-libre",
+    name: "Lingua Libre / Wikimedia Commons",
+    url: "https://lingualibre.org",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    attribution:
+      "Word recordings by Lingua Libre speakers. The license can differ for single recordings.",
+  },
+  {
+    slug: "pexels",
+    name: "Pexels",
+    url: "https://www.pexels.com",
+    license: "Pexels License",
+    licenseUrl: "https://www.pexels.com/license/",
+    attribution: "Photos provided by Pexels.",
+  },
+  {
+    slug: "pixabay",
+    name: "Pixabay",
+    url: "https://pixabay.com",
+    license: "Pixabay Content License",
+    licenseUrl: "https://pixabay.com/service/license-summary/",
+    attribution: "Photos provided by Pixabay.",
+  },
+  {
+    slug: "openverse",
+    name: "Openverse",
+    url: "https://openverse.org",
+    license: "Creative Commons (varies)",
+    licenseUrl: "https://creativecommons.org/share-your-work/cclicenses/",
+    attribution: "Openly licensed images. Author and license are stored for each image.",
+  },
+];

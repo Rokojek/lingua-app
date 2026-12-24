@@ -1,0 +1,890 @@
+[
+  {
+    "id": "2714049",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "pl": "Dziękuję i dobranoc!",
+    "text": "¡Gracias y buenas noches!",
+    "author": "hayastan",
+    "en": { "id": "2714046", "text": "Thanks and good night!", "author": "\\N" }
+  },
+  {
+    "id": "1254102",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "pl": "Do widzenia i dziękuję.",
+    "accept": ["Hasta luego y gracias."],
+    "text": "Adiós, y gracias.",
+    "author": "marcelostockle",
+    "en": { "id": "879797", "text": "Good bye, and thanks.", "author": "\\N" }
+  },
+  {
+    "id": "1604984",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "pl": "Tak i nie.",
+    "text": "Sí y no.",
+    "author": "teskmon",
+    "en": { "id": "51133", "text": "Yes and no.", "author": "shanghainese" }
+  },
+  {
+    "id": "1594263",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "pl": "Tak, poproszę kawę.",
+    "accept": ["Sí, café, por favor."],
+    "text": "Sí, un café, por favor.",
+    "author": "Shishir",
+    "en": { "id": "9344677", "text": "Yes, a coffee, please.", "author": "DJ_Saidez" }
+  },
+  {
+    "id": "403913",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "pl": "Dzień dobry!",
+    "text": "¡Buenos días!",
+    "author": "cueyayotl",
+    "en": { "id": "329713", "text": "Good morning!", "author": "YURY0608" }
+  },
+  {
+    "id": "7254184",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "Jestem studentem. A ty?",
+    "accept": [
+      "Soy estudiante. ¿Y tú?",
+      "Yo soy un estudiante. ¿Y tú?",
+      "Soy un estudiante. ¿Y tú?"
+    ],
+    "acceptEn": ["Soy una estudiante. ¿Y tú?", "Yo soy una estudiante. ¿Y tú?"],
+    "text": "Yo soy estudiante. ¿Y tú?",
+    "author": "Juanpa",
+    "en": {
+      "id": "10006690",
+      "text": "I'm a student. How about you?",
+      "author": "DJ_Saidez"
+    }
+  },
+  {
+    "id": "537805",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "„Kto to?” „To ja.”",
+    "text": "\"¿Quién es?\" \"Soy yo.\"",
+    "author": "Shishir",
+    "en": { "id": "73835", "text": "\"Who is it?\" \"It's me.\"", "author": "CK" }
+  },
+  {
+    "id": "9285957",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "To nie jest mój przyjaciel.",
+    "accept": ["Él no es mi amigo.", "Este no es mi amigo."],
+    "acceptEn": ["No es mi amiga."],
+    "text": "No es mi amigo.",
+    "author": "Javea",
+    "en": { "id": "6022847", "text": "He's not my friend.", "author": "mailohilohi" }
+  },
+  {
+    "id": "2039204",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "Proszę podać imię.",
+    "accept": ["Tu nombre, por favor."],
+    "text": "Su nombre, por favor.",
+    "author": "Shishir",
+    "en": { "id": "430073", "text": "Your name, please.", "author": "witbrock" }
+  },
+  {
+    "id": "4910833",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "Kim jest twój przyjaciel?",
+    "acceptEn": ["¿Quién es tu amiga?"],
+    "text": "¿Quién es tu amigo?",
+    "author": "Shishir",
+    "en": { "id": "2647774", "text": "Who is your friend?", "author": "CK" }
+  },
+  {
+    "id": "2025257",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "Jesteś moją przyjaciółką.",
+    "accept": ["Tú eres mi amiga."],
+    "acceptEn": ["Eres mi amigo.", "Tú eres mi amigo."],
+    "text": "Eres mi amiga.",
+    "author": "Shishir",
+    "en": { "id": "370562", "text": "You are my friend.", "author": "saeb" }
+  },
+  {
+    "id": "11247963",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "Nie jesteśmy studentami.",
+    "accept": ["Nosotros no somos estudiantes."],
+    "text": "No somos estudiantes.",
+    "author": "Shishir",
+    "en": { "id": "5505328", "text": "We're not students.", "author": "CK" }
+  },
+  {
+    "id": "1283969",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "On i ja jesteśmy przyjaciółmi.",
+    "text": "Él y yo somos amigos.",
+    "author": "marcelostockle",
+    "en": { "id": "2458877", "text": "He and I are friends.", "author": "CK" }
+  },
+  {
+    "id": "1327981",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "Ona jest studentką.",
+    "accept": ["Ella es estudiante.", "Es estudiante.", "Es una estudiante."],
+    "text": "Ella es una estudiante.",
+    "author": "marcelostockle",
+    "en": { "id": "313016", "text": "She is a student.", "author": "CK" }
+  },
+  {
+    "id": "5165735",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "On nie jest dzieckiem.",
+    "accept": ["No es un niño.", "Él no es niño."],
+    "text": "Él no es un niño.",
+    "author": "ecorralest101",
+    "en": { "id": "5167616", "text": "He isn't a child.", "author": "tabular" }
+  },
+  {
+    "id": "1807865",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "To dziewczynka.",
+    "accept": ["Ella es una niña."],
+    "text": "Es una niña.",
+    "author": "Shishir",
+    "en": { "id": "1807853", "text": "She's a girl.", "author": "AlanF_US" }
+  },
+  {
+    "id": "747589",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "Jestem kobietą.",
+    "accept": ["Yo soy una mujer.", "Soy mujer.", "Yo soy mujer."],
+    "text": "Soy una mujer.",
+    "author": "Shishir",
+    "en": { "id": "740214", "text": "I am a woman.", "author": "CC" }
+  },
+  {
+    "id": "1408294",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "Jesteśmy ludźmi.",
+    "accept": ["Nosotros somos personas.", "Somos gente."],
+    "text": "Somos personas.",
+    "author": "Shishir",
+    "en": { "id": "671753", "text": "We are people.", "author": "aikidave" }
+  },
+  {
+    "id": "6600062",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "To ona.",
+    "text": "Es ella.",
+    "author": "arh",
+    "en": { "id": "2187264", "text": "That's her.", "author": "CK" }
+  },
+  {
+    "id": "535237",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Cześć! Jak się masz?",
+    "accept": ["¡Hola! ¿Cómo está?", "¡Hola! ¿Qué tal?", "¡Hola! ¿Qué tal estás?"],
+    "text": "¡Hola! ¿Cómo estás?",
+    "author": "Shishir",
+    "en": { "id": "30316", "text": "Hi! How are you?", "author": "Zifre" }
+  },
+  {
+    "id": "532246",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Dobrze, dziękuję. A ty?",
+    "accept": ["Estoy bien, gracias. ¿Y tú?", "Bien, gracias. ¿Y usted?"],
+    "text": "Bien, gracias. ¿Y tú?",
+    "author": "cueyayotl",
+    "en": { "id": "239430", "text": "Fine, thank you. And you?", "author": "sundown" }
+  },
+  {
+    "id": "2867736",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Jak się mają dzieci?",
+    "accept": ["¿Qué tal están los niños?"],
+    "text": "¿Cómo están los niños?",
+    "author": "teskmon",
+    "en": { "id": "2547946", "text": "How are the children?", "author": "CK" }
+  },
+  {
+    "id": "10157066",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Chłopiec jest zmęczony.",
+    "accept": ["El chico está cansado."],
+    "text": "El niño está cansado.",
+    "author": "saverius",
+    "en": { "id": "2230436", "text": "The boy is tired.", "author": "eternica" }
+  },
+  {
+    "id": "377265",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Jestem bardzo zmęczony.",
+    "accept": ["Yo estoy muy cansado."],
+    "acceptEn": ["Estoy muy cansada.", "Yo estoy muy cansada."],
+    "text": "Estoy muy cansado.",
+    "author": "hayastan",
+    "en": { "id": "252193", "text": "I'm very tired.", "author": "CK" }
+  },
+  {
+    "id": "4714509",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Ona jest bardzo szczęśliwa.",
+    "accept": ["Es muy feliz.", "Ella está muy feliz.", "Está muy feliz."],
+    "text": "Ella es muy feliz.",
+    "author": "empusa",
+    "en": { "id": "10601465", "text": "She's very happy.", "author": "sundown" }
+  },
+  {
+    "id": "1322722",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Nie jest źle.",
+    "text": "No está mal.",
+    "author": "Shishir",
+    "en": { "id": "28607", "text": "Not bad.", "author": "AlanF_US" }
+  },
+  {
+    "id": "2709175",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Kobieta je chleb.",
+    "accept": ["Una mujer come pan.", "La mujer come el pan."],
+    "text": "La mujer come pan.",
+    "author": "cueyayotl",
+    "en": { "id": "3289154", "text": "The woman eats bread.", "author": "pne" }
+  },
+  {
+    "id": "10044347",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Chłopiec pije mleko.",
+    "accept": ["Un niño bebe leche.", "El chico bebe leche."],
+    "text": "El niño bebe leche.",
+    "author": "manufrutos",
+    "en": { "id": "9963562", "text": "The boy drinks milk.", "author": "ddnktr" }
+  },
+  {
+    "id": "10157110",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "On nie pije kawy.",
+    "accept": ["No bebe café.", "Él no toma café.", "No toma café."],
+    "text": "Él no bebe café.",
+    "author": "Shishir",
+    "en": { "id": "1724520", "text": "He doesn't drink coffee.", "author": "CH" }
+  },
+  {
+    "id": "2097500",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Poproszę wodę.",
+    "accept": ["Un agua, por favor."],
+    "text": "Agua, por favor.",
+    "author": "Shishir",
+    "en": { "id": "2132096", "text": "Water, please.", "author": "AlanF_US" }
+  },
+  {
+    "id": "1134161",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Pijesz kawę?",
+    "accept": ["¿Tú bebes café?", "¿Tomas café?", "¿Bebe café?"],
+    "text": "¿Bebes café?",
+    "author": "Shishir",
+    "en": { "id": "449095", "text": "Do you drink coffee?", "author": "CK" }
+  },
+  {
+    "id": "2725136",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Piję wodę.",
+    "accept": ["Bebo agua.", "Yo tomo agua.", "Tomo agua."],
+    "text": "Yo bebo agua.",
+    "author": "cueyayotl",
+    "en": { "id": "7932256", "text": "I drink water.", "author": "Seael" }
+  },
+  {
+    "id": "2533094",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Nie, dziękuję. Nie piję kawy.",
+    "accept": [
+      "No, gracias. No bebo café.",
+      "No, gracias. No tomo café.",
+      "No, gracias. Yo no tomo café."
+    ],
+    "text": "No, gracias. Yo no bebo café.",
+    "author": "marcelostockle",
+    "en": {
+      "id": "2534593",
+      "text": "No, thank you. I don't drink coffee.",
+      "author": "_undertoad"
+    }
+  },
+  {
+    "id": "5029908",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Jabłko to owoc.",
+    "accept": ["Una manzana es una fruta.", "La manzana es fruta."],
+    "text": "La manzana es una fruta.",
+    "author": "don_ramon",
+    "en": { "id": "12951086", "text": "The apple is a fruit.", "author": "araneo" }
+  },
+  {
+    "id": "4856446",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Ona je owoce.",
+    "accept": ["Come fruta.", "Ella come frutas.", "Come frutas."],
+    "text": "Ella come fruta.",
+    "author": "jodafig",
+    "en": { "id": "4856391", "text": "She eats fruit.", "author": "NatsuDonkey" }
+  },
+  {
+    "id": "1550982",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Nie jem mięsa.",
+    "accept": ["Yo no como carne."],
+    "text": "No como carne.",
+    "author": "marcelostockle",
+    "en": { "id": "1550941", "text": "I don't eat meat.", "author": "miflhanc" }
+  },
+  {
+    "id": "3069107",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Jem ser.",
+    "accept": ["Como queso."],
+    "text": "Yo como queso.",
+    "author": "marcelostockle",
+    "en": { "id": "2481696", "text": "I eat cheese.", "author": "abkhaz" }
+  },
+  {
+    "id": "4998290",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Jesz ryby?",
+    "accept": ["¿Tú comes pescado?", "¿Come pescado?"],
+    "text": "¿Comes pescado?",
+    "author": "cueyayotl",
+    "en": { "id": "3138813", "text": "Do you eat fish?", "author": "CK" }
+  },
+  {
+    "id": "740766",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Tak, poproszę sok pomarańczowy.",
+    "accept": [
+      "Sí, jugo de naranja, por favor.",
+      "Sí, un zumo de naranja, por favor.",
+      "Sí, un jugo de naranja, por favor."
+    ],
+    "text": "Sí, zumo de naranja, por favor.",
+    "author": "Shishir",
+    "en": { "id": "65370", "text": "Yes, orange juice, please.", "author": "\\N" }
+  },
+  {
+    "id": "4439009",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "To są jajka.",
+    "text": "Son huevos.",
+    "author": "Shishir",
+    "en": { "id": "2111303", "text": "They're eggs.", "author": "CK" }
+  },
+  {
+    "id": "2888184",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "Chcesz herbatę czy kawę?",
+    "accept": ["¿Quieres té o café?", "¿Tú quieres té o café?"],
+    "text": "¿Quieres un té o un café?",
+    "author": "cueyayotl",
+    "en": { "id": "813321", "text": "Would you like some tea or coffee?", "author": "CM" }
+  },
+  {
+    "id": "483365",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "Nie lubię kawy.",
+    "accept": ["A mí no me gusta el café."],
+    "text": "No me gusta el café.",
+    "author": "Eckhardtgabriel",
+    "en": { "id": "33536", "text": "I don't like coffee.", "author": "CK" }
+  },
+  {
+    "id": "2120346",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "Lubię chleb i mleko.",
+    "accept": [
+      "Me gusta el pan y la leche.",
+      "Me gustan la leche y el pan.",
+      "Me gusta la leche y el pan."
+    ],
+    "text": "Me gustan el pan y la leche.",
+    "author": "Shishir",
+    "en": { "id": "845339", "text": "I like milk and bread.", "author": "CK" }
+  },
+  {
+    "id": "3359161",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "„Nie jesz?” „Nie jestem głodny.”",
+    "acceptEn": ["¿No vas a comer? No tengo hambre."],
+    "text": "«¿No comes?» «No tengo hambre.»",
+    "author": "Shishir",
+    "en": {
+      "id": "10314916",
+      "text": "\"Aren't you going to eat?\" \"I'm not hungry.\"",
+      "author": "DJ_Saidez"
+    }
+  },
+  {
+    "id": "1173898",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "On chce jabłko.",
+    "accept": ["Quiere una manzana."],
+    "text": "Él quiere una manzana.",
+    "author": "Shishir",
+    "en": { "id": "1174767", "text": "He wants an apple.", "author": "CK" }
+  },
+  {
+    "id": "545896",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "Lubisz jabłka?",
+    "accept": ["¿A ti te gustan las manzanas?", "¿Le gustan las manzanas?"],
+    "text": "¿Te gustan las manzanas?",
+    "author": "Leono",
+    "en": { "id": "29617", "text": "Do you like apples?", "author": "CK" }
+  },
+  {
+    "id": "4482587",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "Ona mu się podoba.",
+    "accept": ["Le gusta ella.", "Ella le gusta.", "Ella le gusta a él."],
+    "text": "A él le gusta ella.",
+    "author": "cueyayotl",
+    "en": { "id": "2861771", "text": "He likes her.", "author": "Amastan" }
+  },
+  {
+    "id": "2876",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Poproszę rachunek.",
+    "text": "La cuenta, por favor.",
+    "author": "Shishir",
+    "en": { "id": "462578", "text": "The bill, please.", "author": "lukaszpp" }
+  },
+  {
+    "id": "9017922",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Kawa jest gorąca.",
+    "text": "El café está caliente.",
+    "author": "Shishir",
+    "en": { "id": "2977228", "text": "The coffee is hot.", "author": "CM" }
+  },
+  {
+    "id": "1901467",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Dziękuję za kolację.",
+    "text": "Gracias por la cena.",
+    "author": "marcelostockle",
+    "en": { "id": "1898231", "text": "Thanks for dinner.", "author": "CK" }
+  },
+  {
+    "id": "3791398",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Dziękuję za śniadanie.",
+    "text": "Gracias por el desayuno.",
+    "author": "Seael",
+    "en": { "id": "2645467", "text": "Thank you for breakfast.", "author": "CK" }
+  },
+  {
+    "id": "7715900",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Jesteś dobrym przyjacielem.",
+    "accept": ["Tú eres un buen amigo.", "Eres buen amigo."],
+    "acceptEn": ["Eres una buena amiga.", "Tú eres una buena amiga."],
+    "text": "Eres un buen amigo.",
+    "author": "arh",
+    "en": { "id": "1895636", "text": "You're a good friend.", "author": "CK" }
+  },
+  {
+    "id": "1667049",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Tak, mleko jest bardzo dobre.",
+    "accept": ["Sí, la leche es muy buena."],
+    "text": "Sí, la leche está muy buena.",
+    "author": "marcelostockle",
+    "en": { "id": "403146", "text": "Yes, the milk is very good.", "author": "Ramses" }
+  },
+  {
+    "id": "1649497",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Chcę swoje śniadanie.",
+    "accept": ["Yo quiero mi desayuno."],
+    "acceptEn": ["Quiero tomar mi desayuno.", "Quiero desayunar."],
+    "text": "Quiero mi desayuno.",
+    "author": "marcelostockle",
+    "en": {
+      "id": "1454072",
+      "text": "I want to have my breakfast.",
+      "author": "LittleBoy"
+    }
+  },
+  {
+    "id": "1138662",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Moja rodzina ma się dobrze, dziękuję.",
+    "text": "Mi familia está bien, gracias.",
+    "author": "Shishir",
+    "en": { "id": "773262", "text": "My family is fine, thanks.", "author": "marloncori" }
+  },
+  {
+    "id": "11543282",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Mam syna i córkę.",
+    "accept": ["Yo tengo un hijo y una hija."],
+    "text": "Tengo un hijo y una hija.",
+    "author": "ecorralest101",
+    "en": { "id": "6665569", "text": "I have a son and a daughter.", "author": "CK" }
+  },
+  {
+    "id": "972462",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Mój ojciec ma restaurację.",
+    "accept": ["Mi papá tiene un restaurante."],
+    "text": "Mi padre tiene un restaurante.",
+    "author": "hayastan",
+    "en": { "id": "488425", "text": "My father has a restaurant.", "author": "biglion" }
+  },
+  {
+    "id": "1238869",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Jak się ma twoja mama?",
+    "accept": ["¿Cómo está tu mamá?", "¿Qué tal está tu madre?", "¿Qué tal tu madre?"],
+    "text": "¿Cómo está tu madre?",
+    "author": "Shishir",
+    "en": { "id": "70949", "text": "How is your mother?", "author": "CK" }
+  },
+  {
+    "id": "667176",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Masz braci albo siostry?",
+    "accept": [
+      "¿Tienes hermanos?",
+      "¿Tú tienes hermanos o hermanas?",
+      "¿Tienes hermanos y hermanas?"
+    ],
+    "text": "¿Tienes hermanos o hermanas?",
+    "author": "Shishir",
+    "en": {
+      "id": "953192",
+      "text": "Do you have any brothers or sisters?",
+      "author": "CK"
+    }
+  },
+  {
+    "id": "1248466",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Ona jest moją siostrą.",
+    "accept": ["Es mi hermana."],
+    "text": "Ella es mi hermana.",
+    "author": "Shishir",
+    "en": { "id": "469126", "text": "She's my sister.", "author": "CK" }
+  },
+  {
+    "id": "13709800",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Mój ojciec nie je jabłek.",
+    "accept": ["Mi papá no come manzanas."],
+    "text": "Mi padre no come manzanas.",
+    "author": "ecorralest101",
+    "en": {
+      "id": "13709795",
+      "text": "My father doesn't eat apples.",
+      "author": "frpzzd"
+    }
+  },
+  {
+    "id": "962828",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "Lubię swój dom.",
+    "accept": ["A mí me gusta mi casa."],
+    "text": "Me gusta mi casa.",
+    "author": "hayastan",
+    "en": { "id": "773445", "text": "I like my house.", "author": "marloncori" }
+  },
+  {
+    "id": "3203242",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "To jest krzesło.",
+    "accept": ["Esto es una silla.", "Esta es una silla."],
+    "text": "Es una silla.",
+    "author": "cueyayotl",
+    "en": { "id": "3153417", "text": "It is a chair.", "author": "\\N" }
+  },
+  {
+    "id": "9462256",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "Masz pokój?",
+    "accept": ["¿Tú tienes una habitación?", "¿Tienes habitación?", "¿Tienes un cuarto?"],
+    "text": "¿Tienes una habitación?",
+    "author": "dpcossio",
+    "en": { "id": "9457399", "text": "Do you have a room?", "author": "shekitten" }
+  },
+  {
+    "id": "4658427",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "Poproszę klucz do pokoju.",
+    "accept": ["La llave del cuarto, por favor."],
+    "text": "La llave de la habitación, por favor.",
+    "author": "Shishir",
+    "en": { "id": "554603", "text": "The room key, please.", "author": "FeuDRenais" }
+  },
+  {
+    "id": "5015357",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "Jestem zmęczony i chcę iść do łóżka.",
+    "accept": [
+      "Estoy cansado y quiero irme a la cama.",
+      "Yo estoy cansado y quiero ir a la cama."
+    ],
+    "acceptEn": ["Estoy cansada y quiero ir a la cama."],
+    "text": "Estoy cansado y quiero ir a la cama.",
+    "author": "don_ramon",
+    "en": {
+      "id": "2700673",
+      "text": "I'm tired and I want to go to bed.",
+      "author": "Hybrid"
+    }
+  },
+  {
+    "id": "10076927",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "To dom mojej mamy.",
+    "accept": ["Esta es la casa de mi madre.", "Es la casa de mi mamá."],
+    "text": "Es la casa de mi madre.",
+    "author": "manufrutos",
+    "en": { "id": "10076664", "text": "It's my mother's house.", "author": "kindpanda" }
+  },
+  {
+    "id": "634729",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Moja mama jest w kuchni.",
+    "accept": ["Mi mamá está en la cocina."],
+    "text": "Mi madre está en la cocina.",
+    "author": "Shishir",
+    "en": { "id": "703080", "text": "My mother is in the kitchen.", "author": "papabear" }
+  },
+  {
+    "id": "1352980",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Przy drzwiach jest mężczyzna.",
+    "accept": ["En la puerta hay un hombre."],
+    "text": "Hay un hombre en la puerta.",
+    "author": "marcelostockle",
+    "en": { "id": "39075", "text": "There is a man at the door.", "author": "CK" }
+  },
+  {
+    "id": "1498517",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "W pokoju nie ma stołów.",
+    "accept": ["En la habitación no hay mesas."],
+    "text": "No hay mesas en la habitación.",
+    "author": "marcelostockle",
+    "en": { "id": "1439942", "text": "There are no tables in the room.", "author": "CK" }
+  },
+  {
+    "id": "601848",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "On mieszka w dużym domu.",
+    "accept": ["Vive en una casa grande.", "Él vive en una gran casa."],
+    "text": "Él vive en una casa grande.",
+    "author": "Leono",
+    "en": { "id": "296317", "text": "He lives in a large house.", "author": "CK" }
+  },
+  {
+    "id": "689688",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Mój pokój jest bardzo mały.",
+    "accept": ["Mi cuarto es muy pequeño."],
+    "text": "Mi habitación es muy pequeña.",
+    "author": "Shishir",
+    "en": { "id": "251779", "text": "My room is very small.", "author": "CK" }
+  },
+  {
+    "id": "1939761",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Mój ojciec jest w domu.",
+    "accept": ["Mi papá está en casa."],
+    "text": "Mi padre está en casa.",
+    "author": "teskmon",
+    "en": { "id": "319083", "text": "My father is in.", "author": "CK" }
+  },
+  {
+    "id": "574211",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Gdzie jest herbata z mlekiem?",
+    "text": "¿Dónde está el té con leche?",
+    "author": "Shishir",
+    "en": { "id": "453458", "text": "Where is the tea with milk?", "author": "saasmath" }
+  },
+  {
+    "id": "1031898",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Nie chcę tu jeść.",
+    "accept": ["No quiero comer aquí."],
+    "text": "Yo no quiero comer aquí.",
+    "author": "jayefes65",
+    "en": { "id": "953443", "text": "I don't want to eat here.", "author": "CK" }
+  },
+  {
+    "id": "454990",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Mam kota i psa.",
+    "accept": ["Yo tengo un gato y un perro."],
+    "text": "Tengo un gato y un perro.",
+    "author": "Shishir",
+    "en": { "id": "28971", "text": "I have a cat and a dog.", "author": "CK" }
+  },
+  {
+    "id": "490858",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "W kuchni jest kot.",
+    "accept": ["En la cocina hay un gato."],
+    "text": "Hay un gato en la cocina.",
+    "author": "Shishir",
+    "en": { "id": "275410", "text": "There is a cat in the kitchen.", "author": "CK" }
+  },
+  {
+    "id": "623480",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Mam dwóch braci i trzy siostry.",
+    "accept": ["Yo tengo dos hermanos y tres hermanas."],
+    "text": "Tengo dos hermanos y tres hermanas.",
+    "author": "Leono",
+    "en": {
+      "id": "781323",
+      "text": "I have two brothers and three sisters.",
+      "author": "Shishir"
+    }
+  },
+  {
+    "id": "3377771",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Jesteśmy pięcioosobową rodziną.",
+    "acceptEn": [
+      "Hay cinco personas en nuestra familia.",
+      "Hay cinco personas en mi familia."
+    ],
+    "text": "Somos una familia de cinco personas.",
+    "author": "marcelostockle",
+    "en": {
+      "id": "3378520",
+      "text": "There are five people in our family.",
+      "author": "hoffmania"
+    }
+  },
+  {
+    "id": "590655",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Pokój ma dwa okna.",
+    "accept": ["El cuarto tiene dos ventanas."],
+    "text": "La habitación tiene dos ventanas.",
+    "author": "Leono",
+    "en": { "id": "44240", "text": "The room has two windows.", "author": "CK" }
+  },
+  {
+    "id": "843288",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Dwa i dwa to cztery.",
+    "accept": ["Dos más dos son cuatro."],
+    "text": "Dos y dos son cuatro.",
+    "author": "Shishir",
+    "en": { "id": "8112358", "text": "Two and two are four.", "author": "Adelpa" }
+  },
+  {
+    "id": "602672",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Poproszę dwie kawy z mlekiem.",
+    "text": "Dos cafés con leche, por favor.",
+    "author": "Shishir",
+    "en": {
+      "id": "484733",
+      "text": "Two coffees with milk, please.",
+      "author": "FeuDRenais"
+    }
+  },
+  {
+    "id": "1371280",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Pies jest w domu.",
+    "accept": ["El perro está en casa."],
+    "text": "El perro está en la casa.",
+    "author": "marcelostockle",
+    "en": { "id": "882704", "text": "The dog is in the house.", "author": "CK" }
+  }
+]

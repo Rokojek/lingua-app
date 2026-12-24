@@ -1,0 +1,118 @@
+[
+  {
+    "unit": "meeting-people",
+    "lesson": 1,
+    "cue": "dobar dan",
+    "reply": "Dobar dan, molim kavu."
+  },
+  {
+    "unit": "meeting-people",
+    "lesson": 1,
+    "cue": "doviđenja",
+    "reply": "Hvala i doviđenja!"
+  },
+  {
+    "unit": "meeting-people",
+    "lesson": 2,
+    "cue": "Kako se zoveš?",
+    "reply": "Zovem se Ana.",
+    "free": ["ana"]
+  },
+  {
+    "unit": "meeting-people",
+    "lesson": 2,
+    "cue": "Tko je to?",
+    "reply": "To je moj prijatelj."
+  },
+  {
+    "unit": "meeting-people",
+    "lesson": 3,
+    "cue": "Tko je ona?",
+    "reply": "Ta žena se zove Ana."
+  },
+  {
+    "unit": "meeting-people",
+    "lesson": 3,
+    "cue": "Tko je to?",
+    "reply": "On je moj prijatelj."
+  },
+  {
+    "unit": "meeting-people",
+    "lesson": 4,
+    "cue": "Kako si danas?",
+    "reply": "Dobro sam, hvala."
+  },
+  {
+    "unit": "meeting-people",
+    "lesson": 4,
+    "cue": "Jesi li sretan?",
+    "reply": "Danas sam vrlo umoran."
+  },
+  {
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "cue": "Piješ li kavu?",
+    "reply": "Pijem kavu s mlijekom."
+  },
+  {
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "cue": "dobar dan",
+    "reply": "Vodu, molim."
+  },
+  {
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "cue": "dobar dan",
+    "reply": "Kruh, sir i jaje, molim."
+  },
+  {
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "cue": "Želiš li kavu ili čaj?",
+    "reply": "Volim kavu s mlijekom."
+  },
+  {
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "cue": "Jedeš li meso?",
+    "reply": "Nisam gladan."
+  },
+  {
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "cue": "dobar dan",
+    "reply": "Stol za dvoje, molim."
+  },
+  {
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "cue": "Želiš li kavu ili čaj?",
+    "reply": "Račun, molim."
+  },
+  {
+    "unit": "family-and-home",
+    "lesson": 1,
+    "cue": "Imaš li brata?",
+    "reply": "Imam brata i sestru."
+  },
+  {
+    "unit": "family-and-home",
+    "lesson": 1,
+    "cue": "Tko je to?",
+    "reply": "Ovo je moja obitelj."
+  },
+  {
+    "unit": "family-and-home",
+    "lesson": 3,
+    "cue": "Gdje živiš?",
+    "reply": "Živim u Zagrebu.",
+    "free": ["zagrebu"]
+  },
+  {
+    "unit": "family-and-home",
+    "lesson": 3,
+    "cue": "Gdje je kuhinja?",
+    "reply": "Ovdje je moja kuća."
+  }
+]

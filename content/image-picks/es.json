@@ -1,0 +1,252 @@
+[
+  {
+    "lemma": "amigo",
+    "pos": "noun",
+    "query": "friends laughing",
+    "id": 1835901,
+    "notWith": ["hombre", "estudiante", "feliz", "familia", "padre", "restaurante"]
+  },
+  {
+    "lemma": "estudiante",
+    "pos": "noun",
+    "query": "young woman smiling",
+    "id": 1807505,
+    "notWith": ["hombre", "mujer", "feliz", "familia"]
+  },
+  {
+    "lemma": "hombre",
+    "pos": "noun",
+    "query": "man smiling beard",
+    "id": 1690965,
+    "notWith": ["feliz", "padre", "familia"]
+  },
+  {
+    "lemma": "mujer",
+    "pos": "noun",
+    "query": "young woman smiling",
+    "id": 1839955,
+    "notWith": ["feliz", "madre", "familia", "beber", "comer", "estudiante"]
+  },
+  {
+    "lemma": "niño",
+    "pos": "noun",
+    "query": "boy smiling",
+    "id": 1854308,
+    "notWith": ["cansado", "feliz", "padre", "madre", "familia"]
+  },
+  {
+    "lemma": "niña",
+    "pos": "noun",
+    "query": "girl smiling",
+    "id": 3194977,
+    "notWith": ["cansado", "feliz", "madre", "padre", "familia"]
+  },
+  {
+    "lemma": "cansado",
+    "pos": "adj",
+    "query": "tired yawning",
+    "id": 470069,
+    "notWith": ["feliz"],
+    "crop": "centre"
+  },
+  {
+    "lemma": "feliz",
+    "pos": "adj",
+    "query": "happy laughing",
+    "id": 1868750,
+    "notWith": ["familia", "padre", "madre", "beber"]
+  },
+  {
+    "lemma": "comer",
+    "pos": "verb",
+    "query": "eating food",
+    "id": 1560353,
+    "notWith": ["restaurante", "cena", "desayuno"]
+  },
+  {
+    "lemma": "beber",
+    "pos": "verb",
+    "query": "woman drinking water bottle",
+    "id": 4868160,
+    "notWith": ["agua"]
+  },
+  {
+    "lemma": "pan",
+    "pos": "noun",
+    "query": "bread loaf",
+    "id": 9865309
+  },
+  {
+    "lemma": "agua",
+    "pos": "noun",
+    "query": "glass of water",
+    "id": 2032980
+  },
+  {
+    "lemma": "leche",
+    "pos": "noun",
+    "query": "glass milk",
+    "id": 2474993
+  },
+  {
+    "lemma": "café",
+    "pos": "noun",
+    "query": "coffee cup",
+    "id": 2714970
+  },
+  {
+    "lemma": "té",
+    "pos": "noun",
+    "query": "tea cup",
+    "id": 2325722
+  },
+  {
+    "lemma": "manzana",
+    "pos": "noun",
+    "query": "red apple",
+    "id": 2788599
+  },
+  {
+    "lemma": "naranja",
+    "pos": "noun",
+    "query": "orange fruit",
+    "id": 1995056
+  },
+  {
+    "lemma": "fruta",
+    "pos": "noun",
+    "query": "fruits",
+    "id": 4234047,
+    "notWith": ["manzana", "naranja"]
+  },
+  {
+    "lemma": "queso",
+    "pos": "noun",
+    "query": "cheese",
+    "id": 10394798
+  },
+  {
+    "lemma": "huevo",
+    "pos": "noun",
+    "query": "eggs",
+    "id": 6035549
+  },
+  {
+    "lemma": "carne",
+    "pos": "noun",
+    "query": "raw meat",
+    "id": 4336736
+  },
+  {
+    "lemma": "pescado",
+    "pos": "noun",
+    "query": "cooked fish plate",
+    "id": 4709068
+  },
+  {
+    "lemma": "restaurante",
+    "pos": "noun",
+    "query": "restaurant tables people",
+    "id": 4298285,
+    "notWith": ["mesa", "silla"]
+  },
+  {
+    "lemma": "mesa",
+    "pos": "noun",
+    "query": "wooden table furniture",
+    "id": 961102,
+    "crop": "whole"
+  },
+  {
+    "lemma": "cena",
+    "pos": "noun",
+    "query": "dinner table",
+    "id": 1433494,
+    "notWith": ["restaurante", "mesa", "silla"]
+  },
+  {
+    "lemma": "desayuno",
+    "pos": "noun",
+    "query": "breakfast",
+    "id": 1834984,
+    "notWith": ["café", "huevo", "pan", "carne", "cena", "restaurante", "mesa"]
+  },
+  {
+    "lemma": "familia",
+    "pos": "noun",
+    "query": "family together",
+    "id": 6398107,
+    "notWith": ["madre", "padre"]
+  },
+  {
+    "lemma": "madre",
+    "pos": "noun",
+    "query": "mother child",
+    "id": 3046494
+  },
+  {
+    "lemma": "padre",
+    "pos": "noun",
+    "query": "father child",
+    "id": 1835730
+  },
+  {
+    "lemma": "casa",
+    "pos": "noun",
+    "query": "house",
+    "id": 1836070,
+    "notWith": ["puerta", "ventana"]
+  },
+  {
+    "lemma": "puerta",
+    "pos": "noun",
+    "query": "front door",
+    "id": 2788439,
+    "crop": "whole"
+  },
+  {
+    "lemma": "ventana",
+    "pos": "noun",
+    "query": "window",
+    "id": 2563976
+  },
+  {
+    "lemma": "cocina",
+    "pos": "noun",
+    "query": "kitchen interior",
+    "id": 2165756,
+    "notWith": ["mesa", "silla", "ventana"]
+  },
+  {
+    "lemma": "cama",
+    "pos": "noun",
+    "query": "bed bedroom",
+    "id": 5664221,
+    "notWith": ["ventana", "silla"]
+  },
+  {
+    "lemma": "habitación",
+    "pos": "noun",
+    "query": "living room interior",
+    "id": 1835923,
+    "notWith": ["cama", "silla", "mesa", "ventana", "cocina", "puerta", "casa"]
+  },
+  {
+    "lemma": "silla",
+    "pos": "noun",
+    "query": "wooden chair",
+    "id": 1840011
+  },
+  {
+    "lemma": "perro",
+    "pos": "noun",
+    "query": "dog",
+    "id": 1903313
+  },
+  {
+    "lemma": "gato",
+    "pos": "noun",
+    "query": "cat",
+    "id": 8618301
+  }
+]

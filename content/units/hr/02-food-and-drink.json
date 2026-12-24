@@ -1,0 +1,198 @@
+{
+  "slug": "food-and-drink",
+  "position": 2,
+  "cefrLevel": "A1",
+  "title": { "en": "Food and drink", "pl": "Jedzenie i picie" },
+  "grammarNote": {
+    "en": "## Kava, kavu\n\nCroatian words change their endings. When you eat, drink or want something, a feminine **-a** becomes **-u**:\n\n| What is it? | What do I drink, eat, want? |\n|---|---|\n| kava (coffee) | Pijem kav**u** |\n| voda (water) | Pijem vod**u** |\n| riba (fish) | Jedem rib**u** |\n\nMasculine and neuter things stay the same: *Jedem kruh*, *Pijem mlijeko*.\n\n## I drink, I eat, I want\n\n| | piti | jesti | željeti |\n|---|---|---|---|\n| ja | pijem | jedem | želim |\n| ti | piješ | jedeš | želiš |\n| on, ona | pije | jede | želi |\n\nTo ask, put **li** after the verb: *Želiš li čaj?* (Do you want tea?).",
+    "pl": "## Kawa, kawę: kava, kavu\n\nTak jak po polsku, słowa zmieniają końcówki. Gdy coś jesz, pijesz albo chcesz, żeńskie **-a** zmienia się w **-u**:\n\n| Co to? | Co piję, jem, chcę? |\n|---|---|\n| kava | Pijem kav**u** |\n| voda | Pijem vod**u** |\n| riba | Jedem rib**u** |\n\nRzeczy rodzaju męskiego i nijakiego zostają bez zmian: *Jedem kruh*, *Pijem mlijeko*.\n\n## Piję, jem, chcę\n\n| | piti | jesti | željeti |\n|---|---|---|---|\n| ja | pijem | jedem | želim |\n| ti | piješ | jedeš | želiš |\n| on, ona | pije | jede | želi |\n\nPytanie tworzysz słówkiem **li** po czasowniku: *Želiš li čaj?* (Chcesz herbatę?)."
+  },
+  "lessons": [
+    {
+      "title": { "en": "At the table", "pl": "Przy stole" },
+      "words": [
+        {
+          "lemma": "jesti",
+          "pos": "verb",
+          "translation": { "en": "to eat", "pl": "jeść" },
+          "image": true
+        },
+        {
+          "lemma": "piti",
+          "pos": "verb",
+          "translation": { "en": "to drink", "pl": "pić" },
+          "image": true
+        },
+        {
+          "lemma": "kruh",
+          "pos": "noun",
+          "translation": { "en": "bread", "pl": "chleb" },
+          "tip": { "pl": "Pomyśl o okruchu chleba." },
+          "image": true
+        },
+        {
+          "lemma": "voda",
+          "pos": "noun",
+          "translation": { "en": "water", "pl": "woda" },
+          "image": true
+        },
+        {
+          "lemma": "mlijeko",
+          "pos": "noun",
+          "translation": { "en": "milk", "pl": "mleko" },
+          "image": true
+        },
+        {
+          "lemma": "kava",
+          "pos": "noun",
+          "translation": { "en": "coffee", "pl": "kawa" },
+          "image": true
+        },
+        {
+          "lemma": "čaj",
+          "pos": "noun",
+          "translation": { "en": "tea", "pl": "herbata" },
+          "tip": { "en": "It sounds like \"chai\".", "pl": "Czytaj „czaj”." },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": { "en": "Fruit and more", "pl": "Owoce i nie tylko" },
+      "words": [
+        {
+          "lemma": "jabuka",
+          "pos": "noun",
+          "translation": { "en": "apple", "pl": "jabłko" },
+          "image": true
+        },
+        {
+          "lemma": "naranča",
+          "pos": "noun",
+          "translation": { "en": "orange", "pl": "pomarańcza" },
+          "image": true
+        },
+        {
+          "lemma": "voće",
+          "pos": "noun",
+          "translation": { "en": "fruit", "pl": "owoce" },
+          "tip": { "pl": "Zgub pierwsze „o” z „owoce”." },
+          "image": true
+        },
+        {
+          "lemma": "sir",
+          "pos": "noun",
+          "translation": { "en": "cheese", "pl": "ser" },
+          "image": true
+        },
+        {
+          "lemma": "jaje",
+          "pos": "noun",
+          "translation": { "en": "egg", "pl": "jajko" },
+          "image": true
+        },
+        {
+          "lemma": "meso",
+          "pos": "noun",
+          "translation": { "en": "meat", "pl": "mięso" },
+          "image": true
+        },
+        {
+          "lemma": "riba",
+          "pos": "noun",
+          "translation": { "en": "fish", "pl": "ryba" },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": { "en": "I want, I like", "pl": "Chcę, lubię" },
+      "words": [
+        {
+          "lemma": "željeti",
+          "pos": "verb",
+          "translation": { "en": "to want", "pl": "chcieć" },
+          "accept": ["htjeti"]
+        },
+        {
+          "lemma": "voljeti",
+          "pos": "verb",
+          "translation": { "en": "to like, to love", "pl": "lubić, kochać" }
+        },
+        {
+          "lemma": "imati",
+          "pos": "verb",
+          "translation": { "en": "to have", "pl": "mieć" },
+          "tip": { "pl": "Imam to po prostu „mam”." }
+        },
+        {
+          "lemma": "gladan",
+          "pos": "adj",
+          "translation": { "en": "hungry", "pl": "głodny" }
+        },
+        {
+          "lemma": "žedan",
+          "pos": "adj",
+          "translation": { "en": "thirsty", "pl": "spragniony" },
+          "tip": { "pl": "Brzmi jak „żądny”: żądny wody." }
+        },
+        {
+          "lemma": "s",
+          "pos": "prep",
+          "translation": { "en": "with", "pl": "z" },
+          "tip": {
+            "en": "Before s, z, š, ž it becomes \"sa\": sa sirom.",
+            "pl": "Przed s, z, š, ž mówimy „sa”: sa sirom."
+          }
+        },
+        { "lemma": "ili", "pos": "conj", "translation": { "en": "or", "pl": "lub, czy" } }
+      ]
+    },
+    {
+      "title": { "en": "In a restaurant", "pl": "W restauracji" },
+      "words": [
+        {
+          "lemma": "restoran",
+          "pos": "noun",
+          "translation": { "en": "restaurant", "pl": "restauracja" },
+          "image": true
+        },
+        {
+          "lemma": "stol",
+          "pos": "noun",
+          "translation": { "en": "table", "pl": "stół, stolik" },
+          "image": true
+        },
+        {
+          "lemma": "račun",
+          "pos": "noun",
+          "translation": { "en": "bill", "pl": "rachunek" }
+        },
+        {
+          "lemma": "večera",
+          "pos": "noun",
+          "translation": { "en": "dinner", "pl": "kolacja" },
+          "tip": { "pl": "Jak „wieczerza”." },
+          "image": true
+        },
+        {
+          "lemma": "doručak",
+          "pos": "noun",
+          "translation": { "en": "breakfast", "pl": "śniadanie" },
+          "image": true
+        },
+        {
+          "lemma": "dobar",
+          "pos": "adj",
+          "translation": { "en": "good", "pl": "dobry" }
+        },
+        {
+          "lemma": "vruć",
+          "pos": "adj",
+          "translation": { "en": "hot", "pl": "gorący" },
+          "tip": { "pl": "Jak „wrzątek”." }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+// Portable between SQLite and Postgres: no database-specific types.
+// "Enum" values are plain strings, validated in TypeScript.
+// Progress models (FSRS cards, attempts, test results) arrive in stages 5 and 6.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+// ---------- Languages ----------
+
+model Language {
+  code          String         @id // BCP 47: "es", "en", "pl"
+  name          String // "Spanish"
+  nativeName    String // "Español"
+  ttsLocale     String // "es-ES"
+  pairsAsBase   LanguagePair[] @relation("base")
+  pairsAsTarget LanguagePair[] @relation("target")
+}
+
+model LanguagePair {
+  id         String   @id @default(cuid())
+  baseCode   String
+  targetCode String
+  base       Language @relation("base", fields: [baseCode], references: [code])
+  target     Language @relation("target", fields: [targetCode], references: [code])
+  courses    Course[]
+
+  @@unique([baseCode, targetCode])
+}
+
+// ---------- Course structure ----------
+
+model Course {
+  id          String       @id @default(cuid())
+  slug        String       @unique // "es-from-en"
+  pairId      String
+  pair        LanguagePair @relation(fields: [pairId], references: [id])
+  title       String // in base language
+  description String?
+  units       Unit[]
+  enrollments Enrollment[]
+  createdAt   DateTime     @default(now())
+}
+
+model Unit {
+  id            String   @id @default(cuid())
+  courseId      String
+  course        Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  position      Int
+  slug          String
+  title         String // in base language
+  cefrLevel     String // "A1".."C2"
+  grammarNote   String? // markdown, in base language
+  passThreshold Float    @default(0.8)
+  lessons       Lesson[]
+
+  @@unique([courseId, slug])
+  @@index([courseId, position])
+}
+
+model Lesson {
+  id       String       @id @default(cuid())
+  unitId   String
+  unit     Unit         @relation(fields: [unitId], references: [id], onDelete: Cascade)
+  position Int
+  title    String
+  items    LessonItem[]
+
+  @@index([unitId, position])
+}
+
+/// What a lesson introduces: a word or a sentence.
+model LessonItem {
+  id         String    @id @default(cuid())
+  lessonId   String
+  lesson     Lesson    @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  position   Int
+  lexemeId   String?
+  lexeme     Lexeme?   @relation(fields: [lexemeId], references: [id])
+  sentenceId String?
+  sentence   Sentence? @relation(fields: [sentenceId], references: [id])
+
+  @@index([lessonId, position])
+}
+
+// ---------- Content ----------
+
+/// A dataset or service we take content from. Shown on the Sources page.
+model Source {
+  id          String     @id @default(cuid())
+  slug        String     @unique // "tatoeba"
+  name        String
+  url         String
+  license     String // default license; single items can override it
+  licenseUrl  String
+  attribution String
+  lexemes     Lexeme[]
+  sentences   Sentence[]
+  assets      Asset[]
+}
+
+model Lexeme {
+  id              String              @id @default(cuid())
+  languageCode    String
+  lemma           String
+  partOfSpeech    String // "noun", "verb"
+  gender          String? // "m" | "f" | "n"
+  ipa             String?
+  cefrLevel       String?
+  frequencyRank   Int?
+  sourceId        String
+  source          Source              @relation(fields: [sourceId], references: [id])
+  externalId      String?
+  author          String?
+  license         String
+  forms           LexemeForm[]
+  translations    LexemeTranslation[]
+  assets          Asset[]
+  sentences       SentenceLexeme[]
+  lessonItems     LessonItem[]
+  acceptedAnswers AcceptedAnswer[]
+  reports         AnswerReport[]
+
+  @@unique([languageCode, lemma, partOfSpeech])
+}
+
+model LexemeForm {
+  id       String @id @default(cuid())
+  lexemeId String
+  lexeme   Lexeme @relation(fields: [lexemeId], references: [id], onDelete: Cascade)
+  form     String
+  tags     String // "indicative present 1sg"
+
+  @@index([lexemeId])
+  @@index([form])
+}
+
+/// Stored per base language, so one Spanish word serves ES from EN and ES from PL.
+model LexemeTranslation {
+  id           String @id @default(cuid())
+  lexemeId     String
+  lexeme       Lexeme @relation(fields: [lexemeId], references: [id], onDelete: Cascade)
+  languageCode String
+  text         String
+  position     Int    @default(0) // sense order
+  tip          String? // a short memory hint in the same language
+
+  @@index([lexemeId, languageCode])
+}
+
+model Sentence {
+  id              String           @id @default(cuid())
+  languageCode    String
+  text            String
+  sourceId        String
+  source          Source           @relation(fields: [sourceId], references: [id])
+  externalId      String? // e.g. Tatoeba sentence id
+  author          String?
+  license         String
+  linksFrom       SentenceLink[]   @relation("from")
+  linksTo         SentenceLink[]   @relation("to")
+  lexemes         SentenceLexeme[]
+  assets          Asset[]
+  lessonItems     LessonItem[]
+  acceptedAnswers AcceptedAnswer[]
+  reports         AnswerReport[]
+  spoken          SpokenSentence[]
+
+  @@unique([sourceId, externalId])
+  @@index([languageCode])
+}
+
+/// A sentence the learner has said aloud well at least once.
+model SpokenSentence {
+  userId     String
+  sentenceId String
+  spokenAt   DateTime @default(now())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  sentence   Sentence @relation(fields: [sentenceId], references: [id], onDelete: Cascade)
+
+  @@id([userId, sentenceId])
+}
+
+/// Translation link between two sentences (Tatoeba's model, works for any pair).
+model SentenceLink {
+  fromId String
+  toId   String
+  from   Sentence @relation("from", fields: [fromId], references: [id], onDelete: Cascade)
+  to     Sentence @relation("to", fields: [toId], references: [id], onDelete: Cascade)
+
+  @@id([fromId, toId])
+  @@index([toId])
+}
+
+/// Which words appear in a sentence, used to pick sentences with mostly known words.
+model SentenceLexeme {
+  sentenceId String
+  lexemeId   String
+  sentence   Sentence @relation(fields: [sentenceId], references: [id], onDelete: Cascade)
+  lexeme     Lexeme   @relation(fields: [lexemeId], references: [id], onDelete: Cascade)
+
+  @@id([sentenceId, lexemeId])
+  @@index([lexemeId])
+}
+
+model Asset {
+  id          String    @id @default(cuid())
+  kind        String // "image" | "audio"
+  url         String // where the app loads it from
+  originalUrl String // page at the source, for the attribution link
+  mimeType    String?
+  author      String
+  authorUrl   String?
+  license     String
+  licenseUrl  String?
+  status      String    @default("pending") // "pending" | "approved" | "rejected"
+  voice       String? // audio: "female" | "male", null = the only voice of the language
+  notWith     String? // images: words with look-alike photos, separated by "|"
+  sourceId    String
+  source      Source    @relation(fields: [sourceId], references: [id])
+  lexemeId    String?
+  lexeme      Lexeme?   @relation(fields: [lexemeId], references: [id])
+  sentenceId  String?
+  sentence    Sentence? @relation(fields: [sentenceId], references: [id])
+  createdAt   DateTime  @default(now())
+
+  @@index([lexemeId])
+  @@index([sentenceId])
+}
+
+/// Other correct answers for a word or sentence, on top of its own text.
+model AcceptedAnswer {
+  id         String    @id @default(cuid())
+  text       String
+  baseCode   String? // only for learners from this language, null = for everyone
+  lexemeId   String?
+  lexeme     Lexeme?   @relation(fields: [lexemeId], references: [id], onDelete: Cascade)
+  sentenceId String?
+  sentence   Sentence? @relation(fields: [sentenceId], references: [id], onDelete: Cascade)
+
+  @@index([lexemeId])
+  @@index([sentenceId])
+}
+
+/// "My answer was right too": answers worth adding to content/ after a check.
+model AnswerReport {
+  id           String    @id @default(cuid())
+  userId       String
+  user         User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  exerciseType String
+  prompt       String
+  expected     String
+  answer       String
+  lexemeId     String?
+  lexeme       Lexeme?   @relation(fields: [lexemeId], references: [id], onDelete: SetNull)
+  sentenceId   String?
+  sentence     Sentence? @relation(fields: [sentenceId], references: [id], onDelete: SetNull)
+  createdAt    DateTime  @default(now())
+}
+
+// ---------- Users ----------
+
+/// A finished practice. Seeding creates lessons anew, so it points to a place in the course.
+model CompletedLesson {
+  userId      String
+  courseSlug  String
+  unitSlug    String
+  position    Int
+  completedAt DateTime @default(now())
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, courseSlug, unitSlug, position])
+}
+
+model User {
+  id          String         @id @default(cuid())
+  displayName String
+  voice       String         @default("female") // who reads the recordings: "female" | "male"
+  enrollments Enrollment[]
+  reports     AnswerReport[]
+  completed   CompletedLesson[]
+  spoken      SpokenSentence[]
+  createdAt   DateTime       @default(now())
+}
+
+model Enrollment {
+  userId    String
+  courseId  String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  course    Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  startedAt DateTime @default(now())
+
+  @@id([userId, courseId])
+}

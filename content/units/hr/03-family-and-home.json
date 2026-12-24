@@ -1,0 +1,171 @@
+{
+  "slug": "family-and-home",
+  "position": 3,
+  "cefrLevel": "A1",
+  "title": { "en": "Family and home", "pl": "Rodzina i dom" },
+  "grammarNote": {
+    "en": "## Where? U and na\n\n**U** means in, **na** means on. The ending changes after them:\n\n| What? | Where? |\n|---|---|\n| kuhinja (kitchen) | u kuhinj**i** |\n| soba (room) | u sob**i** |\n| stol (table) | na stol**u** |\n| Zagreb | u Zagreb**u** |\n\n## My\n\n**Moj** goes with masculine words, **moja** with feminine and **moje** with neuter ones: *moj otac* (my father), *moja majka* (my mother), *moje ime* (my name).",
+    "pl": "## Gdzie? U i na\n\n**U** to „w”, **na** to „na”. Po nich końcówka się zmienia:\n\n| Co? | Gdzie? |\n|---|---|\n| kuhinja | u kuhinj**i** |\n| soba | u sob**i** |\n| stol | na stol**u** |\n| Zagreb | u Zagreb**u** |\n\n## Mój, moja\n\nJak po polsku: *moj otac* (mój ojciec), *moja majka* (moja mama), *moje ime* (moje imię).\n\n## Uwaga na słowa, które mylą\n\n- **kuća** to dom, a **kuhinja** to kuchnia\n- **stolica** to krzesło, a nie miasto"
+  },
+  "lessons": [
+    {
+      "title": { "en": "Family", "pl": "Rodzina" },
+      "words": [
+        {
+          "lemma": "obitelj",
+          "pos": "noun",
+          "translation": { "en": "family", "pl": "rodzina" },
+          "image": true
+        },
+        {
+          "lemma": "majka",
+          "pos": "noun",
+          "translation": { "en": "mother", "pl": "matka, mama" },
+          "accept": ["mama"],
+          "image": true
+        },
+        {
+          "lemma": "otac",
+          "pos": "noun",
+          "translation": { "en": "father", "pl": "ojciec" },
+          "accept": ["tata"],
+          "image": true
+        },
+        {
+          "lemma": "brat",
+          "pos": "noun",
+          "translation": { "en": "brother", "pl": "brat" }
+        },
+        {
+          "lemma": "sestra",
+          "pos": "noun",
+          "translation": { "en": "sister", "pl": "siostra" }
+        },
+        { "lemma": "sin", "pos": "noun", "translation": { "en": "son", "pl": "syn" } },
+        {
+          "lemma": "kći",
+          "pos": "noun",
+          "translation": { "en": "daughter", "pl": "córka" },
+          "accept": ["kćer", "kćerka"]
+        }
+      ]
+    },
+    {
+      "title": { "en": "At home", "pl": "W domu" },
+      "words": [
+        {
+          "lemma": "kuća",
+          "pos": "noun",
+          "translation": { "en": "house", "pl": "dom" },
+          "accept": ["dom"],
+          "tip": { "pl": "Nie kuchnia! Kuchnia to kuhinja." },
+          "image": true
+        },
+        {
+          "lemma": "vrata",
+          "pos": "noun",
+          "translation": { "en": "door", "pl": "drzwi" },
+          "tip": {
+            "en": "Always plural in Croatian: vrata su, \"the door are\".",
+            "pl": "Jak „wrota”. Zawsze w liczbie mnogiej, tak jak drzwi."
+          },
+          "image": true
+        },
+        {
+          "lemma": "prozor",
+          "pos": "noun",
+          "translation": { "en": "window", "pl": "okno" },
+          "image": true
+        },
+        {
+          "lemma": "kuhinja",
+          "pos": "noun",
+          "translation": { "en": "kitchen", "pl": "kuchnia" },
+          "image": true
+        },
+        {
+          "lemma": "krevet",
+          "pos": "noun",
+          "translation": { "en": "bed", "pl": "łóżko" },
+          "image": true
+        },
+        {
+          "lemma": "soba",
+          "pos": "noun",
+          "translation": { "en": "room", "pl": "pokój" },
+          "image": true
+        },
+        {
+          "lemma": "stolica",
+          "pos": "noun",
+          "translation": { "en": "chair", "pl": "krzesło" },
+          "tip": { "pl": "Nie miasto! Stolica to po chorwacku krzesło." },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": { "en": "Where is it?", "pl": "Gdzie to jest?" },
+      "words": [
+        {
+          "lemma": "gdje",
+          "pos": "adv",
+          "translation": { "en": "where", "pl": "gdzie" }
+        },
+        {
+          "lemma": "ovdje",
+          "pos": "adv",
+          "translation": { "en": "here", "pl": "tutaj" },
+          "accept": ["tu"]
+        },
+        { "lemma": "u", "pos": "prep", "translation": { "en": "in", "pl": "w" } },
+        { "lemma": "na", "pos": "prep", "translation": { "en": "on", "pl": "na" } },
+        {
+          "lemma": "živjeti",
+          "pos": "verb",
+          "translation": { "en": "to live", "pl": "żyć, mieszkać" }
+        },
+        {
+          "lemma": "velik",
+          "pos": "adj",
+          "translation": { "en": "big", "pl": "duży" },
+          "accept": ["veliki"],
+          "tip": { "pl": "Jak „wielki”." }
+        },
+        {
+          "lemma": "mali",
+          "pos": "adj",
+          "translation": { "en": "small", "pl": "mały" },
+          "accept": ["malen"]
+        }
+      ]
+    },
+    {
+      "title": { "en": "Animals and numbers", "pl": "Zwierzęta i liczby" },
+      "words": [
+        {
+          "lemma": "pas",
+          "pos": "noun",
+          "translation": { "en": "dog", "pl": "pies" },
+          "tip": { "pl": "Nie pasek, tylko pies." },
+          "image": true
+        },
+        {
+          "lemma": "mačka",
+          "pos": "noun",
+          "translation": { "en": "cat", "pl": "kot" },
+          "image": true
+        },
+        { "lemma": "jedan", "pos": "num", "translation": { "en": "one", "pl": "jeden" } },
+        { "lemma": "dva", "pos": "num", "translation": { "en": "two", "pl": "dwa" } },
+        { "lemma": "tri", "pos": "num", "translation": { "en": "three", "pl": "trzy" } },
+        {
+          "lemma": "četiri",
+          "pos": "num",
+          "translation": { "en": "four", "pl": "cztery" }
+        },
+        { "lemma": "pet", "pos": "num", "translation": { "en": "five", "pl": "pięć" } }
+      ]
+    }
+  ]
+}

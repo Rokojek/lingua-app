@@ -1,0 +1,289 @@
+{
+  "slug": "family-and-home",
+  "position": 3,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Family and home",
+    "pl": "Rodzina i dom"
+  },
+  "grammarNote": {
+    "en": "## My, your, his, her\n\n| | one | more than one |\n|---|---|---|\n| my | mi | mis |\n| your | tu | tus |\n| his, her | su | sus |\n\n**Tu** without an accent means *your*. **Tú** with an accent means *you*.\n\n## There is, there are\n\n**Hay** works for one thing and for many: *Hay un perro* (There is a dog), *Hay dos perros* (There are two dogs).\n\nTo say where a known thing is, use **estar**: *El perro está en la casa* (The dog is in the house).",
+    "pl": "## Mój, twój, jego, jej\n\n| | jeden | więcej niż jeden |\n|---|---|---|\n| mój, moja | mi | mis |\n| twój, twoja | tu | tus |\n| jego, jej | su | sus |\n\n**Tu** bez akcentu znaczy *twój*. **Tú** z akcentem znaczy *ty*.\n\n## Jest, są\n\n**Hay** działa dla jednej rzeczy i dla wielu: *Hay un perro* (Jest pies), *Hay dos perros* (Są dwa psy).\n\nGdy mówisz, gdzie jest coś znanego, użyj **estar**: *El perro está en la casa* (Pies jest w domu)."
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "My family",
+        "pl": "Moja rodzina"
+      },
+      "words": [
+        {
+          "lemma": "familia",
+          "pos": "noun",
+          "translation": {
+            "en": "family",
+            "pl": "rodzina"
+          },
+          "image": true
+        },
+        {
+          "lemma": "madre",
+          "pos": "noun",
+          "translation": {
+            "en": "mother",
+            "pl": "matka"
+          },
+          "image": true,
+          "accept": ["mamá"]
+        },
+        {
+          "lemma": "padre",
+          "pos": "noun",
+          "translation": {
+            "en": "father",
+            "pl": "ojciec"
+          },
+          "image": true,
+          "accept": ["papá"]
+        },
+        {
+          "lemma": "hermano",
+          "pos": "noun",
+          "translation": {
+            "en": "brother",
+            "pl": "brat"
+          }
+        },
+        {
+          "lemma": "hermana",
+          "pos": "noun",
+          "translation": {
+            "en": "sister",
+            "pl": "siostra"
+          }
+        },
+        {
+          "lemma": "hijo",
+          "pos": "noun",
+          "translation": {
+            "en": "son",
+            "pl": "syn"
+          }
+        },
+        {
+          "lemma": "hija",
+          "pos": "noun",
+          "translation": {
+            "en": "daughter",
+            "pl": "córka"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "At home",
+        "pl": "W domu"
+      },
+      "words": [
+        {
+          "lemma": "casa",
+          "pos": "noun",
+          "translation": {
+            "en": "house, home",
+            "pl": "dom"
+          },
+          "image": true,
+          "accept": ["hogar"]
+        },
+        {
+          "lemma": "puerta",
+          "pos": "noun",
+          "translation": {
+            "en": "door",
+            "pl": "drzwi"
+          },
+          "image": true
+        },
+        {
+          "lemma": "ventana",
+          "pos": "noun",
+          "translation": {
+            "en": "window",
+            "pl": "okno"
+          },
+          "image": true
+        },
+        {
+          "lemma": "cocina",
+          "pos": "noun",
+          "translation": {
+            "en": "kitchen",
+            "pl": "kuchnia"
+          },
+          "image": true
+        },
+        {
+          "lemma": "cama",
+          "pos": "noun",
+          "translation": {
+            "en": "bed",
+            "pl": "łóżko"
+          },
+          "image": true
+        },
+        {
+          "lemma": "habitación",
+          "pos": "noun",
+          "translation": {
+            "en": "room",
+            "pl": "pokój"
+          },
+          "image": true,
+          "accept": ["cuarto", "dormitorio"]
+        },
+        {
+          "lemma": "silla",
+          "pos": "noun",
+          "translation": {
+            "en": "chair",
+            "pl": "krzesło"
+          },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Where is it?",
+        "pl": "Gdzie to jest?"
+      },
+      "words": [
+        {
+          "lemma": "dónde",
+          "pos": "adv",
+          "translation": {
+            "en": "where",
+            "pl": "gdzie"
+          }
+        },
+        {
+          "lemma": "aquí",
+          "pos": "adv",
+          "translation": {
+            "en": "here",
+            "pl": "tutaj"
+          },
+          "accept": ["acá"]
+        },
+        {
+          "lemma": "en",
+          "pos": "prep",
+          "translation": {
+            "en": "in, on",
+            "pl": "w, na"
+          }
+        },
+        {
+          "lemma": "haber",
+          "pos": "verb",
+          "translation": {
+            "en": "there is, there are (hay)",
+            "pl": "jest, są (hay)"
+          }
+        },
+        {
+          "lemma": "vivir",
+          "pos": "verb",
+          "translation": {
+            "en": "to live",
+            "pl": "mieszkać, żyć"
+          }
+        },
+        {
+          "lemma": "grande",
+          "pos": "adj",
+          "translation": {
+            "en": "big",
+            "pl": "duży"
+          }
+        },
+        {
+          "lemma": "pequeño",
+          "pos": "adj",
+          "translation": {
+            "en": "small",
+            "pl": "mały"
+          },
+          "accept": ["chico"]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Pets and numbers",
+        "pl": "Zwierzęta i liczby"
+      },
+      "words": [
+        {
+          "lemma": "perro",
+          "pos": "noun",
+          "translation": {
+            "en": "dog",
+            "pl": "pies"
+          },
+          "image": true
+        },
+        {
+          "lemma": "gato",
+          "pos": "noun",
+          "translation": {
+            "en": "cat",
+            "pl": "kot"
+          },
+          "image": true
+        },
+        {
+          "lemma": "uno",
+          "pos": "num",
+          "translation": {
+            "en": "one",
+            "pl": "jeden"
+          }
+        },
+        {
+          "lemma": "dos",
+          "pos": "num",
+          "translation": {
+            "en": "two",
+            "pl": "dwa"
+          }
+        },
+        {
+          "lemma": "tres",
+          "pos": "num",
+          "translation": {
+            "en": "three",
+            "pl": "trzy"
+          }
+        },
+        {
+          "lemma": "cuatro",
+          "pos": "num",
+          "translation": {
+            "en": "four",
+            "pl": "cztery"
+          }
+        },
+        {
+          "lemma": "cinco",
+          "pos": "num",
+          "translation": {
+            "en": "five",
+            "pl": "pięć"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "slug": "food-and-drink",
+  "position": 2,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Food and drink",
+    "pl": "Jedzenie i picie"
+  },
+  "grammarNote": {
+    "en": "## El and la\n\nEvery Spanish noun is masculine or feminine. **El** goes with masculine nouns, **la** with feminine ones: *el pan* (the bread), *la manzana* (the apple).\n\nMost nouns ending in **-o** are masculine and most ending in **-a** are feminine. *Agua* is feminine but takes *el* in the singular: *el agua fría* (the cold water).\n\n## Saying what you want\n\n| | querer | comer | beber |\n|---|---|---|---|\n| yo | quiero | como | bebo |\n| tú | quieres | comes | bebes |\n| él, ella | quiere | come | bebe |\n\nTo make a sentence negative, put **no** before the verb: *No quiero leche* (I don't want milk).",
+    "pl": "## El i la\n\nKażdy hiszpański rzeczownik jest rodzaju męskiego albo żeńskiego, nijakiego nie ma. **El** łączy się z męskimi, **la** z żeńskimi: *el pan* (chleb), *la manzana* (jabłko).\n\nWiększość rzeczowników na **-o** jest męska, a na **-a** żeńska. *Agua* jest żeńska, ale w liczbie pojedynczej ma *el*: *el agua fría* (zimna woda).\n\n## Jak powiedzieć, czego chcesz\n\n| | querer | comer | beber |\n|---|---|---|---|\n| yo | quiero | como | bebo |\n| tú | quieres | comes | bebes |\n| él, ella | quiere | come | bebe |\n\nPrzeczenie tworzysz jak po polsku, słowem **no** przed czasownikiem: *No quiero leche* (Nie chcę mleka)."
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "At the table",
+        "pl": "Przy stole"
+      },
+      "words": [
+        {
+          "lemma": "comer",
+          "pos": "verb",
+          "translation": {
+            "en": "to eat",
+            "pl": "jeść"
+          },
+          "image": true
+        },
+        {
+          "lemma": "beber",
+          "pos": "verb",
+          "translation": {
+            "en": "to drink",
+            "pl": "pić"
+          },
+          "image": true,
+          "accept": ["tomar"]
+        },
+        {
+          "lemma": "pan",
+          "pos": "noun",
+          "translation": {
+            "en": "bread",
+            "pl": "chleb"
+          },
+          "image": true
+        },
+        {
+          "lemma": "agua",
+          "pos": "noun",
+          "translation": {
+            "en": "water",
+            "pl": "woda"
+          },
+          "image": true
+        },
+        {
+          "lemma": "leche",
+          "pos": "noun",
+          "translation": {
+            "en": "milk",
+            "pl": "mleko"
+          },
+          "image": true
+        },
+        {
+          "lemma": "café",
+          "pos": "noun",
+          "translation": {
+            "en": "coffee",
+            "pl": "kawa"
+          },
+          "image": true
+        },
+        {
+          "lemma": "té",
+          "pos": "noun",
+          "translation": {
+            "en": "tea",
+            "pl": "herbata"
+          },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Fruit and more",
+        "pl": "Owoce i nie tylko"
+      },
+      "words": [
+        {
+          "lemma": "manzana",
+          "pos": "noun",
+          "translation": {
+            "en": "apple",
+            "pl": "jabłko"
+          },
+          "image": true
+        },
+        {
+          "lemma": "naranja",
+          "pos": "noun",
+          "translation": {
+            "en": "orange",
+            "pl": "pomarańcza"
+          },
+          "image": true
+        },
+        {
+          "lemma": "fruta",
+          "pos": "noun",
+          "translation": {
+            "en": "fruit",
+            "pl": "owoc, owoce"
+          },
+          "image": true
+        },
+        {
+          "lemma": "queso",
+          "pos": "noun",
+          "translation": {
+            "en": "cheese",
+            "pl": "ser"
+          },
+          "image": true
+        },
+        {
+          "lemma": "huevo",
+          "pos": "noun",
+          "translation": {
+            "en": "egg",
+            "pl": "jajko"
+          },
+          "image": true
+        },
+        {
+          "lemma": "carne",
+          "pos": "noun",
+          "translation": {
+            "en": "meat",
+            "pl": "mięso"
+          },
+          "image": true
+        },
+        {
+          "lemma": "pescado",
+          "pos": "noun",
+          "translation": {
+            "en": "fish (food)",
+            "pl": "ryba (do jedzenia)"
+          },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "I want, I like",
+        "pl": "Chcę, lubię"
+      },
+      "words": [
+        {
+          "lemma": "querer",
+          "pos": "verb",
+          "translation": {
+            "en": "to want",
+            "pl": "chcieć"
+          }
+        },
+        {
+          "lemma": "gustar",
+          "pos": "verb",
+          "translation": {
+            "en": "to be pleasing (to like)",
+            "pl": "podobać się, smakować"
+          }
+        },
+        {
+          "lemma": "tener",
+          "pos": "verb",
+          "translation": {
+            "en": "to have",
+            "pl": "mieć"
+          }
+        },
+        {
+          "lemma": "hambre",
+          "pos": "noun",
+          "translation": {
+            "en": "hunger",
+            "pl": "głód"
+          }
+        },
+        {
+          "lemma": "sed",
+          "pos": "noun",
+          "translation": {
+            "en": "thirst",
+            "pl": "pragnienie"
+          }
+        },
+        {
+          "lemma": "con",
+          "pos": "prep",
+          "translation": {
+            "en": "with",
+            "pl": "z"
+          }
+        },
+        {
+          "lemma": "o",
+          "pos": "conj",
+          "translation": {
+            "en": "or",
+            "pl": "lub"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "In a restaurant",
+        "pl": "W restauracji"
+      },
+      "words": [
+        {
+          "lemma": "restaurante",
+          "pos": "noun",
+          "translation": {
+            "en": "restaurant",
+            "pl": "restauracja"
+          },
+          "image": true
+        },
+        {
+          "lemma": "mesa",
+          "pos": "noun",
+          "translation": {
+            "en": "table",
+            "pl": "stół, stolik"
+          },
+          "image": true
+        },
+        {
+          "lemma": "cuenta",
+          "pos": "noun",
+          "translation": {
+            "en": "bill",
+            "pl": "rachunek"
+          }
+        },
+        {
+          "lemma": "cena",
+          "pos": "noun",
+          "translation": {
+            "en": "dinner",
+            "pl": "kolacja"
+          },
+          "image": true
+        },
+        {
+          "lemma": "desayuno",
+          "pos": "noun",
+          "translation": {
+            "en": "breakfast",
+            "pl": "śniadanie"
+          },
+          "image": true
+        },
+        {
+          "lemma": "bueno",
+          "pos": "adj",
+          "translation": {
+            "en": "good",
+            "pl": "dobry"
+          }
+        },
+        {
+          "lemma": "caliente",
+          "pos": "adj",
+          "translation": {
+            "en": "hot",
+            "pl": "gorący"
+          }
+        }
+      ]
+    }
+  ]
+}

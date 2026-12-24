@@ -1,0 +1,575 @@
+[
+  {
+    "id": "2714049",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "pl": "Dziękuję i dobranoc!"
+  },
+  {
+    "id": "1254102",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "pl": "Do widzenia i dziękuję.",
+    "accept": ["Hasta luego y gracias."]
+  },
+  { "id": "1604984", "unit": "meeting-people", "lesson": 1, "pl": "Tak i nie." },
+  {
+    "id": "1594263",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "pl": "Tak, poproszę kawę.",
+    "accept": ["Sí, café, por favor."]
+  },
+  {
+    "id": "403913",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "pl": "Dzień dobry!",
+    "enId": "329713"
+  },
+  {
+    "id": "7254184",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "Jestem studentem. A ty?",
+    "accept": [
+      "Soy estudiante. ¿Y tú?",
+      "Yo soy un estudiante. ¿Y tú?",
+      "Soy un estudiante. ¿Y tú?"
+    ],
+    "acceptEn": ["Soy una estudiante. ¿Y tú?", "Yo soy una estudiante. ¿Y tú?"]
+  },
+  { "id": "537805", "unit": "meeting-people", "lesson": 2, "pl": "„Kto to?” „To ja.”" },
+  {
+    "id": "9285957",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "To nie jest mój przyjaciel.",
+    "accept": ["Él no es mi amigo.", "Este no es mi amigo."],
+    "acceptEn": ["No es mi amiga."]
+  },
+  {
+    "id": "2039204",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "Proszę podać imię.",
+    "accept": ["Tu nombre, por favor."]
+  },
+  {
+    "id": "4910833",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "Kim jest twój przyjaciel?",
+    "acceptEn": ["¿Quién es tu amiga?"]
+  },
+  {
+    "id": "2025257",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "Jesteś moją przyjaciółką.",
+    "accept": ["Tú eres mi amiga."],
+    "acceptEn": ["Eres mi amigo.", "Tú eres mi amigo."]
+  },
+  {
+    "id": "11247963",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "Nie jesteśmy studentami.",
+    "accept": ["Nosotros no somos estudiantes."]
+  },
+  {
+    "id": "1283969",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "On i ja jesteśmy przyjaciółmi."
+  },
+  {
+    "id": "1327981",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "Ona jest studentką.",
+    "accept": ["Ella es estudiante.", "Es estudiante.", "Es una estudiante."]
+  },
+  {
+    "id": "5165735",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "On nie jest dzieckiem.",
+    "accept": ["No es un niño.", "Él no es niño."]
+  },
+  {
+    "id": "1807865",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "To dziewczynka.",
+    "accept": ["Ella es una niña."]
+  },
+  {
+    "id": "747589",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "Jestem kobietą.",
+    "accept": ["Yo soy una mujer.", "Soy mujer.", "Yo soy mujer."]
+  },
+  {
+    "id": "1408294",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "Jesteśmy ludźmi.",
+    "accept": ["Nosotros somos personas.", "Somos gente."]
+  },
+  { "id": "6600062", "unit": "meeting-people", "lesson": 3, "pl": "To ona." },
+  {
+    "id": "535237",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Cześć! Jak się masz?",
+    "accept": ["¡Hola! ¿Cómo está?", "¡Hola! ¿Qué tal?", "¡Hola! ¿Qué tal estás?"]
+  },
+  {
+    "id": "532246",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Dobrze, dziękuję. A ty?",
+    "accept": ["Estoy bien, gracias. ¿Y tú?", "Bien, gracias. ¿Y usted?"]
+  },
+  {
+    "id": "2867736",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Jak się mają dzieci?",
+    "accept": ["¿Qué tal están los niños?"]
+  },
+  {
+    "id": "10157066",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Chłopiec jest zmęczony.",
+    "accept": ["El chico está cansado."]
+  },
+  {
+    "id": "377265",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Jestem bardzo zmęczony.",
+    "accept": ["Yo estoy muy cansado."],
+    "acceptEn": ["Estoy muy cansada.", "Yo estoy muy cansada."]
+  },
+  {
+    "id": "4714509",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Ona jest bardzo szczęśliwa.",
+    "accept": ["Es muy feliz.", "Ella está muy feliz.", "Está muy feliz."]
+  },
+  { "id": "1322722", "unit": "meeting-people", "lesson": 4, "pl": "Nie jest źle." },
+  {
+    "id": "2709175",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Kobieta je chleb.",
+    "enId": "3289154",
+    "accept": ["Una mujer come pan.", "La mujer come el pan."]
+  },
+  {
+    "id": "10044347",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Chłopiec pije mleko.",
+    "accept": ["Un niño bebe leche.", "El chico bebe leche."]
+  },
+  {
+    "id": "10157110",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "On nie pije kawy.",
+    "accept": ["No bebe café.", "Él no toma café.", "No toma café."]
+  },
+  {
+    "id": "2097500",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Poproszę wodę.",
+    "accept": ["Un agua, por favor."]
+  },
+  {
+    "id": "1134161",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Pijesz kawę?",
+    "accept": ["¿Tú bebes café?", "¿Tomas café?", "¿Bebe café?"]
+  },
+  {
+    "id": "2725136",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Piję wodę.",
+    "accept": ["Bebo agua.", "Yo tomo agua.", "Tomo agua."]
+  },
+  {
+    "id": "2533094",
+    "unit": "food-and-drink",
+    "lesson": 1,
+    "pl": "Nie, dziękuję. Nie piję kawy.",
+    "accept": [
+      "No, gracias. No bebo café.",
+      "No, gracias. No tomo café.",
+      "No, gracias. Yo no tomo café."
+    ]
+  },
+  {
+    "id": "5029908",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Jabłko to owoc.",
+    "accept": ["Una manzana es una fruta.", "La manzana es fruta."]
+  },
+  {
+    "id": "4856446",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Ona je owoce.",
+    "accept": ["Come fruta.", "Ella come frutas.", "Come frutas."]
+  },
+  {
+    "id": "1550982",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Nie jem mięsa.",
+    "accept": ["Yo no como carne."]
+  },
+  {
+    "id": "3069107",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Jem ser.",
+    "accept": ["Como queso."]
+  },
+  {
+    "id": "4998290",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Jesz ryby?",
+    "accept": ["¿Tú comes pescado?", "¿Come pescado?"]
+  },
+  {
+    "id": "740766",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "Tak, poproszę sok pomarańczowy.",
+    "accept": [
+      "Sí, jugo de naranja, por favor.",
+      "Sí, un zumo de naranja, por favor.",
+      "Sí, un jugo de naranja, por favor."
+    ]
+  },
+  { "id": "4439009", "unit": "food-and-drink", "lesson": 2, "pl": "To są jajka." },
+  {
+    "id": "2888184",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "Chcesz herbatę czy kawę?",
+    "accept": ["¿Quieres té o café?", "¿Tú quieres té o café?"]
+  },
+  {
+    "id": "483365",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "Nie lubię kawy.",
+    "accept": ["A mí no me gusta el café."]
+  },
+  {
+    "id": "2120346",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "Lubię chleb i mleko.",
+    "accept": [
+      "Me gusta el pan y la leche.",
+      "Me gustan la leche y el pan.",
+      "Me gusta la leche y el pan."
+    ]
+  },
+  {
+    "id": "3359161",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "„Nie jesz?” „Nie jestem głodny.”",
+    "acceptEn": ["¿No vas a comer? No tengo hambre."]
+  },
+  {
+    "id": "1173898",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "On chce jabłko.",
+    "accept": ["Quiere una manzana."]
+  },
+  {
+    "id": "545896",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "Lubisz jabłka?",
+    "accept": ["¿A ti te gustan las manzanas?", "¿Le gustan las manzanas?"]
+  },
+  {
+    "id": "4482587",
+    "unit": "food-and-drink",
+    "lesson": 3,
+    "pl": "Ona mu się podoba.",
+    "accept": ["Le gusta ella.", "Ella le gusta.", "Ella le gusta a él."]
+  },
+  {
+    "id": "2876",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Poproszę rachunek.",
+    "enId": "462578"
+  },
+  { "id": "9017922", "unit": "food-and-drink", "lesson": 4, "pl": "Kawa jest gorąca." },
+  {
+    "id": "1901467",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Dziękuję za kolację."
+  },
+  {
+    "id": "3791398",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Dziękuję za śniadanie."
+  },
+  {
+    "id": "7715900",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Jesteś dobrym przyjacielem.",
+    "accept": ["Tú eres un buen amigo.", "Eres buen amigo."],
+    "acceptEn": ["Eres una buena amiga.", "Tú eres una buena amiga."]
+  },
+  {
+    "id": "1667049",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Tak, mleko jest bardzo dobre.",
+    "accept": ["Sí, la leche es muy buena."]
+  },
+  {
+    "id": "1649497",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Chcę swoje śniadanie.",
+    "accept": ["Yo quiero mi desayuno."],
+    "acceptEn": ["Quiero tomar mi desayuno.", "Quiero desayunar."]
+  },
+  {
+    "id": "1138662",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Moja rodzina ma się dobrze, dziękuję."
+  },
+  {
+    "id": "11543282",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Mam syna i córkę.",
+    "accept": ["Yo tengo un hijo y una hija."]
+  },
+  {
+    "id": "972462",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Mój ojciec ma restaurację.",
+    "accept": ["Mi papá tiene un restaurante."]
+  },
+  {
+    "id": "1238869",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Jak się ma twoja mama?",
+    "accept": ["¿Cómo está tu mamá?", "¿Qué tal está tu madre?", "¿Qué tal tu madre?"]
+  },
+  {
+    "id": "667176",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Masz braci albo siostry?",
+    "accept": [
+      "¿Tienes hermanos?",
+      "¿Tú tienes hermanos o hermanas?",
+      "¿Tienes hermanos y hermanas?"
+    ]
+  },
+  {
+    "id": "1248466",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Ona jest moją siostrą.",
+    "accept": ["Es mi hermana."]
+  },
+  {
+    "id": "13709800",
+    "unit": "family-and-home",
+    "lesson": 1,
+    "pl": "Mój ojciec nie je jabłek.",
+    "accept": ["Mi papá no come manzanas."]
+  },
+  {
+    "id": "962828",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "Lubię swój dom.",
+    "accept": ["A mí me gusta mi casa."]
+  },
+  {
+    "id": "3203242",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "To jest krzesło.",
+    "accept": ["Esto es una silla.", "Esta es una silla."]
+  },
+  {
+    "id": "9462256",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "Masz pokój?",
+    "accept": ["¿Tú tienes una habitación?", "¿Tienes habitación?", "¿Tienes un cuarto?"]
+  },
+  {
+    "id": "4658427",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "Poproszę klucz do pokoju.",
+    "accept": ["La llave del cuarto, por favor."]
+  },
+  {
+    "id": "5015357",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "Jestem zmęczony i chcę iść do łóżka.",
+    "accept": [
+      "Estoy cansado y quiero irme a la cama.",
+      "Yo estoy cansado y quiero ir a la cama."
+    ],
+    "acceptEn": ["Estoy cansada y quiero ir a la cama."]
+  },
+  {
+    "id": "10076927",
+    "unit": "family-and-home",
+    "lesson": 2,
+    "pl": "To dom mojej mamy.",
+    "accept": ["Esta es la casa de mi madre.", "Es la casa de mi mamá."]
+  },
+  {
+    "id": "634729",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Moja mama jest w kuchni.",
+    "accept": ["Mi mamá está en la cocina."]
+  },
+  {
+    "id": "1352980",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Przy drzwiach jest mężczyzna.",
+    "accept": ["En la puerta hay un hombre."]
+  },
+  {
+    "id": "1498517",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "W pokoju nie ma stołów.",
+    "accept": ["En la habitación no hay mesas."]
+  },
+  {
+    "id": "601848",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "On mieszka w dużym domu.",
+    "accept": ["Vive en una casa grande.", "Él vive en una gran casa."]
+  },
+  {
+    "id": "689688",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Mój pokój jest bardzo mały.",
+    "accept": ["Mi cuarto es muy pequeño."]
+  },
+  {
+    "id": "1939761",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Mój ojciec jest w domu.",
+    "accept": ["Mi papá está en casa."]
+  },
+  {
+    "id": "574211",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Gdzie jest herbata z mlekiem?"
+  },
+  {
+    "id": "1031898",
+    "unit": "family-and-home",
+    "lesson": 3,
+    "pl": "Nie chcę tu jeść.",
+    "accept": ["No quiero comer aquí."]
+  },
+  {
+    "id": "454990",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Mam kota i psa.",
+    "accept": ["Yo tengo un gato y un perro."]
+  },
+  {
+    "id": "490858",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "W kuchni jest kot.",
+    "accept": ["En la cocina hay un gato."]
+  },
+  {
+    "id": "623480",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Mam dwóch braci i trzy siostry.",
+    "accept": ["Yo tengo dos hermanos y tres hermanas."]
+  },
+  {
+    "id": "3377771",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Jesteśmy pięcioosobową rodziną.",
+    "acceptEn": [
+      "Hay cinco personas en nuestra familia.",
+      "Hay cinco personas en mi familia."
+    ]
+  },
+  {
+    "id": "590655",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Pokój ma dwa okna.",
+    "accept": ["El cuarto tiene dos ventanas."]
+  },
+  {
+    "id": "843288",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Dwa i dwa to cztery.",
+    "enId": "8112358",
+    "accept": ["Dos más dos son cuatro."]
+  },
+  {
+    "id": "602672",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Poproszę dwie kawy z mlekiem."
+  },
+  {
+    "id": "1371280",
+    "unit": "family-and-home",
+    "lesson": 4,
+    "pl": "Pies jest w domu.",
+    "accept": ["El perro está en casa."]
+  }
+]

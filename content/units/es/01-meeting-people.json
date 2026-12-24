@@ -1,0 +1,292 @@
+{
+  "slug": "meeting-people",
+  "position": 1,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Meeting people",
+    "pl": "Poznawanie ludzi"
+  },
+  "grammarNote": {
+    "en": "## Two verbs for \"to be\"\n\n**Ser** says who or what someone is: *Soy estudiante* (I am a student).\n\n**Estar** says how someone is or where they are: *Estoy cansado* (I am tired).\n\n| | ser | estar |\n|---|---|---|\n| yo | soy | estoy |\n| tú | eres | estás |\n| él, ella | es | está |\n\nSpanish often drops the pronoun, because the verb already shows who it is: *Soy Ana* means the same as *Yo soy Ana*.",
+    "pl": "## Dwa czasowniki „być”\n\n**Ser** mówi, kim lub czym ktoś jest: *Soy estudiante* (Jestem studentem).\n\n**Estar** mówi, jak ktoś się czuje albo gdzie jest: *Estoy cansado* (Jestem zmęczony).\n\n| | ser | estar |\n|---|---|---|\n| yo | soy | estoy |\n| tú | eres | estás |\n| él, ella | es | está |\n\nTak jak po polsku, zaimek często się pomija, bo osobę widać po czasowniku: *Soy Ana* znaczy to samo co *Yo soy Ana*."
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "Hello and goodbye",
+        "pl": "Powitania i pożegnania"
+      },
+      "words": [
+        {
+          "lemma": "hola",
+          "pos": "intj",
+          "translation": {
+            "en": "hello",
+            "pl": "cześć"
+          }
+        },
+        {
+          "lemma": "adiós",
+          "pos": "intj",
+          "translation": {
+            "en": "goodbye",
+            "pl": "do widzenia"
+          },
+          "accept": ["hasta luego"]
+        },
+        {
+          "lemma": "gracias",
+          "pos": "intj",
+          "translation": {
+            "en": "thank you",
+            "pl": "dziękuję"
+          }
+        },
+        {
+          "lemma": "por favor",
+          "pos": "intj",
+          "translation": {
+            "en": "please",
+            "pl": "proszę"
+          }
+        },
+        {
+          "lemma": "buenos días",
+          "pos": "intj",
+          "translation": {
+            "en": "good morning",
+            "pl": "dzień dobry"
+          }
+        },
+        {
+          "lemma": "buenas noches",
+          "pos": "intj",
+          "translation": {
+            "en": "good night",
+            "pl": "dobranoc"
+          }
+        },
+        {
+          "lemma": "sí",
+          "pos": "particle",
+          "translation": {
+            "en": "yes",
+            "pl": "tak"
+          }
+        },
+        {
+          "lemma": "no",
+          "pos": "adv",
+          "translation": {
+            "en": "no",
+            "pl": "nie"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Who are you?",
+        "pl": "Kim jesteś?"
+      },
+      "words": [
+        {
+          "lemma": "yo",
+          "pos": "pron",
+          "translation": {
+            "en": "I",
+            "pl": "ja"
+          }
+        },
+        {
+          "lemma": "tú",
+          "pos": "pron",
+          "translation": {
+            "en": "you",
+            "pl": "ty"
+          }
+        },
+        {
+          "lemma": "ser",
+          "pos": "verb",
+          "translation": {
+            "en": "to be (who, what)",
+            "pl": "być (kimś, czymś)"
+          }
+        },
+        {
+          "lemma": "quién",
+          "pos": "pron",
+          "translation": {
+            "en": "who",
+            "pl": "kto"
+          }
+        },
+        {
+          "lemma": "nombre",
+          "pos": "noun",
+          "translation": {
+            "en": "name",
+            "pl": "imię"
+          }
+        },
+        {
+          "lemma": "amigo",
+          "pos": "noun",
+          "translation": {
+            "en": "friend",
+            "pl": "przyjaciel"
+          },
+          "image": true
+        },
+        {
+          "lemma": "estudiante",
+          "pos": "noun",
+          "translation": {
+            "en": "student",
+            "pl": "student, studentka"
+          },
+          "image": true,
+          "accept": ["alumno", "alumna"]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "People around you",
+        "pl": "Ludzie wokół ciebie"
+      },
+      "words": [
+        {
+          "lemma": "él",
+          "pos": "pron",
+          "translation": {
+            "en": "he",
+            "pl": "on"
+          }
+        },
+        {
+          "lemma": "ella",
+          "pos": "pron",
+          "translation": {
+            "en": "she",
+            "pl": "ona"
+          }
+        },
+        {
+          "lemma": "hombre",
+          "pos": "noun",
+          "translation": {
+            "en": "man",
+            "pl": "mężczyzna"
+          },
+          "image": true
+        },
+        {
+          "lemma": "mujer",
+          "pos": "noun",
+          "translation": {
+            "en": "woman",
+            "pl": "kobieta"
+          },
+          "image": true
+        },
+        {
+          "lemma": "niño",
+          "pos": "noun",
+          "translation": {
+            "en": "boy, child",
+            "pl": "chłopiec, dziecko"
+          },
+          "image": true,
+          "accept": ["chico"]
+        },
+        {
+          "lemma": "niña",
+          "pos": "noun",
+          "translation": {
+            "en": "girl",
+            "pl": "dziewczynka"
+          },
+          "image": true,
+          "accept": ["chica"]
+        },
+        {
+          "lemma": "persona",
+          "pos": "noun",
+          "translation": {
+            "en": "person",
+            "pl": "osoba"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "How are you?",
+        "pl": "Jak się masz?"
+      },
+      "words": [
+        {
+          "lemma": "estar",
+          "pos": "verb",
+          "translation": {
+            "en": "to be (how, where)",
+            "pl": "być (jakimś, gdzieś)"
+          }
+        },
+        {
+          "lemma": "cómo",
+          "pos": "adv",
+          "translation": {
+            "en": "how",
+            "pl": "jak"
+          }
+        },
+        {
+          "lemma": "bien",
+          "pos": "adv",
+          "translation": {
+            "en": "well",
+            "pl": "dobrze"
+          }
+        },
+        {
+          "lemma": "mal",
+          "pos": "adv",
+          "translation": {
+            "en": "badly",
+            "pl": "źle"
+          }
+        },
+        {
+          "lemma": "muy",
+          "pos": "adv",
+          "translation": {
+            "en": "very",
+            "pl": "bardzo"
+          }
+        },
+        {
+          "lemma": "cansado",
+          "pos": "adj",
+          "translation": {
+            "en": "tired",
+            "pl": "zmęczony"
+          },
+          "image": true
+        },
+        {
+          "lemma": "feliz",
+          "pos": "adj",
+          "translation": {
+            "en": "happy",
+            "pl": "szczęśliwy"
+          },
+          "image": true,
+          "accept": ["contento"]
+        }
+      ]
+    }
+  ]
+}

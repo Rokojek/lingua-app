@@ -1,0 +1,344 @@
+[
+  {
+    "lemma": "amigo",
+    "pos": "noun",
+    "url": "/media/images/es/1835901.webp",
+    "pageUrl": "https://pixabay.com/photos/men-fashion-happy-people-smile-1835901/",
+    "author": "Pexels",
+    "authorUrl": "https://pixabay.com/users/2286921/",
+    "notWith": ["hombre", "estudiante", "feliz", "familia", "padre", "restaurante"]
+  },
+  {
+    "lemma": "estudiante",
+    "pos": "noun",
+    "url": "/media/images/es/1807505.webp",
+    "pageUrl": "https://pixabay.com/photos/students-computers-laptops-smiling-1807505/",
+    "author": "sasint",
+    "authorUrl": "https://pixabay.com/users/3639875/",
+    "notWith": ["hombre", "mujer", "feliz", "familia"]
+  },
+  {
+    "lemma": "hombre",
+    "pos": "noun",
+    "url": "/media/images/es/1690965.webp",
+    "pageUrl": "https://pixabay.com/photos/man-smile-bold-elegant-male-1690965/",
+    "author": "shawrypa",
+    "authorUrl": "https://pixabay.com/users/3371520/",
+    "notWith": ["feliz", "padre", "familia"]
+  },
+  {
+    "lemma": "mujer",
+    "pos": "noun",
+    "url": "/media/images/es/1839955.webp",
+    "pageUrl": "https://pixabay.com/photos/woman-brunette-portrait-1839955/",
+    "author": "Pexels",
+    "authorUrl": "https://pixabay.com/users/2286921/",
+    "notWith": ["feliz", "madre", "familia", "beber", "comer", "estudiante"]
+  },
+  {
+    "lemma": "niño",
+    "pos": "noun",
+    "url": "/media/images/es/1854308.webp",
+    "pageUrl": "https://pixabay.com/photos/boy-child-happy-portrait-african-1854308/",
+    "author": "Pexels",
+    "authorUrl": "https://pixabay.com/users/2286921/",
+    "notWith": ["cansado", "feliz", "padre", "madre", "familia"]
+  },
+  {
+    "lemma": "niña",
+    "pos": "noun",
+    "url": "/media/images/es/3194977.webp",
+    "pageUrl": "https://pixabay.com/photos/girl-colors-holi-festival-child-3194977/",
+    "author": "8132018",
+    "authorUrl": "https://pixabay.com/users/8132018/",
+    "notWith": ["cansado", "feliz", "madre", "padre", "familia"]
+  },
+  {
+    "lemma": "cansado",
+    "pos": "adj",
+    "url": "/media/images/es/470069.webp",
+    "pageUrl": "https://pixabay.com/photos/baby-yawning-face-cute-infant-470069/",
+    "author": "gdgrafik",
+    "authorUrl": "https://pixabay.com/users/481179/",
+    "notWith": ["feliz"]
+  },
+  {
+    "lemma": "feliz",
+    "pos": "adj",
+    "url": "/media/images/es/1868750.webp",
+    "pageUrl": "https://pixabay.com/photos/adult-bald-beard-corporate-1868750/",
+    "author": "Pexels",
+    "authorUrl": "https://pixabay.com/users/2286921/",
+    "notWith": ["familia", "padre", "madre", "beber"]
+  },
+  {
+    "lemma": "comer",
+    "pos": "verb",
+    "url": "/media/images/es/1560353.webp",
+    "pageUrl": "https://pixabay.com/photos/teeth-carrot-diet-slimming-weight-1560353/",
+    "author": "klimkin",
+    "authorUrl": "https://pixabay.com/users/1298145/",
+    "notWith": ["restaurante", "cena", "desayuno"]
+  },
+  {
+    "lemma": "beber",
+    "pos": "verb",
+    "url": "/media/images/es/4868160.webp",
+    "pageUrl": "https://pixabay.com/photos/woman-park-drinking-resting-4868160/",
+    "author": "javier_parra",
+    "authorUrl": "https://pixabay.com/users/15345950/",
+    "notWith": ["agua"]
+  },
+  {
+    "lemma": "pan",
+    "pos": "noun",
+    "url": "/media/images/es/9865309.webp",
+    "pageUrl": "https://pixabay.com/photos/sourdough-bread-food-homemade-9865309/",
+    "author": "terski",
+    "authorUrl": "https://pixabay.com/users/5330276/",
+    "notWith": []
+  },
+  {
+    "lemma": "agua",
+    "pos": "noun",
+    "url": "/media/images/es/2032980.webp",
+    "pageUrl": "https://pixabay.com/photos/bottle-mineral-water-glass-pour-2032980/",
+    "author": "congerdesign",
+    "authorUrl": "https://pixabay.com/users/509903/",
+    "notWith": []
+  },
+  {
+    "lemma": "leche",
+    "pos": "noun",
+    "url": "/media/images/es/2474993.webp",
+    "pageUrl": "https://pixabay.com/photos/milk-glass-pitcher-fresh-2474993/",
+    "author": "Couleur",
+    "authorUrl": "https://pixabay.com/users/1195798/",
+    "notWith": []
+  },
+  {
+    "lemma": "café",
+    "pos": "noun",
+    "url": "/media/images/es/2714970.webp",
+    "pageUrl": "https://pixabay.com/photos/coffee-coffee-cup-cup-drink-beans-2714970/",
+    "author": "cocoparisienne",
+    "authorUrl": "https://pixabay.com/users/127419/",
+    "notWith": []
+  },
+  {
+    "lemma": "té",
+    "pos": "noun",
+    "url": "/media/images/es/2325722.webp",
+    "pageUrl": "https://pixabay.com/photos/teacup-cup-of-tea-peppermint-tea-2325722/",
+    "author": "Myriams-Fotos",
+    "authorUrl": "https://pixabay.com/users/1627417/",
+    "notWith": []
+  },
+  {
+    "lemma": "manzana",
+    "pos": "noun",
+    "url": "/media/images/es/2788599.webp",
+    "pageUrl": "https://pixabay.com/photos/apples-red-apple-ripe-apple-orchard-2788599/",
+    "author": "pixel2013",
+    "authorUrl": "https://pixabay.com/users/2364555/",
+    "notWith": []
+  },
+  {
+    "lemma": "naranja",
+    "pos": "noun",
+    "url": "/media/images/es/1995056.webp",
+    "pageUrl": "https://pixabay.com/photos/oranges-citrus-fruits-fruits-1995056/",
+    "author": "pixel2013",
+    "authorUrl": "https://pixabay.com/users/2364555/",
+    "notWith": []
+  },
+  {
+    "lemma": "fruta",
+    "pos": "noun",
+    "url": "/media/images/es/4234047.webp",
+    "pageUrl": "https://pixabay.com/photos/breakfast-fruit-food-healthy-4234047/",
+    "author": "palacioerick",
+    "authorUrl": "https://pixabay.com/users/12046063/",
+    "notWith": ["manzana", "naranja"]
+  },
+  {
+    "lemma": "queso",
+    "pos": "noun",
+    "url": "/media/images/es/10394798.webp",
+    "pageUrl": "https://pixabay.com/photos/cheese-rind-cheese-aged-cheese-10394798/",
+    "author": "Couleur",
+    "authorUrl": "https://pixabay.com/users/1195798/",
+    "notWith": []
+  },
+  {
+    "lemma": "huevo",
+    "pos": "noun",
+    "url": "/media/images/es/6035549.webp",
+    "pageUrl": "https://pixabay.com/photos/easter-eggs-eggs-easter-food-6035549/",
+    "author": "Peggychoucair",
+    "authorUrl": "https://pixabay.com/users/1130890/",
+    "notWith": []
+  },
+  {
+    "lemma": "carne",
+    "pos": "noun",
+    "url": "/media/images/es/4336736.webp",
+    "pageUrl": "https://pixabay.com/photos/fillet-fillet-of-beef-steak-flesh-4336736/",
+    "author": "ReinhardThrainer",
+    "authorUrl": "https://pixabay.com/users/10943633/",
+    "notWith": []
+  },
+  {
+    "lemma": "pescado",
+    "pos": "noun",
+    "url": "/media/images/es/4709068.webp",
+    "pageUrl": "https://pixabay.com/photos/grill-restaurant-food-grilled-4709068/",
+    "author": "Kallis_4seconds",
+    "authorUrl": "https://pixabay.com/users/14594029/",
+    "notWith": []
+  },
+  {
+    "lemma": "restaurante",
+    "pos": "noun",
+    "url": "/media/images/es/4298285.webp",
+    "pageUrl": "https://pixabay.com/photos/city-street-cafe-gastronomy-4298285/",
+    "author": "pixel2013",
+    "authorUrl": "https://pixabay.com/users/2364555/",
+    "notWith": ["mesa", "silla"]
+  },
+  {
+    "lemma": "mesa",
+    "pos": "noun",
+    "url": "/media/images/es/961102.webp",
+    "pageUrl": "https://pixabay.com/photos/antique-antique-table-table-old-961102/",
+    "author": "27707",
+    "authorUrl": "https://pixabay.com/users/27707/",
+    "notWith": []
+  },
+  {
+    "lemma": "cena",
+    "pos": "noun",
+    "url": "/media/images/es/1433494.webp",
+    "pageUrl": "https://pixabay.com/photos/dinner-table-home-table-setting-1433494/",
+    "author": "JillWellington",
+    "authorUrl": "https://pixabay.com/users/334088/",
+    "notWith": ["restaurante", "mesa", "silla"]
+  },
+  {
+    "lemma": "desayuno",
+    "pos": "noun",
+    "url": "/media/images/es/1834984.webp",
+    "pageUrl": "https://pixabay.com/photos/beans-breakfast-fried-eggs-food-1834984/",
+    "author": "Pexels",
+    "authorUrl": "https://pixabay.com/users/2286921/",
+    "notWith": ["café", "huevo", "pan", "carne", "cena", "restaurante", "mesa"]
+  },
+  {
+    "lemma": "familia",
+    "pos": "noun",
+    "url": "/media/images/es/6398107.webp",
+    "pageUrl": "https://pixabay.com/photos/family-beach-people-ocean-6398107/",
+    "author": "chillla70",
+    "authorUrl": "https://pixabay.com/users/22422106/",
+    "notWith": ["madre", "padre"]
+  },
+  {
+    "lemma": "madre",
+    "pos": "noun",
+    "url": "/media/images/es/3046494.webp",
+    "pageUrl": "https://pixabay.com/photos/merry-christmas-child-game-family-3046494/",
+    "author": "2081671",
+    "authorUrl": "https://pixabay.com/users/2081671/",
+    "notWith": []
+  },
+  {
+    "lemma": "padre",
+    "pos": "noun",
+    "url": "/media/images/es/1835730.webp",
+    "pageUrl": "https://pixabay.com/photos/child-dad-portrait-family-baby-1835730/",
+    "author": "Pexels",
+    "authorUrl": "https://pixabay.com/users/2286921/",
+    "notWith": []
+  },
+  {
+    "lemma": "casa",
+    "pos": "noun",
+    "url": "/media/images/es/1836070.webp",
+    "pageUrl": "https://pixabay.com/photos/house-architecture-front-yard-1836070/",
+    "author": "Pexels",
+    "authorUrl": "https://pixabay.com/users/2286921/",
+    "notWith": ["puerta", "ventana"]
+  },
+  {
+    "lemma": "puerta",
+    "pos": "noun",
+    "url": "/media/images/es/2788439.webp",
+    "pageUrl": "https://pixabay.com/photos/door-old-blue-old-door-2788439/",
+    "author": "Momentmal",
+    "authorUrl": "https://pixabay.com/users/5324081/",
+    "notWith": []
+  },
+  {
+    "lemma": "ventana",
+    "pos": "noun",
+    "url": "/media/images/es/2563976.webp",
+    "pageUrl": "https://pixabay.com/photos/white-window-glass-shield-frame-2563976/",
+    "author": "StockSnap",
+    "authorUrl": "https://pixabay.com/users/894430/",
+    "notWith": []
+  },
+  {
+    "lemma": "cocina",
+    "pos": "noun",
+    "url": "/media/images/es/2165756.webp",
+    "pageUrl": "https://pixabay.com/photos/kitchen-home-interior-modern-room-2165756/",
+    "author": "ClickerHappy",
+    "authorUrl": "https://pixabay.com/users/324082/",
+    "notWith": ["mesa", "silla", "ventana"]
+  },
+  {
+    "lemma": "cama",
+    "pos": "noun",
+    "url": "/media/images/es/5664221.webp",
+    "pageUrl": "https://pixabay.com/photos/bedroom-interior-design-bed-room-5664221/",
+    "author": "peterweideman",
+    "authorUrl": "https://pixabay.com/users/18753209/",
+    "notWith": ["ventana", "silla"]
+  },
+  {
+    "lemma": "habitación",
+    "pos": "noun",
+    "url": "/media/images/es/1835923.webp",
+    "pageUrl": "https://pixabay.com/photos/living-room-interior-design-1835923/",
+    "author": "Pexels",
+    "authorUrl": "https://pixabay.com/users/2286921/",
+    "notWith": ["cama", "silla", "mesa", "ventana", "cocina", "puerta", "casa"]
+  },
+  {
+    "lemma": "silla",
+    "pos": "noun",
+    "url": "/media/images/es/1840011.webp",
+    "pageUrl": "https://pixabay.com/photos/chair-couch-furniture-road-1840011/",
+    "author": "Pexels",
+    "authorUrl": "https://pixabay.com/users/2286921/",
+    "notWith": []
+  },
+  {
+    "lemma": "perro",
+    "pos": "noun",
+    "url": "/media/images/es/1903313.webp",
+    "pageUrl": "https://pixabay.com/photos/puppy-dog-pet-collar-dog-collar-1903313/",
+    "author": "3194556",
+    "authorUrl": "https://pixabay.com/users/3194556/",
+    "notWith": []
+  },
+  {
+    "lemma": "gato",
+    "pos": "noun",
+    "url": "/media/images/es/8618301.webp",
+    "pageUrl": "https://pixabay.com/photos/simba-cat-portrait-cat-photography-8618301/",
+    "author": "jscreativelab",
+    "authorUrl": "https://pixabay.com/users/5211440/",
+    "notWith": []
+  }
+]
