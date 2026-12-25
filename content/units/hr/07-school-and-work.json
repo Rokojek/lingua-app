@@ -1,0 +1,300 @@
+{
+  "slug": "school-and-work",
+  "position": 7,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "School and work",
+    "pl": "Szkoła i praca"
+  },
+  "grammarNote": {
+    "en": "## What is your job?\n\nSay **biti** (to be) and the job, without a word for *a*: *Ja sam kuhar* (I am a cook).\n\nWomen have their own forms: *učitelj, učiteljica* (teacher), *liječnik, liječnica* (doctor), *konobar, konobarica* (waiter, waitress).\n\n## I write, I speak\n\n|  | pisati | govoriti | slušati |\n|---|---|---|---|\n| ja | piš**em** | govor**im** | sluš**am** |\n| ti | piš**eš** | govor**iš** | sluš**aš** |\n| on, ona | piš**e** | govor**i** | sluš**a** |",
+    "pl": "## Kim jesteś z zawodu?\n\nPo **biti** (być) nic się nie zmienia: *Ja sam kuhar* (Jestem kucharzem). Po polsku końcówka jest inna, po chorwacku zostaje forma ze słownika.\n\nKobiety mają swoje formy: *učitelj, učiteljica*, *liječnik, liječnica*, *konobar, konobarica*.\n\n## Piszę, mówię\n\n|  | pisati | govoriti | slušati |\n|---|---|---|---|\n| ja | piš**em** | govor**im** | sluš**am** |\n| ti | piš**eš** | govor**iš** | sluš**aš** |\n| on, ona | piš**e** | govor**i** | sluš**a** |\n\n## Uwaga na słowa, które mylą\n\n- **riječ** to słowo, a nie rzecz\n- **bolnica** to szpital"
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "At school",
+        "pl": "W szkole"
+      },
+      "words": [
+        {
+          "lemma": "učiti",
+          "pos": "verb",
+          "translation": {
+            "en": "to learn",
+            "pl": "uczyć się"
+          }
+        },
+        {
+          "lemma": "učitelj",
+          "pos": "noun",
+          "translation": {
+            "en": "teacher",
+            "pl": "nauczyciel"
+          },
+          "tip": {
+            "pl": "Kobieta to učiteljica."
+          },
+          "image": true
+        },
+        {
+          "lemma": "knjiga",
+          "pos": "noun",
+          "translation": {
+            "en": "book",
+            "pl": "książka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "bilježnica",
+          "pos": "noun",
+          "translation": {
+            "en": "notebook",
+            "pl": "zeszyt"
+          },
+          "image": true
+        },
+        {
+          "lemma": "olovka",
+          "pos": "noun",
+          "translation": {
+            "en": "pencil",
+            "pl": "ołówek"
+          },
+          "image": true
+        },
+        {
+          "lemma": "jezik",
+          "pos": "noun",
+          "translation": {
+            "en": "language",
+            "pl": "język"
+          }
+        },
+        {
+          "lemma": "razumjeti",
+          "pos": "verb",
+          "translation": {
+            "en": "to understand",
+            "pl": "rozumieć"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Jobs",
+        "pl": "Zawody"
+      },
+      "words": [
+        {
+          "lemma": "liječnik",
+          "pos": "noun",
+          "translation": {
+            "en": "doctor",
+            "pl": "lekarz"
+          },
+          "accept": ["doktor"],
+          "tip": {
+            "pl": "Kobieta to liječnica."
+          },
+          "image": true
+        },
+        {
+          "lemma": "konobar",
+          "pos": "noun",
+          "translation": {
+            "en": "waiter",
+            "pl": "kelner"
+          },
+          "tip": {
+            "pl": "Kobieta to konobarica."
+          },
+          "image": true
+        },
+        {
+          "lemma": "prodavač",
+          "pos": "noun",
+          "translation": {
+            "en": "shop assistant",
+            "pl": "sprzedawca"
+          }
+        },
+        {
+          "lemma": "kuhar",
+          "pos": "noun",
+          "translation": {
+            "en": "cook",
+            "pl": "kucharz"
+          },
+          "image": true
+        },
+        {
+          "lemma": "vozač",
+          "pos": "noun",
+          "translation": {
+            "en": "driver",
+            "pl": "kierowca"
+          },
+          "image": true
+        },
+        {
+          "lemma": "ured",
+          "pos": "noun",
+          "translation": {
+            "en": "office",
+            "pl": "biuro"
+          },
+          "image": true
+        },
+        {
+          "lemma": "bolnica",
+          "pos": "noun",
+          "translation": {
+            "en": "hospital",
+            "pl": "szpital"
+          },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Speaking and writing",
+        "pl": "Mówię i piszę"
+      },
+      "words": [
+        {
+          "lemma": "pisati",
+          "pos": "verb",
+          "translation": {
+            "en": "to write",
+            "pl": "pisać"
+          },
+          "image": true
+        },
+        {
+          "lemma": "govoriti",
+          "pos": "verb",
+          "translation": {
+            "en": "to speak",
+            "pl": "mówić"
+          }
+        },
+        {
+          "lemma": "slušati",
+          "pos": "verb",
+          "translation": {
+            "en": "to listen",
+            "pl": "słuchać"
+          },
+          "image": true
+        },
+        {
+          "lemma": "pitanje",
+          "pos": "noun",
+          "translation": {
+            "en": "question",
+            "pl": "pytanie"
+          }
+        },
+        {
+          "lemma": "odgovor",
+          "pos": "noun",
+          "translation": {
+            "en": "answer",
+            "pl": "odpowiedź"
+          }
+        },
+        {
+          "lemma": "riječ",
+          "pos": "noun",
+          "translation": {
+            "en": "word",
+            "pl": "słowo"
+          },
+          "tip": {
+            "pl": "Nie rzecz! Riječ to słowo."
+          }
+        },
+        {
+          "lemma": "polako",
+          "pos": "adv",
+          "translation": {
+            "en": "slowly",
+            "pl": "powoli"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "At the office",
+        "pl": "W biurze"
+      },
+      "words": [
+        {
+          "lemma": "računalo",
+          "pos": "noun",
+          "translation": {
+            "en": "computer",
+            "pl": "komputer"
+          },
+          "accept": ["kompjuter"],
+          "image": true
+        },
+        {
+          "lemma": "telefon",
+          "pos": "noun",
+          "translation": {
+            "en": "telephone",
+            "pl": "telefon"
+          },
+          "image": true
+        },
+        {
+          "lemma": "sastanak",
+          "pos": "noun",
+          "translation": {
+            "en": "meeting",
+            "pl": "spotkanie, zebranie"
+          },
+          "image": true
+        },
+        {
+          "lemma": "poruka",
+          "pos": "noun",
+          "translation": {
+            "en": "message",
+            "pl": "wiadomość"
+          }
+        },
+        {
+          "lemma": "broj",
+          "pos": "noun",
+          "translation": {
+            "en": "number",
+            "pl": "numer, liczba"
+          }
+        },
+        {
+          "lemma": "adresa",
+          "pos": "noun",
+          "translation": {
+            "en": "address",
+            "pl": "adres"
+          }
+        },
+        {
+          "lemma": "pomoć",
+          "pos": "noun",
+          "translation": {
+            "en": "help",
+            "pl": "pomoc"
+          }
+        }
+      ]
+    }
+  ]
+}

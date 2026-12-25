@@ -1,0 +1,295 @@
+{
+  "slug": "travel",
+  "position": 11,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Travel",
+    "pl": "Podróże"
+  },
+  "grammarNote": {
+    "en": "## How do you travel?\n\nThe means of transport gets **-om**, without a word for *by*: *vlak**om*** (by train), *autobus**om*** (by bus), *brod**om*** (by ship).\n\n## Where from?\n\nAfter **iz** the ending changes: *Zagreb, iz Zagreba*, *Poljska* (Poland), *iz Poljske*.\n\n## It works, it does not work\n\nThings also use **raditi**: *Tuš ne radi* (The shower does not work).",
+    "pl": "## Czym?\n\nŚrodek transportu dostaje **-om**, bez „z”: *vlak**om*** (pociągiem), *autobus**om*** (autobusem), *brod**om*** (statkiem).\n\n## Skąd?\n\nPo **iz** końcówka się zmienia: *Zagreb, iz Zagreba*, *Poljska, iz Poljske*.\n\n## Działa, nie działa\n\nO rzeczach mówisz **radi**: *Tuš ne radi* (Prysznic nie działa).\n\n## Uwaga na słowa, które mylą\n\n- **brod** to statek\n- **auto** jest męskie: *auto je star*"
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "How do we get there?",
+        "pl": "Czym jedziemy?"
+      },
+      "words": [
+        {
+          "lemma": "vlak",
+          "pos": "noun",
+          "translation": {
+            "en": "train",
+            "pl": "pociąg"
+          },
+          "image": true
+        },
+        {
+          "lemma": "autobus",
+          "pos": "noun",
+          "translation": {
+            "en": "bus",
+            "pl": "autobus"
+          },
+          "image": true
+        },
+        {
+          "lemma": "auto",
+          "pos": "noun",
+          "translation": {
+            "en": "car",
+            "pl": "samochód"
+          },
+          "accept": ["automobil"],
+          "image": true
+        },
+        {
+          "lemma": "avion",
+          "pos": "noun",
+          "translation": {
+            "en": "plane",
+            "pl": "samolot"
+          },
+          "image": true
+        },
+        {
+          "lemma": "brod",
+          "pos": "noun",
+          "translation": {
+            "en": "ship",
+            "pl": "statek"
+          },
+          "tip": {
+            "pl": "Nie bród! Brod to statek."
+          },
+          "image": true
+        },
+        {
+          "lemma": "kolodvor",
+          "pos": "noun",
+          "translation": {
+            "en": "station",
+            "pl": "dworzec"
+          },
+          "image": true
+        },
+        {
+          "lemma": "stanica",
+          "pos": "noun",
+          "translation": {
+            "en": "stop",
+            "pl": "przystanek"
+          },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "On the road",
+        "pl": "W drogę!"
+      },
+      "words": [
+        {
+          "lemma": "putovati",
+          "pos": "verb",
+          "translation": {
+            "en": "to travel",
+            "pl": "podróżować"
+          }
+        },
+        {
+          "lemma": "putovnica",
+          "pos": "noun",
+          "translation": {
+            "en": "passport",
+            "pl": "paszport"
+          },
+          "image": true
+        },
+        {
+          "lemma": "kofer",
+          "pos": "noun",
+          "translation": {
+            "en": "suitcase",
+            "pl": "walizka"
+          },
+          "accept": ["kovčeg"],
+          "image": true
+        },
+        {
+          "lemma": "odmor",
+          "pos": "noun",
+          "translation": {
+            "en": "holiday, rest",
+            "pl": "urlop, odpoczynek"
+          }
+        },
+        {
+          "lemma": "polazak",
+          "pos": "noun",
+          "translation": {
+            "en": "departure",
+            "pl": "odjazd"
+          }
+        },
+        {
+          "lemma": "dolazak",
+          "pos": "noun",
+          "translation": {
+            "en": "arrival",
+            "pl": "przyjazd"
+          }
+        },
+        {
+          "lemma": "kasniti",
+          "pos": "verb",
+          "translation": {
+            "en": "to be late",
+            "pl": "spóźniać się"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "At the hotel",
+        "pl": "W hotelu"
+      },
+      "words": [
+        {
+          "lemma": "ključ",
+          "pos": "noun",
+          "translation": {
+            "en": "key",
+            "pl": "klucz"
+          },
+          "image": true
+        },
+        {
+          "lemma": "kupaonica",
+          "pos": "noun",
+          "translation": {
+            "en": "bathroom",
+            "pl": "łazienka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "rezervacija",
+          "pos": "noun",
+          "translation": {
+            "en": "reservation",
+            "pl": "rezerwacja"
+          }
+        },
+        {
+          "lemma": "ručnik",
+          "pos": "noun",
+          "translation": {
+            "en": "towel",
+            "pl": "ręcznik"
+          },
+          "image": true
+        },
+        {
+          "lemma": "tuš",
+          "pos": "noun",
+          "translation": {
+            "en": "shower",
+            "pl": "prysznic"
+          },
+          "image": true
+        },
+        {
+          "lemma": "dizalo",
+          "pos": "noun",
+          "translation": {
+            "en": "lift",
+            "pl": "winda"
+          },
+          "accept": ["lift"],
+          "image": true
+        },
+        {
+          "lemma": "gost",
+          "pos": "noun",
+          "translation": {
+            "en": "guest",
+            "pl": "gość"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "On holiday",
+        "pl": "Na wakacjach"
+      },
+      "words": [
+        {
+          "lemma": "plaža",
+          "pos": "noun",
+          "translation": {
+            "en": "beach",
+            "pl": "plaża"
+          },
+          "image": true
+        },
+        {
+          "lemma": "turist",
+          "pos": "noun",
+          "translation": {
+            "en": "tourist",
+            "pl": "turysta"
+          },
+          "image": true
+        },
+        {
+          "lemma": "država",
+          "pos": "noun",
+          "translation": {
+            "en": "country",
+            "pl": "państwo, kraj"
+          }
+        },
+        {
+          "lemma": "razglednica",
+          "pos": "noun",
+          "translation": {
+            "en": "postcard",
+            "pl": "pocztówka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "fotografirati",
+          "pos": "verb",
+          "translation": {
+            "en": "to take photos",
+            "pl": "fotografować"
+          },
+          "image": true
+        },
+        {
+          "lemma": "odakle",
+          "pos": "adv",
+          "translation": {
+            "en": "where from",
+            "pl": "skąd"
+          }
+        },
+        {
+          "lemma": "iz",
+          "pos": "prep",
+          "translation": {
+            "en": "from",
+            "pl": "z"
+          }
+        }
+      ]
+    }
+  ]
+}

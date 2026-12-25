@@ -1,0 +1,297 @@
+{
+  "slug": "shopping-and-clothes",
+  "position": 6,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Shopping and clothes",
+    "pl": "Zakupy i ubrania"
+  },
+  "grammarNote": {
+    "en": "## How much is it?\n\n*Koliko košta kava?* (one thing), *Koliko koštaju cipele?* (many things).\n\nOne **euro**, two, three, five **eura**.\n\n## More than one\n\n| One | Many |\n|---|---|\n| cipel**a** (shoe) | cipel**e** |\n| prozor (window) | prozor**i** |\n| jaj**e** (egg) | jaj**a** |\n\n## Colours\n\nThe colour matches the thing: *crven kaput* (coat), *crvena kapa* (cap), *crveno jaje* (egg).",
+    "pl": "## Ile to kosztuje?\n\n*Koliko košta kava?* (jedna rzecz), *Koliko koštaju cipele?* (kilka rzeczy).\n\nJeden **euro**, dva, tri, pet **eura**.\n\n## Liczba mnoga\n\n| Jeden | Kilka |\n|---|---|\n| cipel**a** | cipel**e** |\n| prozor | prozor**i** |\n| jaj**e** | jaj**a** |\n\n## Kolory\n\nKolor pasuje do rzeczy: *crven kaput*, *crvena kapa*, *crveno jaje*.\n\n## Uwaga na słowa, które mylą\n\n- **boja** to kolor\n- **plav** to niebieski"
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "How much is it?",
+        "pl": "Ile to kosztuje?"
+      },
+      "words": [
+        {
+          "lemma": "koštati",
+          "pos": "verb",
+          "translation": {
+            "en": "to cost",
+            "pl": "kosztować"
+          }
+        },
+        {
+          "lemma": "novac",
+          "pos": "noun",
+          "translation": {
+            "en": "money",
+            "pl": "pieniądze"
+          },
+          "tip": {
+            "pl": "Po chorwacku w liczbie pojedynczej."
+          },
+          "image": true
+        },
+        {
+          "lemma": "cijena",
+          "pos": "noun",
+          "translation": {
+            "en": "price",
+            "pl": "cena"
+          }
+        },
+        {
+          "lemma": "euro",
+          "pos": "noun",
+          "translation": {
+            "en": "euro",
+            "pl": "euro"
+          },
+          "image": true
+        },
+        {
+          "lemma": "skup",
+          "pos": "adj",
+          "translation": {
+            "en": "expensive",
+            "pl": "drogi"
+          }
+        },
+        {
+          "lemma": "jeftin",
+          "pos": "adj",
+          "translation": {
+            "en": "cheap",
+            "pl": "tani"
+          }
+        },
+        {
+          "lemma": "trebati",
+          "pos": "verb",
+          "translation": {
+            "en": "to need",
+            "pl": "potrzebować"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Clothes",
+        "pl": "Ubrania"
+      },
+      "words": [
+        {
+          "lemma": "majica",
+          "pos": "noun",
+          "translation": {
+            "en": "T-shirt",
+            "pl": "koszulka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "hlače",
+          "pos": "noun",
+          "translation": {
+            "en": "trousers",
+            "pl": "spodnie"
+          },
+          "image": true
+        },
+        {
+          "lemma": "haljina",
+          "pos": "noun",
+          "translation": {
+            "en": "dress",
+            "pl": "sukienka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "cipela",
+          "pos": "noun",
+          "translation": {
+            "en": "shoe",
+            "pl": "but"
+          },
+          "image": true
+        },
+        {
+          "lemma": "kaput",
+          "pos": "noun",
+          "translation": {
+            "en": "coat",
+            "pl": "płaszcz"
+          },
+          "image": true
+        },
+        {
+          "lemma": "kapa",
+          "pos": "noun",
+          "translation": {
+            "en": "cap",
+            "pl": "czapka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "nositi",
+          "pos": "verb",
+          "translation": {
+            "en": "to wear, to carry",
+            "pl": "nosić"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Colours",
+        "pl": "Kolory"
+      },
+      "words": [
+        {
+          "lemma": "crven",
+          "pos": "adj",
+          "translation": {
+            "en": "red",
+            "pl": "czerwony"
+          },
+          "image": true
+        },
+        {
+          "lemma": "plav",
+          "pos": "adj",
+          "translation": {
+            "en": "blue",
+            "pl": "niebieski"
+          },
+          "tip": {
+            "pl": "Nie płowy! Plav to niebieski."
+          },
+          "image": true
+        },
+        {
+          "lemma": "zelen",
+          "pos": "adj",
+          "translation": {
+            "en": "green",
+            "pl": "zielony"
+          },
+          "image": true
+        },
+        {
+          "lemma": "žut",
+          "pos": "adj",
+          "translation": {
+            "en": "yellow",
+            "pl": "żółty"
+          },
+          "image": true
+        },
+        {
+          "lemma": "crn",
+          "pos": "adj",
+          "translation": {
+            "en": "black",
+            "pl": "czarny"
+          },
+          "image": true
+        },
+        {
+          "lemma": "bijel",
+          "pos": "adj",
+          "translation": {
+            "en": "white",
+            "pl": "biały"
+          },
+          "image": true
+        },
+        {
+          "lemma": "boja",
+          "pos": "noun",
+          "translation": {
+            "en": "colour",
+            "pl": "kolor"
+          },
+          "tip": {
+            "pl": "Nie boja! Boja to kolor."
+          },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "In the shop",
+        "pl": "W sklepie"
+      },
+      "words": [
+        {
+          "lemma": "kupovati",
+          "pos": "verb",
+          "translation": {
+            "en": "to buy",
+            "pl": "kupować"
+          },
+          "image": true
+        },
+        {
+          "lemma": "veličina",
+          "pos": "noun",
+          "translation": {
+            "en": "size",
+            "pl": "rozmiar"
+          }
+        },
+        {
+          "lemma": "torba",
+          "pos": "noun",
+          "translation": {
+            "en": "bag",
+            "pl": "torba"
+          },
+          "image": true
+        },
+        {
+          "lemma": "nov",
+          "pos": "adj",
+          "translation": {
+            "en": "new",
+            "pl": "nowy"
+          }
+        },
+        {
+          "lemma": "star",
+          "pos": "adj",
+          "translation": {
+            "en": "old",
+            "pl": "stary"
+          }
+        },
+        {
+          "lemma": "lijep",
+          "pos": "adj",
+          "translation": {
+            "en": "pretty, beautiful",
+            "pl": "ładny, piękny"
+          }
+        },
+        {
+          "lemma": "samo",
+          "pos": "particle",
+          "translation": {
+            "en": "only",
+            "pl": "tylko"
+          }
+        }
+      ]
+    }
+  ]
+}

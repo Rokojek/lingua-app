@@ -886,5 +886,2861 @@
     "text": "El perro está en la casa.",
     "author": "marcelostockle",
     "en": { "id": "882704", "text": "The dog is in the house.", "author": "CK" }
+  },
+  {
+    "id": "es-4-1-1",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "pl": "Która jest godzina?",
+    "text": "¿Qué hora es?",
+    "author": "LinguaApp",
+    "en": { "id": "es-4-1-1-en", "text": "What time is it?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-1-2",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "pl": "Jest szósta.",
+    "text": "Son las seis.",
+    "author": "LinguaApp",
+    "en": { "id": "es-4-1-2-en", "text": "It is six o'clock.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-1-3",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "pl": "Teraz jest siódma.",
+    "accept": ["Son las siete ahora."],
+    "text": "Ahora son las siete.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-4-1-3-en",
+      "text": "It is seven o'clock now.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-1-4",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "pl": "Śniadanie jest o ósmej.",
+    "text": "El desayuno es a las ocho.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-4-1-4-en",
+      "text": "Breakfast is at eight o'clock.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-1-5",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "pl": "Kolacja jest o dziewiątej.",
+    "text": "La cena es a las nueve.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-4-1-5-en",
+      "text": "Dinner is at nine o'clock.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-1-6",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "pl": "Mam dziesięć jabłek.",
+    "text": "Tengo diez manzanas.",
+    "author": "LinguaApp",
+    "en": { "id": "es-4-1-6-en", "text": "I have ten apples.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-2-1",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "pl": "Dzisiaj jest dobry dzień.",
+    "text": "Hoy es un buen día.",
+    "author": "LinguaApp",
+    "en": { "id": "es-4-2-1-en", "text": "Today is a good day.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-2-2",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "pl": "Zawsze piję kawę.",
+    "accept": ["Yo siempre bebo café.", "Siempre tomo café."],
+    "text": "Siempre bebo café.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-4-2-2-en",
+      "text": "I always drink coffee.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-2-3",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "pl": "Jest szósta rano.",
+    "text": "Son las seis de la mañana.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-4-2-3-en",
+      "text": "It is six in the morning.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-2-4",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "pl": "Jest wcześnie i nie jestem głodny.",
+    "text": "Es temprano y no tengo hambre.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-4-2-4-en",
+      "text": "It is early and I am not hungry.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-2-5",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "pl": "Dzisiaj nie piję kawy po południu.",
+    "text": "Hoy no bebo café por la tarde.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-4-2-5-en",
+      "text": "Today I am not drinking coffee in the afternoon.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-2-6",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "pl": "Kot je w nocy.",
+    "text": "El gato come por la noche.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-4-2-6-en",
+      "text": "The cat eats at night.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-3-1",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "pl": "Dzisiaj jest poniedziałek.",
+    "text": "Hoy es lunes.",
+    "author": "LinguaApp",
+    "en": { "id": "es-4-3-1-en", "text": "Today is Monday.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-3-2",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "pl": "Czy dzisiaj jest wtorek?",
+    "accept": ["¿Es martes hoy?"],
+    "text": "¿Hoy es martes?",
+    "author": "LinguaApp",
+    "en": { "id": "es-4-3-2-en", "text": "Is it Tuesday today?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-3-3",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "pl": "Nie jest środa, jest czwartek.",
+    "text": "No es miércoles, es jueves.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-4-3-3-en",
+      "text": "It is not Wednesday, it is Thursday.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-3-4",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "pl": "W piątek jem rybę.",
+    "text": "El viernes como pescado.",
+    "author": "LinguaApp",
+    "en": { "id": "es-4-3-4-en", "text": "On Friday I eat fish.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-3-5",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "pl": "W sobotę jestem w domu.",
+    "text": "El sábado estoy en casa.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-4-3-5-en",
+      "text": "On Saturday I am at home.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-3-6",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "pl": "W niedziele jemy w restauracji.",
+    "text": "Los domingos comemos en un restaurante.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-4-3-6-en",
+      "text": "On Sundays we eat at a restaurant.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-4-1",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "pl": "Idę do szkoły.",
+    "text": "Voy a la escuela.",
+    "author": "LinguaApp",
+    "en": { "id": "es-4-4-1-en", "text": "I am going to school.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-4-2",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "pl": "Mój tata idzie do pracy.",
+    "text": "Mi padre va al trabajo.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-4-4-2-en",
+      "text": "My father is going to work.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-4-3",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "pl": "Czy pracujesz w tym tygodniu?",
+    "text": "¿Trabajas esta semana?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-4-4-3-en",
+      "text": "Are you working this week?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-4-4",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "pl": "Dzisiaj nie pracuję.",
+    "accept": ["No trabajo hoy."],
+    "text": "Hoy no trabajo.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-4-4-4-en",
+      "text": "I am not working today.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-4-5",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "pl": "Dziewczynka czyta w łóżku.",
+    "text": "La niña lee en la cama.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-4-4-5-en",
+      "text": "The girl is reading in bed.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-4-4-6",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "pl": "Kot zawsze śpi.",
+    "text": "El gato siempre duerme.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-4-4-6-en",
+      "text": "The cat is always sleeping.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-1-1",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "pl": "Madryt to duże miasto.",
+    "text": "Madrid es una ciudad grande.",
+    "author": "LinguaApp",
+    "en": { "id": "es-5-1-1-en", "text": "Madrid is a big city.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-1-2",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "pl": "Moja ulica jest mała.",
+    "text": "Mi calle es pequeña.",
+    "author": "LinguaApp",
+    "en": { "id": "es-5-1-2-en", "text": "My street is small.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-1-3",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "pl": "Apteka jest na placu.",
+    "text": "La farmacia está en la plaza.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-5-1-3-en",
+      "text": "The pharmacy is on the square.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-1-4",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "pl": "Gdzie jest most?",
+    "text": "¿Dónde está el puente?",
+    "author": "LinguaApp",
+    "en": { "id": "es-5-1-4-en", "text": "Where is the bridge?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-1-5",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "pl": "Idę do sklepu.",
+    "accept": ["Yo voy a la tienda."],
+    "text": "Voy a la tienda.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-5-1-5-en",
+      "text": "I am going to the shop.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-1-6",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "pl": "Kościół jest bardzo duży.",
+    "text": "La iglesia es muy grande.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-5-1-6-en",
+      "text": "The church is very big.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-2-1",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "pl": "Centrum jest blisko.",
+    "text": "El centro está cerca.",
+    "author": "LinguaApp",
+    "en": { "id": "es-5-2-1-en", "text": "The centre is near.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-2-2",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "pl": "Czy to daleko?",
+    "text": "¿Está lejos?",
+    "author": "LinguaApp",
+    "en": { "id": "es-5-2-2-en", "text": "Is it far?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-2-3",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "pl": "Pies jest przed domem.",
+    "text": "El perro está delante de la casa.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-5-2-3-en",
+      "text": "The dog is in front of the house.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-2-4",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "pl": "Sklep jest obok kościoła.",
+    "text": "La tienda está al lado de la iglesia.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-5-2-4-en",
+      "text": "The shop is next to the church.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-2-5",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "pl": "Kot jest za drzwiami.",
+    "text": "El gato está detrás de la puerta.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-5-2-5-en",
+      "text": "The cat is behind the door.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-2-6",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "pl": "Tam jest moja szkoła.",
+    "accept": ["Mi escuela está allí."],
+    "text": "Allí está mi escuela.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-5-2-6-en",
+      "text": "My school is over there.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-3-1",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "pl": "Apteka jest po lewej.",
+    "text": "La farmacia está a la izquierda.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-5-3-1-en",
+      "text": "The pharmacy is on the left.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-3-2",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "pl": "Plac jest po prawej.",
+    "text": "La plaza está a la derecha.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-5-3-2-en",
+      "text": "The square is on the right.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-3-3",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "pl": "Idziesz prosto i tam jest most.",
+    "text": "Vas recto y allí está el puente.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-5-3-3-en",
+      "text": "You go straight ahead and the bridge is there.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-3-4",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "pl": "Szukam apteki.",
+    "text": "Busco una farmacia.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-5-3-4-en",
+      "text": "I am looking for a pharmacy.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-3-5",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "pl": "Nie znam drogi.",
+    "text": "No sé el camino.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-5-3-5-en",
+      "text": "I do not know the way.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-3-6",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "pl": "Czy masz mapę?",
+    "text": "¿Tienes un mapa?",
+    "author": "LinguaApp",
+    "en": { "id": "es-5-3-6-en", "text": "Do you have a map?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-3-7",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "pl": "Czy wiesz, gdzie jest most?",
+    "text": "¿Sabes dónde está el puente?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-5-3-7-en",
+      "text": "Do you know where the bridge is?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-4-1",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "pl": "Muzeum jest otwarte.",
+    "text": "El museo está abierto.",
+    "author": "LinguaApp",
+    "en": { "id": "es-5-4-1-en", "text": "The museum is open.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-4-2",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "pl": "Bank jest zamknięty.",
+    "text": "El banco está cerrado.",
+    "author": "LinguaApp",
+    "en": { "id": "es-5-4-2-en", "text": "The bank is closed.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-4-3",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "pl": "Czy sklep jest otwarty?",
+    "accept": ["¿La tienda está abierta?"],
+    "text": "¿Está abierta la tienda?",
+    "author": "LinguaApp",
+    "en": { "id": "es-5-4-3-en", "text": "Is the shop open?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-4-4",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "pl": "Muzeum jest zamknięte w poniedziałki.",
+    "accept": ["Los lunes el museo está cerrado."],
+    "text": "El museo está cerrado los lunes.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-5-4-4-en",
+      "text": "The museum is closed on Mondays.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-4-5",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "pl": "Szukam hotelu w centrum.",
+    "text": "Busco un hotel en el centro.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-5-4-5-en",
+      "text": "I am looking for a hotel in the centre.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-5-4-6",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "pl": "Pies jest w parku.",
+    "text": "El perro está en el parque.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-5-4-6-en",
+      "text": "The dog is in the park.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-1-1",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "pl": "Ile kosztuje kawa?",
+    "text": "¿Cuánto cuesta el café?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-6-1-1-en",
+      "text": "How much does the coffee cost?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-1-2",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "pl": "Kawa kosztuje dwa euro.",
+    "text": "El café cuesta dos euros.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-6-1-2-en",
+      "text": "The coffee costs two euros.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-1-3",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "pl": "Ryba jest droga.",
+    "text": "El pescado es caro.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-6-1-3-en",
+      "text": "The fish is expensive.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-1-4",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "pl": "Hotel jest tani.",
+    "text": "El hotel es barato.",
+    "author": "LinguaApp",
+    "en": { "id": "es-6-1-4-en", "text": "The hotel is cheap.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-1-5",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "pl": "Nie mam pieniędzy.",
+    "accept": ["Yo no tengo dinero."],
+    "text": "No tengo dinero.",
+    "author": "LinguaApp",
+    "en": { "id": "es-6-1-5-en", "text": "I do not have money.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-1-6",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "pl": "Potrzebuję mapy.",
+    "text": "Necesito un mapa.",
+    "author": "LinguaApp",
+    "en": { "id": "es-6-1-6-en", "text": "I need a map.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-2-1",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "pl": "Noszę koszulkę i spodnie.",
+    "text": "Llevo una camiseta y un pantalón.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-6-2-1-en",
+      "text": "I am wearing a T-shirt and trousers.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-2-2",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "pl": "Sukienka jest droga.",
+    "text": "El vestido es caro.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-6-2-2-en",
+      "text": "The dress is expensive.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-2-3",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "pl": "Szukam butów.",
+    "accept": ["Busco zapatos."],
+    "text": "Busco unos zapatos.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-6-2-3-en",
+      "text": "I am looking for some shoes.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-2-4",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "pl": "Mój płaszcz jest duży.",
+    "text": "Mi abrigo es grande.",
+    "author": "LinguaApp",
+    "en": { "id": "es-6-2-4-en", "text": "My coat is big.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-2-5",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "pl": "Chłopiec nosi czapkę.",
+    "text": "El niño lleva una gorra.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-6-2-5-en",
+      "text": "The boy is wearing a cap.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-2-6",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "pl": "Gdzie są moje buty?",
+    "text": "¿Dónde están mis zapatos?",
+    "author": "LinguaApp",
+    "en": { "id": "es-6-2-6-en", "text": "Where are my shoes?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-3-1",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "pl": "Moja czapka jest czerwona.",
+    "text": "Mi gorra es roja.",
+    "author": "LinguaApp",
+    "en": { "id": "es-6-3-1-en", "text": "My cap is red.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-3-2",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "pl": "Płaszcz jest niebieski.",
+    "text": "El abrigo es azul.",
+    "author": "LinguaApp",
+    "en": { "id": "es-6-3-2-en", "text": "The coat is blue.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-3-3",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "pl": "Jabłko jest zielone.",
+    "text": "La manzana es verde.",
+    "author": "LinguaApp",
+    "en": { "id": "es-6-3-3-en", "text": "The apple is green.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-3-4",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "pl": "Ser jest żółty.",
+    "text": "El queso es amarillo.",
+    "author": "LinguaApp",
+    "en": { "id": "es-6-3-4-en", "text": "The cheese is yellow.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-3-5",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "pl": "Kot jest czarny.",
+    "text": "El gato es negro.",
+    "author": "LinguaApp",
+    "en": { "id": "es-6-3-5-en", "text": "The cat is black.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-3-6",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "pl": "Noszę białą koszulkę.",
+    "text": "Llevo una camiseta blanca.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-6-3-6-en",
+      "text": "I am wearing a white T-shirt.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-3-7",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "pl": "Jakiego koloru jest twój dom?",
+    "text": "¿De qué color es tu casa?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-6-3-7-en",
+      "text": "What colour is your house?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-4-1",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "pl": "Kupuję nową torebkę.",
+    "accept": ["Compro un nuevo bolso."],
+    "text": "Compro un bolso nuevo.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-6-4-1-en",
+      "text": "I am buying a new handbag.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-4-2",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "pl": "Sukienka jest bardzo ładna.",
+    "text": "El vestido es muy bonito.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-6-4-2-en",
+      "text": "The dress is very pretty.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-4-3",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "pl": "Moje buty są stare.",
+    "text": "Mis zapatos son viejos.",
+    "author": "LinguaApp",
+    "en": { "id": "es-6-4-3-en", "text": "My shoes are old.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-4-4",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "pl": "Mam tylko pięć euro.",
+    "accept": ["Tengo solo cinco euros."],
+    "text": "Solo tengo cinco euros.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-6-4-4-en",
+      "text": "I only have five euros.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-4-5",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "pl": "To mój rozmiar.",
+    "text": "Es mi talla.",
+    "author": "LinguaApp",
+    "en": { "id": "es-6-4-5-en", "text": "It is my size.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-6-4-6",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "pl": "W sobotę kupuję buty.",
+    "text": "El sábado compro zapatos.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-6-4-6-en",
+      "text": "On Saturday I am buying shoes.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-1-1",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "pl": "Uczę się nowego języka.",
+    "accept": ["Aprendo un nuevo idioma."],
+    "text": "Aprendo un idioma nuevo.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-7-1-1-en",
+      "text": "I am learning a new language.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-1-2",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "pl": "Czy rozumiesz?",
+    "text": "¿Entiendes?",
+    "author": "LinguaApp",
+    "en": { "id": "es-7-1-2-en", "text": "Do you understand?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-1-3",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "pl": "Nie rozumiem.",
+    "accept": ["Yo no entiendo."],
+    "text": "No entiendo.",
+    "author": "LinguaApp",
+    "en": { "id": "es-7-1-3-en", "text": "I do not understand.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-1-4",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "pl": "Książka jest na stole.",
+    "text": "El libro está en la mesa.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-7-1-4-en",
+      "text": "The book is on the table.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-1-5",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "pl": "Mój nauczyciel jest dobry.",
+    "text": "Mi profesor es bueno.",
+    "author": "LinguaApp",
+    "en": { "id": "es-7-1-5-en", "text": "My teacher is good.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-1-6",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "pl": "Czy masz długopis?",
+    "text": "¿Tienes un bolígrafo?",
+    "author": "LinguaApp",
+    "en": { "id": "es-7-1-6-en", "text": "Do you have a pen?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-1-7",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "pl": "Zeszyt jest niebieski.",
+    "text": "El cuaderno es azul.",
+    "author": "LinguaApp",
+    "en": { "id": "es-7-1-7-en", "text": "The notebook is blue.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-2-1",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "pl": "Mój brat jest kucharzem.",
+    "text": "Mi hermano es cocinero.",
+    "author": "LinguaApp",
+    "en": { "id": "es-7-2-1-en", "text": "My brother is a cook.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-2-2",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "pl": "Kelner pracuje w restauracji.",
+    "text": "El camarero trabaja en un restaurante.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-7-2-2-en",
+      "text": "The waiter works in a restaurant.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-2-3",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "pl": "Lekarz pracuje w szpitalu.",
+    "text": "El médico trabaja en el hospital.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-7-2-3-en",
+      "text": "The doctor works in the hospital.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-2-4",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "pl": "Sprzedawca jest w sklepie.",
+    "text": "El vendedor está en la tienda.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-7-2-4-en",
+      "text": "The shop assistant is in the shop.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-2-5",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "pl": "Pracuję w biurze.",
+    "accept": ["Yo trabajo en una oficina."],
+    "text": "Trabajo en una oficina.",
+    "author": "LinguaApp",
+    "en": { "id": "es-7-2-5-en", "text": "I work in an office.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-2-6",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "pl": "Nie jestem kierowcą.",
+    "accept": ["Yo no soy conductor."],
+    "text": "No soy conductor.",
+    "author": "LinguaApp",
+    "en": { "id": "es-7-2-6-en", "text": "I am not a driver.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-2-7",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "pl": "Firma jest bardzo duża.",
+    "text": "La empresa es muy grande.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-7-2-7-en",
+      "text": "The company is very big.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-3-1",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "pl": "Mów powoli, proszę.",
+    "accept": ["Hable despacio, por favor.", "Por favor, habla despacio."],
+    "text": "Habla despacio, por favor.",
+    "author": "LinguaApp",
+    "en": { "id": "es-7-3-1-en", "text": "Speak slowly, please.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-3-2",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "pl": "Mam pytanie.",
+    "accept": ["Yo tengo una pregunta."],
+    "text": "Tengo una pregunta.",
+    "author": "LinguaApp",
+    "en": { "id": "es-7-3-2-en", "text": "I have a question.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-3-3",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "pl": "Nie znam odpowiedzi.",
+    "text": "No sé la respuesta.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-7-3-3-en",
+      "text": "I do not know the answer.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-3-4",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "pl": "Jak się pisze to słowo?",
+    "accept": ["¿Cómo se escribe esta palabra?"],
+    "text": "¿Cómo se escribe la palabra?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-7-3-4-en",
+      "text": "How do you write the word?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-3-5",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "pl": "Nauczyciel mówi, a student słucha.",
+    "text": "El profesor habla y el estudiante escucha.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-7-3-5-en",
+      "text": "The teacher is speaking and the student is listening.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-3-6",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "pl": "Piszę w zeszycie.",
+    "text": "Escribo en el cuaderno.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-7-3-6-en",
+      "text": "I am writing in the notebook.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-4-1",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "pl": "Mój komputer jest stary.",
+    "text": "Mi ordenador es viejo.",
+    "author": "LinguaApp",
+    "en": { "id": "es-7-4-1-en", "text": "My computer is old.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-4-2",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "pl": "Gdzie jest mój telefon?",
+    "text": "¿Dónde está mi teléfono?",
+    "author": "LinguaApp",
+    "en": { "id": "es-7-4-2-en", "text": "Where is my phone?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-4-3",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "pl": "Spotkanie jest o dziesiątej.",
+    "text": "La reunión es a las diez.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-7-4-3-en",
+      "text": "The meeting is at ten o'clock.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-4-4",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "pl": "Piszę wiadomość.",
+    "text": "Escribo un mensaje.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-7-4-4-en",
+      "text": "I am writing a message.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-4-5",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "pl": "Czy znasz mój numer?",
+    "text": "¿Sabes mi número?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-7-4-5-en",
+      "text": "Do you know my number?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-4-6",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "pl": "Potrzebuję pomocy.",
+    "text": "Necesito ayuda.",
+    "author": "LinguaApp",
+    "en": { "id": "es-7-4-6-en", "text": "I need help.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-7-4-7",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "pl": "Nie mam adresu.",
+    "text": "No tengo la dirección.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-7-4-7-en",
+      "text": "I do not have the address.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-1-1",
+    "unit": "free-time",
+    "lesson": 1,
+    "pl": "Słucham muzyki.",
+    "accept": ["Yo escucho música."],
+    "text": "Escucho música.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-8-1-1-en",
+      "text": "I am listening to music.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-1-2",
+    "unit": "free-time",
+    "lesson": 1,
+    "pl": "Oglądamy dobry film.",
+    "accept": ["Vemos una película buena."],
+    "text": "Vemos una buena película.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-8-1-2-en",
+      "text": "We are watching a good film.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-1-3",
+    "unit": "free-time",
+    "lesson": 1,
+    "pl": "Piosenka jest ładna.",
+    "text": "La canción es bonita.",
+    "author": "LinguaApp",
+    "en": { "id": "es-8-1-3-en", "text": "The song is pretty.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-1-4",
+    "unit": "free-time",
+    "lesson": 1,
+    "pl": "Film jest bardzo ciekawy.",
+    "text": "La película es muy interesante.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-8-1-4-en",
+      "text": "The film is very interesting.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-1-5",
+    "unit": "free-time",
+    "lesson": 1,
+    "pl": "Czy oglądasz ten film?",
+    "text": "¿Ves la película?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-8-1-5-en",
+      "text": "Are you watching the film?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-1-6",
+    "unit": "free-time",
+    "lesson": 1,
+    "pl": "Gra jest ciekawa.",
+    "text": "El juego es interesante.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-8-1-6-en",
+      "text": "The game is interesting.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-2-1",
+    "unit": "free-time",
+    "lesson": 2,
+    "pl": "Lubię piłkę nożną.",
+    "text": "Me gusta el fútbol.",
+    "author": "LinguaApp",
+    "en": { "id": "es-8-2-1-en", "text": "I like football.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-2-2",
+    "unit": "free-time",
+    "lesson": 2,
+    "pl": "W niedziele gramy w piłkę nożną.",
+    "accept": ["Los domingos jugamos al fútbol."],
+    "text": "Jugamos al fútbol los domingos.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-8-2-2-en",
+      "text": "We play football on Sundays.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-2-3",
+    "unit": "free-time",
+    "lesson": 2,
+    "pl": "Biegam w parku.",
+    "text": "Corro en el parque.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-8-2-3-en",
+      "text": "I am running in the park.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-2-4",
+    "unit": "free-time",
+    "lesson": 2,
+    "pl": "Jeżdżę na rowerze.",
+    "text": "Monto en bicicleta.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-8-2-4-en",
+      "text": "I am riding a bicycle.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-2-5",
+    "unit": "free-time",
+    "lesson": 2,
+    "pl": "Czy dobrze pływasz?",
+    "text": "¿Nadas bien?",
+    "author": "LinguaApp",
+    "en": { "id": "es-8-2-5-en", "text": "Do you swim well?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-2-6",
+    "unit": "free-time",
+    "lesson": 2,
+    "pl": "Gdzie jest piłka?",
+    "text": "¿Dónde está la pelota?",
+    "author": "LinguaApp",
+    "en": { "id": "es-8-2-6-en", "text": "Where is the ball?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-2-7",
+    "unit": "free-time",
+    "lesson": 2,
+    "pl": "Czy lubisz sport?",
+    "text": "¿Te gusta el deporte?",
+    "author": "LinguaApp",
+    "en": { "id": "es-8-2-7-en", "text": "Do you like sport?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-3-1",
+    "unit": "free-time",
+    "lesson": 3,
+    "pl": "Idziemy do kina.",
+    "text": "Vamos al cine.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-8-3-1-en",
+      "text": "We are going to the cinema.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-3-2",
+    "unit": "free-time",
+    "lesson": 3,
+    "pl": "Impreza jest w sobotę.",
+    "text": "La fiesta es el sábado.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-8-3-2-en",
+      "text": "The party is on Saturday.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-3-3",
+    "unit": "free-time",
+    "lesson": 3,
+    "pl": "Dzisiaj są moje urodziny.",
+    "text": "Hoy es mi cumpleaños.",
+    "author": "LinguaApp",
+    "en": { "id": "es-8-3-3-en", "text": "Today is my birthday.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-3-4",
+    "unit": "free-time",
+    "lesson": 3,
+    "pl": "Mam prezent.",
+    "text": "Tengo un regalo.",
+    "author": "LinguaApp",
+    "en": { "id": "es-8-3-4-en", "text": "I have a present.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-3-5",
+    "unit": "free-time",
+    "lesson": 3,
+    "pl": "Moja mama dużo śpiewa.",
+    "text": "Mi madre canta mucho.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-8-3-5-en",
+      "text": "My mother sings a lot.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-3-6",
+    "unit": "free-time",
+    "lesson": 3,
+    "pl": "Lubię tańczyć.",
+    "text": "Me gusta bailar.",
+    "author": "LinguaApp",
+    "en": { "id": "es-8-3-6-en", "text": "I like dancing.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-4-1",
+    "unit": "free-time",
+    "lesson": 4,
+    "pl": "Lubię gotować.",
+    "text": "Me gusta cocinar.",
+    "author": "LinguaApp",
+    "en": { "id": "es-8-4-1-en", "text": "I like cooking.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-4-2",
+    "unit": "free-time",
+    "lesson": 4,
+    "pl": "Dziewczynka rysuje psa.",
+    "text": "La niña dibuja un perro.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-8-4-2-en",
+      "text": "The girl is drawing a dog.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-4-3",
+    "unit": "free-time",
+    "lesson": 4,
+    "pl": "Zdjęcie jest bardzo ładne.",
+    "text": "La foto es muy bonita.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-8-4-3-en",
+      "text": "The photo is very pretty.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-4-4",
+    "unit": "free-time",
+    "lesson": 4,
+    "pl": "Mój tata jest w ogrodzie.",
+    "text": "Mi padre está en el jardín.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-8-4-4-en",
+      "text": "My father is in the garden.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-4-5",
+    "unit": "free-time",
+    "lesson": 4,
+    "pl": "Kwiat jest żółty.",
+    "text": "La flor es amarilla.",
+    "author": "LinguaApp",
+    "en": { "id": "es-8-4-5-en", "text": "The flower is yellow.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-4-6",
+    "unit": "free-time",
+    "lesson": 4,
+    "pl": "Nie mam czasu.",
+    "text": "No tengo tiempo.",
+    "author": "LinguaApp",
+    "en": { "id": "es-8-4-6-en", "text": "I do not have time.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-8-4-7",
+    "unit": "free-time",
+    "lesson": 4,
+    "pl": "Czy jesteś wolny w piątek?",
+    "text": "¿Estás libre el viernes?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-8-4-7-en",
+      "text": "Are you free on Friday?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-1-1",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "pl": "Dzisiaj jest zimno.",
+    "accept": ["Hace frío hoy."],
+    "text": "Hoy hace frío.",
+    "author": "LinguaApp",
+    "en": { "id": "es-9-1-1-en", "text": "It is cold today.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-1-2",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "pl": "Świeci słońce.",
+    "text": "Hace sol.",
+    "author": "LinguaApp",
+    "en": { "id": "es-9-1-2-en", "text": "It is sunny.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-1-3",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "pl": "Bardzo wieje.",
+    "text": "Hace mucho viento.",
+    "author": "LinguaApp",
+    "en": { "id": "es-9-1-3-en", "text": "It is very windy.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-1-4",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "pl": "Nie jest gorąco.",
+    "text": "No hace calor.",
+    "author": "LinguaApp",
+    "en": { "id": "es-9-1-4-en", "text": "It is not hot.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-1-5",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "pl": "Lubię śnieg.",
+    "text": "Me gusta la nieve.",
+    "author": "LinguaApp",
+    "en": { "id": "es-9-1-5-en", "text": "I like snow.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-1-6",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "pl": "Czy lubisz deszcz?",
+    "text": "¿Te gusta la lluvia?",
+    "author": "LinguaApp",
+    "en": { "id": "es-9-1-6-en", "text": "Do you like rain?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-2-1",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "pl": "Latem jest gorąco.",
+    "text": "En verano hace calor.",
+    "author": "LinguaApp",
+    "en": { "id": "es-9-2-1-en", "text": "In summer it is hot.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-2-2",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "pl": "Zimą jest zimno.",
+    "text": "En invierno hace frío.",
+    "author": "LinguaApp",
+    "en": { "id": "es-9-2-2-en", "text": "In winter it is cold.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-2-3",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "pl": "Lubię wiosnę.",
+    "text": "Me gusta la primavera.",
+    "author": "LinguaApp",
+    "en": { "id": "es-9-2-3-en", "text": "I like spring.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-2-4",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "pl": "Jesienią wieje wiatr.",
+    "text": "En otoño hace viento.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-9-2-4-en",
+      "text": "In autumn it is windy.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-2-5",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "pl": "Kiedy są twoje urodziny?",
+    "text": "¿Cuándo es tu cumpleaños?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-9-2-5-en",
+      "text": "When is your birthday?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-2-6",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "pl": "W tym miesiącu dużo pracuję.",
+    "text": "Este mes trabajo mucho.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-9-2-6-en",
+      "text": "This month I am working a lot.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-2-7",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "pl": "W tym roku uczę się języka.",
+    "text": "Este año aprendo un idioma.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-9-2-7-en",
+      "text": "This year I am learning a language.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-3-1",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "pl": "Morze jest niebieskie.",
+    "text": "El mar es azul.",
+    "author": "LinguaApp",
+    "en": { "id": "es-9-3-1-en", "text": "The sea is blue.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-3-2",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "pl": "Wyspa jest bardzo ładna.",
+    "text": "La isla es muy bonita.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-9-3-2-en",
+      "text": "The island is very pretty.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-3-3",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "pl": "Pływam w morzu.",
+    "text": "Nado en el mar.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-9-3-3-en",
+      "text": "I am swimming in the sea.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-3-4",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "pl": "Góra jest duża.",
+    "text": "La montaña es grande.",
+    "author": "LinguaApp",
+    "en": { "id": "es-9-3-4-en", "text": "The mountain is big.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-3-5",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "pl": "Jedziemy nad jezioro.",
+    "text": "Vamos al lago.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-9-3-5-en",
+      "text": "We are going to the lake.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-3-6",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "pl": "Pies biega w lesie.",
+    "text": "El perro corre en el bosque.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-9-3-6-en",
+      "text": "The dog is running in the forest.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-3-7",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "pl": "W ogrodzie jest drzewo.",
+    "accept": ["En el jardín hay un árbol."],
+    "text": "Hay un árbol en el jardín.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-9-3-7-en",
+      "text": "There is a tree in the garden.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-4-1",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "pl": "Potrzebuję parasola.",
+    "text": "Necesito un paraguas.",
+    "author": "LinguaApp",
+    "en": { "id": "es-9-4-1-en", "text": "I need an umbrella.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-4-2",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "pl": "Niebo jest niebieskie.",
+    "text": "El cielo es azul.",
+    "author": "LinguaApp",
+    "en": { "id": "es-9-4-2-en", "text": "The sky is blue.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-4-3",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "pl": "Na dworze jest zimno.",
+    "accept": ["Hace frío fuera."],
+    "text": "Fuera hace frío.",
+    "author": "LinguaApp",
+    "en": { "id": "es-9-4-3-en", "text": "It is cold outside.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-4-4",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "pl": "Wiatr jest silny.",
+    "text": "El viento es fuerte.",
+    "author": "LinguaApp",
+    "en": { "id": "es-9-4-4-en", "text": "The wind is strong.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-4-5",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "pl": "Jem lody.",
+    "text": "Como un helado.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-9-4-5-en",
+      "text": "I am eating an ice cream.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-9-4-6",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "pl": "Pies jest mokry.",
+    "text": "El perro está mojado.",
+    "author": "LinguaApp",
+    "en": { "id": "es-9-4-6-en", "text": "The dog is wet.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-1-1",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "pl": "Ona ma niebieskie oczy.",
+    "accept": ["Tiene los ojos azules."],
+    "text": "Ella tiene los ojos azules.",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-1-1-en", "text": "She has blue eyes.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-1-2",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "pl": "Mój nos jest mały.",
+    "text": "Mi nariz es pequeña.",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-1-2-en", "text": "My nose is small.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-1-3",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "pl": "Mam dwie ręce.",
+    "text": "Tengo dos manos.",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-1-3-en", "text": "I have two hands.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-1-4",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "pl": "Kot ma małe uszy.",
+    "text": "El gato tiene las orejas pequeñas.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-10-1-4-en",
+      "text": "The cat has small ears.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-1-5",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "pl": "Chłopiec ma duże usta.",
+    "text": "El niño tiene la boca grande.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-10-1-5-en",
+      "text": "The boy has a big mouth.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-1-6",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "pl": "Moja głowa jest duża.",
+    "text": "Mi cabeza es grande.",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-1-6-en", "text": "My head is big.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-2-1",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "pl": "Boli mnie głowa.",
+    "text": "Me duele la cabeza.",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-2-1-en", "text": "I have a headache.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-2-2",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "pl": "Boli mnie brzuch.",
+    "text": "Me duele el estómago.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-10-2-2-en",
+      "text": "I have a stomach ache.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-2-3",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "pl": "Czy boli cię ząb?",
+    "text": "¿Te duele el diente?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-10-2-3-en",
+      "text": "Does your tooth hurt?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-2-4",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "pl": "Jestem chory.",
+    "accept": ["Estoy enferma."],
+    "text": "Estoy enfermo.",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-2-4-en", "text": "I am ill.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-2-5",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "pl": "Mam gorączkę.",
+    "text": "Tengo fiebre.",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-2-5-en", "text": "I have a fever.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-2-6",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "pl": "Mam kaszel.",
+    "text": "Tengo tos.",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-2-6-en", "text": "I have a cough.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-2-7",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "pl": "Dziewczynka jest zdrowa.",
+    "text": "La niña está sana.",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-2-7-en", "text": "The girl is healthy.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-3-1",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "pl": "Potrzebuję lekarstwa.",
+    "text": "Necesito una medicina.",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-3-1-en", "text": "I need a medicine.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-3-2",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "pl": "Muszę odpocząć.",
+    "text": "Tengo que descansar.",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-3-2-en", "text": "I have to rest.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-3-3",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "pl": "Nie mogę spać.",
+    "text": "No puedo dormir.",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-3-3-en", "text": "I cannot sleep.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-3-4",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "pl": "Czy możesz chodzić?",
+    "text": "¿Puedes caminar?",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-3-4-en", "text": "Can you walk?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-3-5",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "pl": "Wciąż boli mnie głowa.",
+    "accept": ["Me duele todavía la cabeza."],
+    "text": "Todavía me duele la cabeza.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-10-3-5-en",
+      "text": "I still have a headache.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-3-6",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "pl": "Tabletka jest mała.",
+    "text": "La pastilla es pequeña.",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-3-6-en", "text": "The pill is small.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-3-7",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "pl": "Uwaga!",
+    "text": "¡Cuidado!",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-3-7-en", "text": "Be careful!", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-4-1",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "pl": "Jem owoce i warzywa.",
+    "accept": ["Como verdura y fruta."],
+    "text": "Como fruta y verdura.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-10-4-1-en",
+      "text": "I eat fruit and vegetables.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-4-2",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "pl": "Sport jest dobry dla zdrowia.",
+    "text": "El deporte es bueno para la salud.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-10-4-2-en",
+      "text": "Sport is good for your health.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-4-3",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "pl": "Szklankę wody, poproszę.",
+    "accept": ["Por favor, un vaso de agua."],
+    "text": "Un vaso de agua, por favor.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-10-4-3-en",
+      "text": "A glass of water, please.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-4-4",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "pl": "Piję kawę z cukrem.",
+    "text": "Bebo café con azúcar.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-10-4-4-en",
+      "text": "I drink coffee with sugar.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-4-5",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "pl": "Mało śpię.",
+    "text": "Duermo poco.",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-4-5-en", "text": "I sleep little.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-10-4-6",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "pl": "Moje serce jest zdrowe.",
+    "text": "Mi corazón está sano.",
+    "author": "LinguaApp",
+    "en": { "id": "es-10-4-6-en", "text": "My heart is healthy.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-1-1",
+    "unit": "travel",
+    "lesson": 1,
+    "pl": "Pociąg jest na dworcu.",
+    "text": "El tren está en la estación.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-1-1-en",
+      "text": "The train is at the station.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-1-2",
+    "unit": "travel",
+    "lesson": 1,
+    "pl": "Jadę autobusem.",
+    "text": "Voy en autobús.",
+    "author": "LinguaApp",
+    "en": { "id": "es-11-1-2-en", "text": "I am going by bus.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-1-3",
+    "unit": "travel",
+    "lesson": 1,
+    "pl": "Samochód jest stary.",
+    "text": "El coche es viejo.",
+    "author": "LinguaApp",
+    "en": { "id": "es-11-1-3-en", "text": "The car is old.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-1-4",
+    "unit": "travel",
+    "lesson": 1,
+    "pl": "Gdzie jest przystanek?",
+    "text": "¿Dónde está la parada?",
+    "author": "LinguaApp",
+    "en": { "id": "es-11-1-4-en", "text": "Where is the stop?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-1-5",
+    "unit": "travel",
+    "lesson": 1,
+    "pl": "Statek płynie na wyspę.",
+    "text": "El barco va a la isla.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-1-5-en",
+      "text": "The ship is going to the island.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-1-6",
+    "unit": "travel",
+    "lesson": 1,
+    "pl": "Samolot jest duży.",
+    "text": "El avión es grande.",
+    "author": "LinguaApp",
+    "en": { "id": "es-11-1-6-en", "text": "The plane is big.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-1-7",
+    "unit": "travel",
+    "lesson": 1,
+    "pl": "Autobus jedzie do centrum.",
+    "text": "El autobús va al centro.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-1-7-en",
+      "text": "The bus is going to the centre.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-2-1",
+    "unit": "travel",
+    "lesson": 2,
+    "pl": "Podróżuję do Madrytu.",
+    "text": "Viajo a Madrid.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-2-1-en",
+      "text": "I am travelling to Madrid.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-2-2",
+    "unit": "travel",
+    "lesson": 2,
+    "pl": "Gdzie jest mój paszport?",
+    "text": "¿Dónde está mi pasaporte?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-2-2-en",
+      "text": "Where is my passport?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-2-3",
+    "unit": "travel",
+    "lesson": 2,
+    "pl": "Walizka jest bardzo duża.",
+    "text": "La maleta es muy grande.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-2-3-en",
+      "text": "The suitcase is very big.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-2-4",
+    "unit": "travel",
+    "lesson": 2,
+    "pl": "Szczęśliwej podróży!",
+    "text": "¡Buen viaje!",
+    "author": "LinguaApp",
+    "en": { "id": "es-11-2-4-en", "text": "Have a good trip!", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-2-5",
+    "unit": "travel",
+    "lesson": 2,
+    "pl": "Odjazd jest o siódmej.",
+    "text": "La salida es a las siete.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-2-5-en",
+      "text": "The departure is at seven o'clock.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-2-6",
+    "unit": "travel",
+    "lesson": 2,
+    "pl": "Potrzebuję biletu.",
+    "text": "Necesito un billete.",
+    "author": "LinguaApp",
+    "en": { "id": "es-11-2-6-en", "text": "I need a ticket.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-3-1",
+    "unit": "travel",
+    "lesson": 3,
+    "pl": "Mam rezerwację.",
+    "text": "Tengo una reserva.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-3-1-en",
+      "text": "I have a reservation.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-3-2",
+    "unit": "travel",
+    "lesson": 3,
+    "pl": "Poproszę klucz.",
+    "accept": ["Por favor, la llave."],
+    "text": "La llave, por favor.",
+    "author": "LinguaApp",
+    "en": { "id": "es-11-3-2-en", "text": "The key, please.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-3-3",
+    "unit": "travel",
+    "lesson": 3,
+    "pl": "Pokój ma łazienkę.",
+    "text": "La habitación tiene baño.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-3-3-en",
+      "text": "The room has a bathroom.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-3-4",
+    "unit": "travel",
+    "lesson": 3,
+    "pl": "Nie mam ręcznika.",
+    "text": "No tengo toalla.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-3-4-en",
+      "text": "I do not have a towel.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-3-5",
+    "unit": "travel",
+    "lesson": 3,
+    "pl": "Prysznic nie działa.",
+    "text": "La ducha no funciona.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-3-5-en",
+      "text": "The shower does not work.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-3-6",
+    "unit": "travel",
+    "lesson": 3,
+    "pl": "Winda jest po lewej.",
+    "text": "El ascensor está a la izquierda.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-3-6-en",
+      "text": "The lift is on the left.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-4-1",
+    "unit": "travel",
+    "lesson": 4,
+    "pl": "Plaża jest blisko hotelu.",
+    "text": "La playa está cerca del hotel.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-4-1-en",
+      "text": "The beach is near the hotel.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-4-2",
+    "unit": "travel",
+    "lesson": 4,
+    "pl": "Skąd jesteś?",
+    "text": "¿De dónde eres?",
+    "author": "LinguaApp",
+    "en": { "id": "es-11-4-2-en", "text": "Where are you from?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-4-3",
+    "unit": "travel",
+    "lesson": 4,
+    "pl": "Jestem z Polski.",
+    "text": "Soy de Polonia.",
+    "author": "LinguaApp",
+    "en": { "id": "es-11-4-3-en", "text": "I am from Poland.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-4-4",
+    "unit": "travel",
+    "lesson": 4,
+    "pl": "Piszę pocztówkę.",
+    "text": "Escribo una postal.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-4-4-en",
+      "text": "I am writing a postcard.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-4-5",
+    "unit": "travel",
+    "lesson": 4,
+    "pl": "Turysta szuka hotelu.",
+    "text": "El turista busca un hotel.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-4-5-en",
+      "text": "The tourist is looking for a hotel.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-4-6",
+    "unit": "travel",
+    "lesson": 4,
+    "pl": "To bardzo ładny kraj.",
+    "text": "Es un país muy bonito.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-4-6-en",
+      "text": "It is a very pretty country.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-11-4-7",
+    "unit": "travel",
+    "lesson": 4,
+    "pl": "Zwiedzamy znane muzeum.",
+    "text": "Visitamos un museo famoso.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-11-4-7-en",
+      "text": "We are visiting a famous museum.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-1-1",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "pl": "Czy masz plan?",
+    "text": "¿Tienes un plan?",
+    "author": "LinguaApp",
+    "en": { "id": "es-12-1-1-en", "text": "Do you have a plan?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-1-2",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "pl": "Będę dzisiaj pracować.",
+    "accept": ["Hoy voy a trabajar."],
+    "text": "Voy a trabajar hoy.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-12-1-2-en",
+      "text": "I am going to work today.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-1-3",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "pl": "Czy chcesz przyjść?",
+    "text": "¿Quieres venir?",
+    "author": "LinguaApp",
+    "en": { "id": "es-12-1-3-en", "text": "Do you want to come?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-1-4",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "pl": "Potem idziemy do kina.",
+    "accept": ["Luego vamos al cine.", "Vamos al cine después."],
+    "text": "Después vamos al cine.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-12-1-4-en",
+      "text": "Afterwards we are going to the cinema.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-1-5",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "pl": "W przyszłym tygodniu jadę do Madrytu.",
+    "text": "La próxima semana viajo a Madrid.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-12-1-5-en",
+      "text": "Next week I am travelling to Madrid.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-1-6",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "pl": "W weekend jestem wolny.",
+    "text": "El fin de semana estoy libre.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-12-1-6-en",
+      "text": "At the weekend I am free.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-1-7",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "pl": "To dobry pomysł.",
+    "text": "Es una buena idea.",
+    "author": "LinguaApp",
+    "en": { "id": "es-12-1-7-en", "text": "It is a good idea.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-2-1",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "pl": "Idziemy razem do kina.",
+    "text": "Vamos juntos al cine.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-12-2-1-en",
+      "text": "We are going to the cinema together.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-2-2",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "pl": "Oczywiście, że tak!",
+    "text": "¡Claro que sí!",
+    "author": "LinguaApp",
+    "en": { "id": "es-12-2-2-en", "text": "Of course!", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-2-3",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "pl": "Może w niedzielę.",
+    "accept": ["Quizá el domingo."],
+    "text": "Quizás el domingo.",
+    "author": "LinguaApp",
+    "en": { "id": "es-12-2-3-en", "text": "Maybe on Sunday.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-2-4",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "pl": "Szkoda, nie mogę!",
+    "text": "¡Qué pena, no puedo!",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-12-2-4-en",
+      "text": "What a pity, I cannot!",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-2-5",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "pl": "Dziękuję za zaproszenie.",
+    "text": "Gracias por la invitación.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-12-2-5-en",
+      "text": "Thank you for the invitation.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-2-6",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "pl": "Zgoda, dziękuję.",
+    "text": "De acuerdo, gracias.",
+    "author": "LinguaApp",
+    "en": { "id": "es-12-2-6-en", "text": "Agreed, thank you.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-2-7",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "pl": "Dobra, do poniedziałku.",
+    "text": "Vale, hasta el lunes.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-12-2-7-en",
+      "text": "Okay, see you on Monday.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-3-1",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "pl": "Czekam na ciebie przed kinem.",
+    "text": "Te espero delante del cine.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-12-3-1-en",
+      "text": "I am waiting for you in front of the cinema.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-3-2",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "pl": "Do zobaczenia!",
+    "text": "¡Hasta luego!",
+    "author": "LinguaApp",
+    "en": { "id": "es-12-3-2-en", "text": "See you later!", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-3-3",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "pl": "Do zobaczenia wkrótce!",
+    "text": "¡Hasta pronto!",
+    "author": "LinguaApp",
+    "en": { "id": "es-12-3-3-en", "text": "See you soon!", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-3-4",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "pl": "Będę za dziesięć minut.",
+    "text": "Llego en diez minutos.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-12-3-4-en",
+      "text": "I will be there in ten minutes.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-3-5",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "pl": "Czy jesteś gotowy?",
+    "accept": ["¿Estás lista?"],
+    "text": "¿Estás listo?",
+    "author": "LinguaApp",
+    "en": { "id": "es-12-3-5-en", "text": "Are you ready?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-3-6",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "pl": "Miejsce jest wolne.",
+    "text": "El sitio está libre.",
+    "author": "LinguaApp",
+    "en": { "id": "es-12-3-6-en", "text": "The seat is free.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-4-1",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "pl": "Dzisiaj świętujemy moje urodziny.",
+    "text": "Hoy celebramos mi cumpleaños.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-12-4-1-en",
+      "text": "Today we are celebrating my birthday.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-4-2",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "pl": "Wszystkiego najlepszego z okazji urodzin!",
+    "text": "¡Feliz cumpleaños!",
+    "author": "LinguaApp",
+    "en": { "id": "es-12-4-2-en", "text": "Happy birthday!", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-4-3",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "pl": "Przyniosę tort.",
+    "text": "Voy a traer una tarta.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-12-4-3-en",
+      "text": "I am going to bring a cake.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-4-4",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "pl": "Poproszę kieliszek wina.",
+    "accept": ["Por favor, una copa de vino."],
+    "text": "Una copa de vino, por favor.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-12-4-4-en",
+      "text": "A glass of wine, please.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-4-5",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "pl": "Czy chcesz piwo?",
+    "text": "¿Quieres una cerveza?",
+    "author": "LinguaApp",
+    "en": { "id": "es-12-4-5-en", "text": "Do you want a beer?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-4-6",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "pl": "Mój sąsiad ma psa.",
+    "text": "Mi vecino tiene un perro.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-12-4-6-en",
+      "text": "My neighbour has a dog.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "es-12-4-7",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "pl": "Tort jest bardzo dobry.",
+    "text": "La tarta está muy buena.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "es-12-4-7-en",
+      "text": "The cake is very good.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
   }
 ]

@@ -53,12 +53,12 @@ it("starts with Croatian from Polish and offers every course", async () => {
   expect(await db.source.count()).toBe(sources.length);
 });
 
-it("gives every course three units with words and sentences in each lesson", async () => {
+it("gives every course twelve units with words and sentences in each lesson", async () => {
   const courses = await db.course.findMany({
     include: { units: { include: { lessons: { include: { items: true } } } } },
   });
   for (const { units } of courses) {
-    expect(units).toHaveLength(3);
+    expect(units).toHaveLength(12);
     for (const { items } of units.flatMap((unit) => unit.lessons)) {
       expect(items.filter((item) => item.lexemeId).length).toBeGreaterThanOrEqual(7);
       expect(items.filter((item) => item.sentenceId).length).toBeGreaterThanOrEqual(5);

@@ -718,5 +718,2165 @@
         "wrong": ["dva", "jedan"]
       }
     ]
+  },
+  {
+    "unit": "day-and-time",
+    "lesson": 1,
+    "title": {
+      "pl": "Sat, sata, sati",
+      "en": "Sat, sata, sati"
+    },
+    "rule": {
+      "pl": "1 sat, od 2 do 4 sata, od 5 sati.",
+      "en": "1 sat, from 2 to 4 sata, from 5 sati."
+    },
+    "note": {
+      "pl": "Słowo **sat** (godzina) zmienia się po liczbach, podobnie jak po polsku:\n\n| Liczba | Forma |\n|---|---|\n| 1 | jedan **sat** |\n| 2, 3, 4 | dva **sata** |\n| 5, 6, 7... | pet **sati** |\n\nO której? **U** i godzina: *u osam sati* (o ósmej).",
+      "en": "The word **sat** (hour) changes after numbers:\n\n| Number | Form |\n|---|---|\n| 1 | jedan **sat** |\n| 2, 3, 4 | dva **sata** |\n| 5, 6, 7... | pet **sati** |\n\nAt what time? **U** and the hour: *u osam sati* (at eight o'clock)."
+    },
+    "questions": [
+      {
+        "text": "Šest je ___.",
+        "pl": "Jest szósta.",
+        "en": "It is six o'clock.",
+        "answer": "sati",
+        "wrong": ["sat", "sata"]
+      },
+      {
+        "text": "Jedan je ___.",
+        "pl": "Jest pierwsza.",
+        "en": "It is one o'clock.",
+        "answer": "sat",
+        "wrong": ["sata", "sati"]
+      },
+      {
+        "text": "Tri su ___.",
+        "pl": "Jest trzecia.",
+        "en": "It is three o'clock.",
+        "answer": "sata",
+        "wrong": ["sat", "sati"]
+      },
+      {
+        "text": "Večera je u osam ___.",
+        "pl": "Kolacja jest o ósmej.",
+        "en": "Dinner is at eight o'clock.",
+        "answer": "sati",
+        "wrong": ["sata", "sat"]
+      },
+      {
+        "text": "Doručak je u četiri ___.",
+        "pl": "Śniadanie jest o czwartej.",
+        "en": "Breakfast is at four o'clock.",
+        "answer": "sata",
+        "wrong": ["sati", "sat"]
+      },
+      {
+        "text": "Koliko je ___?",
+        "pl": "Która jest godzina?",
+        "en": "What time is it?",
+        "answer": "sati",
+        "wrong": ["sat", "sata"]
+      }
+    ]
+  },
+  {
+    "unit": "day-and-time",
+    "lesson": 2,
+    "title": {
+      "pl": "Dobro jutro, dobar dan, dobra večer",
+      "en": "Dobro jutro, dobar dan, dobra večer"
+    },
+    "rule": {
+      "pl": "Jutro jest nijakie, dan męski, a večer i noć żeńskie.",
+      "en": "Jutro is neuter, dan is masculine, večer and noć are feminine."
+    },
+    "note": {
+      "pl": "Powitanie dopasowuje się do rodzaju słowa:\n\n| Kiedy? | Powitanie |\n|---|---|\n| rano | dobr**o** jutro |\n| w dzień | dob**ar** dan |\n| wieczorem | dobr**a** večer |\n\n**Večer** i **noć** kończą się spółgłoską, ale są żeńskie, tak jak polska „noc”.",
+      "en": "The greeting matches the gender of the word:\n\n| When? | Greeting |\n|---|---|\n| in the morning | dobr**o** jutro |\n| during the day | dob**ar** dan |\n| in the evening | dobr**a** večer |\n\n**Večer** and **noć** end in a consonant, but they are feminine."
+    },
+    "questions": [
+      {
+        "text": "___ jutro!",
+        "pl": "Dzień dobry! (rano)",
+        "en": "Good morning!",
+        "answer": "Dobro",
+        "wrong": ["Dobar", "Dobra"]
+      },
+      {
+        "text": "___ dan!",
+        "pl": "Dzień dobry!",
+        "en": "Good day!",
+        "answer": "Dobar",
+        "wrong": ["Dobro", "Dobra"]
+      },
+      {
+        "text": "___ večer!",
+        "pl": "Dobry wieczór!",
+        "en": "Good evening!",
+        "answer": "Dobra",
+        "wrong": ["Dobro", "Dobri"]
+      },
+      {
+        "text": "Dan je ___.",
+        "pl": "Dzień jest gorący.",
+        "en": "The day is hot.",
+        "answer": "vruć",
+        "wrong": ["vruća", "vruće"]
+      },
+      {
+        "text": "Noć je ___.",
+        "pl": "Noc jest gorąca.",
+        "en": "The night is hot.",
+        "answer": "vruća",
+        "wrong": ["vruć", "vruće"]
+      },
+      {
+        "text": "Jutro je ___.",
+        "pl": "Ranek jest gorący.",
+        "en": "The morning is hot.",
+        "answer": "vruće",
+        "wrong": ["vruća", "vruć"]
+      }
+    ]
+  },
+  {
+    "unit": "day-and-time",
+    "lesson": 3,
+    "title": {
+      "pl": "W środę, w piątek",
+      "en": "On Wednesday, on Friday"
+    },
+    "rule": {
+      "pl": "U i dzień: -a zmienia się w -u, reszta bez zmian.",
+      "en": "U and the day: -a becomes -u, the rest stay the same."
+    },
+    "note": {
+      "pl": "Jak po polsku: środa, w środę.\n\n| Dzień | Kiedy? |\n|---|---|\n| srijed**a** | u srijed**u** |\n| subot**a** | u subot**u** |\n| nedjelj**a** | u nedjelj**u** |\n| petak | u petak |\n\nDni piszemy małą literą.",
+      "en": "Say **u** and the day:\n\n| Day | When? |\n|---|---|\n| srijed**a** (Wednesday) | u srijed**u** |\n| subot**a** (Saturday) | u subot**u** |\n| nedjelj**a** (Sunday) | u nedjelj**u** |\n| petak (Friday) | u petak |\n\nCroatian days start with a small letter."
+    },
+    "questions": [
+      {
+        "text": "U ___ sam umoran.",
+        "pl": "W środę jestem zmęczony.",
+        "en": "On Wednesday I am tired.",
+        "answer": "srijedu",
+        "wrong": ["srijeda", "srijedi"]
+      },
+      {
+        "text": "U ___ jedem ribu.",
+        "pl": "W piątek jem rybę.",
+        "en": "On Friday I eat fish.",
+        "answer": "petak",
+        "wrong": ["petku", "petka"]
+      },
+      {
+        "text": "U ___ sam u Zagrebu.",
+        "pl": "W sobotę jestem w Zagrzebiu.",
+        "en": "On Saturday I am in Zagreb.",
+        "answer": "subotu",
+        "wrong": ["subota", "suboti"]
+      },
+      {
+        "text": "Danas je ___.",
+        "pl": "Dzisiaj jest niedziela.",
+        "en": "Today is Sunday.",
+        "answer": "nedjelja",
+        "wrong": ["nedjelju", "nedjelji"]
+      },
+      {
+        "text": "U ___ pijemo kavu.",
+        "pl": "W niedzielę pijemy kawę.",
+        "en": "On Sunday we drink coffee.",
+        "answer": "nedjelju",
+        "wrong": ["nedjelja", "nedjelji"]
+      },
+      {
+        "text": "U ___ jedem meso.",
+        "pl": "W poniedziałek jem mięso.",
+        "en": "On Monday I eat meat.",
+        "answer": "ponedjeljak",
+        "wrong": ["ponedjeljku", "ponedjeljka"]
+      }
+    ]
+  },
+  {
+    "unit": "day-and-time",
+    "lesson": 4,
+    "title": {
+      "pl": "Dokąd? Idem u školu",
+      "en": "Where to? Idem u školu"
+    },
+    "rule": {
+      "pl": "Idę dokąd: u školu. Jestem gdzie: u školi.",
+      "en": "Going there: u školu. Being there: u školi."
+    },
+    "note": {
+      "pl": "Po **ići** (iść) żeńskie -a zmienia się w -u. Gdy już tam jesteś, w -i:\n\n| Dokąd? | Gdzie? |\n|---|---|\n| Idem u škol**u** | Ja sam u škol**i** |\n| Idem u kuhinj**u** | Ja sam u kuhinj**i** |\n| Idem na posao | Ja sam na posl**u** |\n\n**Ići**: ja idem, ti ideš, on ide.",
+      "en": "After **ići** (to go) feminine -a becomes -u. When you are already there, it becomes -i:\n\n| Where to? | Where? |\n|---|---|\n| Idem u škol**u** (school) | Ja sam u škol**i** |\n| Idem u kuhinj**u** (kitchen) | Ja sam u kuhinj**i** |\n| Idem na posao (work) | Ja sam na posl**u** |\n\n**Ići**: ja idem, ti ideš, on ide."
+    },
+    "questions": [
+      {
+        "text": "Idem u ___.",
+        "pl": "Idę do szkoły.",
+        "en": "I am going to school.",
+        "answer": "školu",
+        "wrong": ["školi", "škola"]
+      },
+      {
+        "text": "Moja sestra je u ___.",
+        "pl": "Moja siostra jest w szkole.",
+        "en": "My sister is at school.",
+        "answer": "školi",
+        "wrong": ["školu", "škola"]
+      },
+      {
+        "text": "Mačka ide u ___.",
+        "pl": "Kot idzie do kuchni.",
+        "en": "The cat is going to the kitchen.",
+        "answer": "kuhinju",
+        "wrong": ["kuhinji", "kuhinja"]
+      },
+      {
+        "text": "Majka je u ___.",
+        "pl": "Mama jest w kuchni.",
+        "en": "Mother is in the kitchen.",
+        "answer": "kuhinji",
+        "wrong": ["kuhinju", "kuhinja"]
+      },
+      {
+        "text": "Otac ide na ___.",
+        "pl": "Tata idzie do pracy.",
+        "en": "Father is going to work.",
+        "answer": "posao",
+        "wrong": ["poslu", "posla"]
+      },
+      {
+        "text": "Ja ___ u sobu.",
+        "pl": "Idę do pokoju.",
+        "en": "I am going to the room.",
+        "answer": "idem",
+        "wrong": ["ide", "ideš"]
+      }
+    ]
+  },
+  {
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "title": {
+      "pl": "Duży, duża, duże",
+      "en": "Big: velik, velika, veliko"
+    },
+    "rule": {
+      "pl": "Velik grad, velika ulica, veliko ime.",
+      "en": "Velik grad, velika ulica, veliko ime."
+    },
+    "note": {
+      "pl": "Przymiotnik pasuje do rzeczownika, jak po polsku:\n\n| Rodzaj | Przykład |\n|---|---|\n| męski | velik grad |\n| żeński | velik**a** ulica |\n| nijaki | velik**o** ime |\n\n**Mali** ma w męskim -i: *mali grad*, *mala ulica*, *malo ime*.",
+      "en": "The adjective matches the noun:\n\n| Gender | Example |\n|---|---|\n| masculine | velik grad (city) |\n| feminine | velik**a** ulica (street) |\n| neuter | velik**o** ime (name) |\n\n**Mali** (small) ends in -i with masculine words: *mali grad*, *mala ulica*, *malo ime*."
+    },
+    "questions": [
+      {
+        "text": "Crkva je vrlo ___.",
+        "pl": "Kościół jest bardzo duży.",
+        "en": "The church is very big.",
+        "answer": "velika",
+        "wrong": ["velik", "veliko"]
+      },
+      {
+        "text": "Trg je ___.",
+        "pl": "Plac jest duży.",
+        "en": "The square is big.",
+        "answer": "velik",
+        "wrong": ["velika", "veliko"]
+      },
+      {
+        "text": "Moja ulica je ___.",
+        "pl": "Moja ulica jest mała.",
+        "en": "My street is small.",
+        "answer": "mala",
+        "wrong": ["mali", "malo"]
+      },
+      {
+        "text": "Most je ___.",
+        "pl": "Most jest mały.",
+        "en": "The bridge is small.",
+        "answer": "mali",
+        "wrong": ["mala", "malo"]
+      },
+      {
+        "text": "Jaje je ___.",
+        "pl": "Jajko jest duże.",
+        "en": "The egg is big.",
+        "answer": "veliko",
+        "wrong": ["velik", "velika"]
+      },
+      {
+        "text": "Ljekarna je ___.",
+        "pl": "Apteka jest mała.",
+        "en": "The pharmacy is small.",
+        "answer": "mala",
+        "wrong": ["malo", "mali"]
+      }
+    ]
+  },
+  {
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "title": {
+      "pl": "Obok czego? Pored crkve",
+      "en": "Next to what? Pored crkve"
+    },
+    "rule": {
+      "pl": "Po ispred, iza i pored: -a zmienia się w -e, a męskie dostają -a.",
+      "en": "After ispred, iza and pored: -a becomes -e, masculine words add -a."
+    },
+    "note": {
+      "pl": "Tak jak po polsku „obok kościoła”, końcówka się zmienia:\n\n| Co? | Obok czego? |\n|---|---|\n| crkv**a** | pored crkv**e** |\n| škol**a** | ispred škol**e** |\n| most | iza most**a** |\n| park | pored park**a** |",
+      "en": "The ending changes after these words:\n\n| What? | Next to what? |\n|---|---|\n| crkv**a** (church) | pored crkv**e** |\n| škol**a** (school) | ispred škol**e** |\n| most (bridge) | iza most**a** |\n| park | pored park**a** |"
+    },
+    "questions": [
+      {
+        "text": "Trgovina je pored ___.",
+        "pl": "Sklep jest obok kościoła.",
+        "en": "The shop is next to the church.",
+        "answer": "crkve",
+        "wrong": ["crkva", "crkvu"]
+      },
+      {
+        "text": "Pas je ispred ___.",
+        "pl": "Pies jest przed domem.",
+        "en": "The dog is in front of the house.",
+        "answer": "kuće",
+        "wrong": ["kuću", "kuća"]
+      },
+      {
+        "text": "Trg je iza ___.",
+        "pl": "Plac jest za mostem.",
+        "en": "The square is behind the bridge.",
+        "answer": "mosta",
+        "wrong": ["most", "mostu"]
+      },
+      {
+        "text": "Ljekarna je pored ___.",
+        "pl": "Apteka jest obok szkoły.",
+        "en": "The pharmacy is next to the school.",
+        "answer": "škole",
+        "wrong": ["školu", "škola"]
+      },
+      {
+        "text": "Mačka je iza ___.",
+        "pl": "Kot jest za krzesłem.",
+        "en": "The cat is behind the chair.",
+        "answer": "stolice",
+        "wrong": ["stolica", "stolicu"]
+      },
+      {
+        "text": "Stolica je ispred ___.",
+        "pl": "Krzesło jest przed oknem.",
+        "en": "The chair is in front of the window.",
+        "answer": "prozora",
+        "wrong": ["prozor", "prozoru"]
+      }
+    ]
+  },
+  {
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "title": {
+      "pl": "Szukam, wiem: tražim, znam",
+      "en": "I look for, I know: tražim, znam"
+    },
+    "rule": {
+      "pl": "Tražiti: tražim, tražiš, traži. Znati: znam, znaš, zna.",
+      "en": "Tražiti: tražim, tražiš, traži. Znati: znam, znaš, zna."
+    },
+    "note": {
+      "pl": "Dwa częste wzory:\n\n|  | tražiti | znati |\n|---|---|---|\n| ja | tražim | znam |\n| ti | tražiš | znaš |\n| on, ona | traži | zna |\n\nPrzeczenie: samo **ne** przed czasownikiem, *ne znam* (nie wiem).",
+      "en": "Two common patterns:\n\n|  | tražiti (look for) | znati (know) |\n|---|---|---|\n| ja | tražim | znam |\n| ti | tražiš | znaš |\n| on, ona | traži | zna |\n\nTo say no, put **ne** before the verb: *ne znam* (I do not know)."
+    },
+    "questions": [
+      {
+        "text": "Ja ___ ljekarnu.",
+        "pl": "Szukam apteki.",
+        "en": "I am looking for a pharmacy.",
+        "answer": "tražim",
+        "wrong": ["tražiš", "traži"]
+      },
+      {
+        "text": "___ li gdje je most?",
+        "pl": "Czy wiesz, gdzie jest most?",
+        "en": "Do you know where the bridge is?",
+        "answer": "Znaš",
+        "wrong": ["Znam", "Zna"]
+      },
+      {
+        "text": "On ne ___ put.",
+        "pl": "On nie zna drogi.",
+        "en": "He does not know the way.",
+        "answer": "zna",
+        "wrong": ["znam", "znaš"]
+      },
+      {
+        "text": "Što ti ___?",
+        "pl": "Czego szukasz?",
+        "en": "What are you looking for?",
+        "answer": "tražiš",
+        "wrong": ["tražim", "traži"]
+      },
+      {
+        "text": "Ana ___ hotel.",
+        "pl": "Ana szuka hotelu.",
+        "en": "Ana is looking for a hotel.",
+        "answer": "traži",
+        "wrong": ["tražim", "tražiš"]
+      },
+      {
+        "text": "Ja ne ___ put.",
+        "pl": "Nie znam drogi.",
+        "en": "I do not know the way.",
+        "answer": "znam",
+        "wrong": ["zna", "znaš"]
+      }
+    ]
+  },
+  {
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "title": {
+      "pl": "Otwarty, otwarta, otwarte",
+      "en": "Open: otvoren, otvorena, otvoreno"
+    },
+    "rule": {
+      "pl": "Muzej je otvoren, banka je otvorena, kino je otvoreno.",
+      "en": "Muzej je otvoren, banka je otvorena, kino je otvoreno."
+    },
+    "note": {
+      "pl": "Rodzaj bywa inny niż po polsku:\n\n| Po polsku | Po chorwacku |\n|---|---|\n| muzeum jest otwarte | muzej je otvoren |\n| bank jest otwarty | banka je otvoren**a** |\n| drzwi są otwarte | vrata su otvoren**a** |\n\nPatrz na chorwackie słowo, nie na polskie.",
+      "en": "Look at the ending of the noun:\n\n| Noun | Open |\n|---|---|\n| muzej (museum) | muzej je otvoren |\n| banka (bank) | banka je otvoren**a** |\n| vrata (door, plural) | vrata su otvoren**a** |"
+    },
+    "questions": [
+      {
+        "text": "Muzej je ___.",
+        "pl": "Muzeum jest otwarte.",
+        "en": "The museum is open.",
+        "answer": "otvoren",
+        "wrong": ["otvorena", "otvoreno"]
+      },
+      {
+        "text": "Banka je ___.",
+        "pl": "Bank jest zamknięty.",
+        "en": "The bank is closed.",
+        "answer": "zatvorena",
+        "wrong": ["zatvoren", "zatvoreno"]
+      },
+      {
+        "text": "Pošta je ___.",
+        "pl": "Poczta jest otwarta.",
+        "en": "The post office is open.",
+        "answer": "otvorena",
+        "wrong": ["otvoren", "otvoreno"]
+      },
+      {
+        "text": "Park je ___.",
+        "pl": "Park jest zamknięty.",
+        "en": "The park is closed.",
+        "answer": "zatvoren",
+        "wrong": ["zatvorena", "zatvoreno"]
+      },
+      {
+        "text": "Trgovina je ___.",
+        "pl": "Sklep jest otwarty.",
+        "en": "The shop is open.",
+        "answer": "otvorena",
+        "wrong": ["otvoreno", "otvoren"]
+      },
+      {
+        "text": "Prozor je ___.",
+        "pl": "Okno jest zamknięte.",
+        "en": "The window is closed.",
+        "answer": "zatvoren",
+        "wrong": ["zatvoreno", "zatvorena"]
+      }
+    ]
+  },
+  {
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "title": {
+      "pl": "Kosztuje, kosztują",
+      "en": "It costs, they cost"
+    },
+    "rule": {
+      "pl": "Jedna rzecz: košta. Kilka rzeczy: koštaju.",
+      "en": "One thing: košta. Many things: koštaju."
+    },
+    "note": {
+      "pl": "| Ile? | Przykład |\n|---|---|\n| jedna rzecz | Koliko **košta** kava? |\n| kilka rzeczy | Koliko **koštaju** jabuke? |\n\n**Hlače** i **vrata** są zawsze w liczbie mnogiej, jak po polsku: *Koliko koštaju hlače?*\n\nCeny: *jedan euro*, *dva eura*, *pet eura*.",
+      "en": "| How many? | Example |\n|---|---|\n| one thing | Koliko **košta** kava? |\n| many things | Koliko **koštaju** jabuke? |\n\n**Hlače** (trousers) are always plural: *Koliko koštaju hlače?*\n\nPrices: *jedan euro*, *dva eura*, *pet eura*."
+    },
+    "questions": [
+      {
+        "text": "Koliko ___ kava?",
+        "pl": "Ile kosztuje kawa?",
+        "en": "How much does the coffee cost?",
+        "answer": "košta",
+        "wrong": ["koštaju", "koštam"]
+      },
+      {
+        "text": "Koliko ___ hlače?",
+        "pl": "Ile kosztują spodnie?",
+        "en": "How much do the trousers cost?",
+        "answer": "koštaju",
+        "wrong": ["košta", "koštaš"]
+      },
+      {
+        "text": "Kruh ___ dva eura.",
+        "pl": "Chleb kosztuje dwa euro.",
+        "en": "The bread costs two euros.",
+        "answer": "košta",
+        "wrong": ["koštaju", "koštaš"]
+      },
+      {
+        "text": "Koliko ___ jabuke?",
+        "pl": "Ile kosztują jabłka?",
+        "en": "How much do the apples cost?",
+        "answer": "koštaju",
+        "wrong": ["košta", "koštamo"]
+      },
+      {
+        "text": "Čaj košta jedan ___.",
+        "pl": "Herbata kosztuje jedno euro.",
+        "en": "The tea costs one euro.",
+        "answer": "euro",
+        "wrong": ["eura", "euru"]
+      },
+      {
+        "text": "Voda košta tri ___.",
+        "pl": "Woda kosztuje trzy euro.",
+        "en": "The water costs three euros.",
+        "answer": "eura",
+        "wrong": ["euro", "euru"]
+      }
+    ]
+  },
+  {
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "title": {
+      "pl": "Jeden but, dwa buty: liczba mnoga",
+      "en": "One shoe, many shoes"
+    },
+    "rule": {
+      "pl": "Żeńskie -a zmienia się w -e, męskie dostają -i, nijakie -a.",
+      "en": "Feminine -a becomes -e, masculine words add -i, neuter ones end in -a."
+    },
+    "note": {
+      "pl": "| Jeden | Kilka |\n|---|---|\n| cipel**a** | cipel**e** |\n| majic**a** | majic**e** |\n| prozor | prozor**i** |\n| jaj**e** | jaj**a** |\n\nKrótkie męskie słowa dostają -ovi: *grad*, *gradovi*.",
+      "en": "| One | Many |\n|---|---|\n| cipel**a** (shoe) | cipel**e** |\n| majic**a** (T-shirt) | majic**e** |\n| prozor (window) | prozor**i** |\n| jaj**e** (egg) | jaj**a** |\n\nShort masculine words get -ovi: *grad* (city), *gradovi*."
+    },
+    "questions": [
+      {
+        "text": "Gdje su moje ___?",
+        "pl": "Gdzie są moje buty?",
+        "en": "Where are my shoes?",
+        "answer": "cipele",
+        "wrong": ["cipela", "cipelu"]
+      },
+      {
+        "text": "Moje ___ su male.",
+        "pl": "Moje koszulki są małe.",
+        "en": "My T-shirts are small.",
+        "answer": "majice",
+        "wrong": ["majica", "majicu"]
+      },
+      {
+        "text": "___ su velike.",
+        "pl": "Sukienki są duże.",
+        "en": "The dresses are big.",
+        "answer": "Haljine",
+        "wrong": ["Haljina", "Haljinu"]
+      },
+      {
+        "text": "___ su otvoreni.",
+        "pl": "Okna są otwarte.",
+        "en": "The windows are open.",
+        "answer": "Prozori",
+        "wrong": ["Prozor", "Prozora"]
+      },
+      {
+        "text": "___ su na stolu.",
+        "pl": "Jajka są na stole.",
+        "en": "The eggs are on the table.",
+        "answer": "Jaja",
+        "wrong": ["Jaje", "Jaju"]
+      },
+      {
+        "text": "___ su ovdje.",
+        "pl": "Koty są tutaj.",
+        "en": "The cats are here.",
+        "answer": "Mačke",
+        "wrong": ["Mačka", "Mačku"]
+      }
+    ]
+  },
+  {
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "title": {
+      "pl": "Czerwony, czerwona, czerwone",
+      "en": "Red: crven, crvena, crveno"
+    },
+    "rule": {
+      "pl": "Kolor ma końcówkę rzeczy: crven kaput, crvena kapa, crveno jaje.",
+      "en": "The colour matches the thing: crven kaput, crvena kapa, crveno jaje."
+    },
+    "note": {
+      "pl": "| Rodzaj | Przykład |\n|---|---|\n| męski | crven kaput |\n| żeński | crven**a** kapa |\n| nijaki | crven**o** jaje |\n\nW **bijel** i **zelen** jest tak samo: *bijel*, *bijela*, *bijelo*.",
+      "en": "| Gender | Example |\n|---|---|\n| masculine | crven kaput (coat) |\n| feminine | crven**a** kapa (cap) |\n| neuter | crven**o** jaje (egg) |\n\nThe other colours work the same way: *bijel*, *bijela*, *bijelo*."
+    },
+    "questions": [
+      {
+        "text": "Moja kapa je ___.",
+        "pl": "Moja czapka jest czerwona.",
+        "en": "My cap is red.",
+        "answer": "crvena",
+        "wrong": ["crven", "crveno"]
+      },
+      {
+        "text": "Kaput je ___.",
+        "pl": "Płaszcz jest niebieski.",
+        "en": "The coat is blue.",
+        "answer": "plav",
+        "wrong": ["plava", "plavo"]
+      },
+      {
+        "text": "Mlijeko je ___.",
+        "pl": "Mleko jest białe.",
+        "en": "Milk is white.",
+        "answer": "bijelo",
+        "wrong": ["bijel", "bijela"]
+      },
+      {
+        "text": "Sir je ___.",
+        "pl": "Ser jest żółty.",
+        "en": "The cheese is yellow.",
+        "answer": "žut",
+        "wrong": ["žuta", "žuto"]
+      },
+      {
+        "text": "Haljina je ___.",
+        "pl": "Sukienka jest zielona.",
+        "en": "The dress is green.",
+        "answer": "zelena",
+        "wrong": ["zelen", "zeleno"]
+      },
+      {
+        "text": "Pas je ___.",
+        "pl": "Pies jest czarny.",
+        "en": "The dog is black.",
+        "answer": "crn",
+        "wrong": ["crna", "crno"]
+      }
+    ]
+  },
+  {
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "title": {
+      "pl": "Kupuję nową torbę",
+      "en": "I am buying a new bag"
+    },
+    "rule": {
+      "pl": "Gdy coś kupujesz albo nosisz: nova torba, novu torbu.",
+      "en": "When you buy or wear something: nova torba, novu torbu."
+    },
+    "note": {
+      "pl": "Przy żeńskich słowach zmieniają się obie końcówki:\n\n| Co to? | Co kupuję? |\n|---|---|\n| nov**a** torb**a** | nov**u** torb**u** |\n| lijep**a** haljin**a** | lijep**u** haljin**u** |\n| nov kaput | nov kaput |\n\nMęskie rzeczy zostają bez zmian.",
+      "en": "With feminine words both endings change:\n\n| What is it? | What am I buying? |\n|---|---|\n| nov**a** torb**a** (bag) | nov**u** torb**u** |\n| lijep**a** haljin**a** (dress) | lijep**u** haljin**u** |\n| nov kaput (coat) | nov kaput |\n\nMasculine things stay the same."
+    },
+    "questions": [
+      {
+        "text": "Kupujem ___ torbu.",
+        "pl": "Kupuję nową torbę.",
+        "en": "I am buying a new bag.",
+        "answer": "novu",
+        "wrong": ["nova", "novo"]
+      },
+      {
+        "text": "Nosim bijelu ___.",
+        "pl": "Noszę białą koszulkę.",
+        "en": "I am wearing a white T-shirt.",
+        "answer": "majicu",
+        "wrong": ["majica", "majice"]
+      },
+      {
+        "text": "Ana nosi ___ haljinu.",
+        "pl": "Ana nosi ładną sukienkę.",
+        "en": "Ana is wearing a pretty dress.",
+        "answer": "lijepu",
+        "wrong": ["lijepa", "lijepo"]
+      },
+      {
+        "text": "Kupujem ___ kaput.",
+        "pl": "Kupuję nowy płaszcz.",
+        "en": "I am buying a new coat.",
+        "answer": "nov",
+        "wrong": ["nova", "novu"]
+      },
+      {
+        "text": "To je ___ torba.",
+        "pl": "To jest stara torba.",
+        "en": "This is an old bag.",
+        "answer": "stara",
+        "wrong": ["staru", "star"]
+      },
+      {
+        "text": "Dječak nosi crvenu ___.",
+        "pl": "Chłopiec nosi czerwoną czapkę.",
+        "en": "The boy is wearing a red cap.",
+        "answer": "kapu",
+        "wrong": ["kapa", "kape"]
+      }
+    ]
+  },
+  {
+    "unit": "school-and-work",
+    "lesson": 1,
+    "title": {
+      "pl": "Uczę się: učim, učiš, uči",
+      "en": "I learn: učim, učiš, uči"
+    },
+    "rule": {
+      "pl": "Ja učim, ti učiš, on uči, mi učimo.",
+      "en": "Ja učim, ti učiš, on uči, mi učimo."
+    },
+    "note": {
+      "pl": "Czasowniki na **-iti** mają w środku -i:\n\n| Kto? | učiti |\n|---|---|\n| ja | uč**im** |\n| ti | uč**iš** |\n| on, ona | uč**i** |\n| mi | uč**imo** |\n\nPo polsku „uczę **się**”, po chorwacku bez „się”: *Učim jezik*.",
+      "en": "Verbs in **-iti** keep the -i:\n\n| Who? | učiti (learn) |\n|---|---|\n| ja | uč**im** |\n| ti | uč**iš** |\n| on, ona | uč**i** |\n| mi | uč**imo** |"
+    },
+    "questions": [
+      {
+        "text": "Ja ___ novi jezik.",
+        "pl": "Uczę się nowego języka.",
+        "en": "I am learning a new language.",
+        "answer": "učim",
+        "wrong": ["učiš", "uči"]
+      },
+      {
+        "text": "Što ti ___?",
+        "pl": "Czego się uczysz?",
+        "en": "What are you learning?",
+        "answer": "učiš",
+        "wrong": ["učim", "uči"]
+      },
+      {
+        "text": "Ana ___ u školi.",
+        "pl": "Ana uczy się w szkole.",
+        "en": "Ana is learning at school.",
+        "answer": "uči",
+        "wrong": ["učim", "učiš"]
+      },
+      {
+        "text": "Moj otac ___ u banci.",
+        "pl": "Mój tata pracuje w banku.",
+        "en": "My father works in a bank.",
+        "answer": "radi",
+        "wrong": ["radim", "radiš"]
+      },
+      {
+        "text": "Mi ___ jezik.",
+        "pl": "Uczymy się języka.",
+        "en": "We are learning a language.",
+        "answer": "učimo",
+        "wrong": ["učim", "uči"]
+      },
+      {
+        "text": "Ti ne ___ danas.",
+        "pl": "Nie pracujesz dzisiaj.",
+        "en": "You are not working today.",
+        "answer": "radiš",
+        "wrong": ["radim", "radi"]
+      }
+    ]
+  },
+  {
+    "unit": "school-and-work",
+    "lesson": 2,
+    "title": {
+      "pl": "Jestem kucharzem",
+      "en": "I am a cook"
+    },
+    "rule": {
+      "pl": "Po „jestem” zawód się nie zmienia: ja sam kuhar.",
+      "en": "Just say ja sam and the job: ja sam kuhar."
+    },
+    "note": {
+      "pl": "Po polsku „jestem kucharz**em**”, po chorwacku prosto: *Ja sam kuhar*.\n\n| On | Ona |\n|---|---|\n| učitelj | učitelj**ica** |\n| liječnik | liječn**ica** |\n| konobar | konobar**ica** |\n| kuhar | kuhar**ica** |",
+      "en": "Say *Ja sam kuhar* (I am a cook), without a word for *a*. Women have their own forms:\n\n| He | She |\n|---|---|\n| učitelj (teacher) | učitelj**ica** |\n| liječnik (doctor) | liječn**ica** |\n| konobar (waiter) | konobar**ica** |\n| kuhar (cook) | kuhar**ica** |"
+    },
+    "questions": [
+      {
+        "text": "Moj brat je ___.",
+        "pl": "Mój brat jest kucharzem.",
+        "en": "My brother is a cook.",
+        "answer": "kuhar",
+        "wrong": ["kuharom", "kuhara"]
+      },
+      {
+        "text": "Moja majka je ___.",
+        "pl": "Moja mama jest nauczycielką.",
+        "en": "My mother is a teacher.",
+        "answer": "učiteljica",
+        "wrong": ["učitelj", "učiteljicu"]
+      },
+      {
+        "text": "On je ___.",
+        "pl": "On jest kierowcą.",
+        "en": "He is a driver.",
+        "answer": "vozač",
+        "wrong": ["vozačem", "vozača"]
+      },
+      {
+        "text": "Ona je ___.",
+        "pl": "Ona jest kelnerką.",
+        "en": "She is a waitress.",
+        "answer": "konobarica",
+        "wrong": ["konobar", "konobaricu"]
+      },
+      {
+        "text": "Moj otac je ___.",
+        "pl": "Mój tata jest lekarzem.",
+        "en": "My father is a doctor.",
+        "answer": "liječnik",
+        "wrong": ["liječnica", "liječnikom"]
+      },
+      {
+        "text": "Ana je ___.",
+        "pl": "Ana jest lekarką.",
+        "en": "Ana is a doctor.",
+        "answer": "liječnica",
+        "wrong": ["liječnik", "liječnicu"]
+      }
+    ]
+  },
+  {
+    "unit": "school-and-work",
+    "lesson": 3,
+    "title": {
+      "pl": "Piszę: pišem, a nie „pisam”",
+      "en": "I write: pišem"
+    },
+    "rule": {
+      "pl": "Pisati: pišem, pišeš, piše. Zamiast s jest š.",
+      "en": "Pisati: pišem, pišeš, piše. The s becomes š."
+    },
+    "note": {
+      "pl": "Jak po polsku pisać, pi**sz**ę:\n\n| Kto? | pisati | slušati |\n|---|---|---|\n| ja | piš**em** | sluš**am** |\n| ti | piš**eš** | sluš**aš** |\n| on, ona | piš**e** | sluš**a** |",
+      "en": "In **pisati** the s becomes š. **Slušati** is regular:\n\n| Who? | pisati (write) | slušati (listen) |\n|---|---|---|\n| ja | piš**em** | sluš**am** |\n| ti | piš**eš** | sluš**aš** |\n| on, ona | piš**e** | sluš**a** |"
+    },
+    "questions": [
+      {
+        "text": "Ja ___ poruku.",
+        "pl": "Piszę wiadomość.",
+        "en": "I am writing a message.",
+        "answer": "pišem",
+        "wrong": ["pišeš", "piše"]
+      },
+      {
+        "text": "Kako se ___ ta riječ?",
+        "pl": "Jak się pisze to słowo?",
+        "en": "How do you write that word?",
+        "answer": "piše",
+        "wrong": ["pišem", "pišeš"]
+      },
+      {
+        "text": "Student ___.",
+        "pl": "Student słucha.",
+        "en": "The student is listening.",
+        "answer": "sluša",
+        "wrong": ["slušam", "slušaš"]
+      },
+      {
+        "text": "Što ti ___?",
+        "pl": "Co piszesz?",
+        "en": "What are you writing?",
+        "answer": "pišeš",
+        "wrong": ["pišem", "piše"]
+      },
+      {
+        "text": "Ja te ___.",
+        "pl": "Słucham cię.",
+        "en": "I am listening to you.",
+        "answer": "slušam",
+        "wrong": ["slušaš", "sluša"]
+      },
+      {
+        "text": "Učitelj ___ na stolu.",
+        "pl": "Nauczyciel pisze na stole.",
+        "en": "The teacher is writing on the table.",
+        "answer": "piše",
+        "wrong": ["pišeš", "pišem"]
+      }
+    ]
+  },
+  {
+    "unit": "school-and-work",
+    "lesson": 4,
+    "title": {
+      "pl": "Mam, nie mam: imam, nemam",
+      "en": "I have, I do not have"
+    },
+    "rule": {
+      "pl": "Imam zmienia się w nemam, jednym słowem.",
+      "en": "Imam becomes nemam, in one word."
+    },
+    "note": {
+      "pl": "Zwykle **ne** stoi osobno (*ne znam*), ale tu powstaje jedno słowo:\n\n|  | mam | nie mam |\n|---|---|---|\n| ja | imam | **nemam** |\n| ti | imaš | **nemaš** |\n| on, ona | ima | **nema** |\n\nPo *nemam* rzecz ma zwykle tę samą formę co po *imam*: *imam adresu*, *nemam adresu*.",
+      "en": "**Ne** usually stands alone (*ne znam*), but here it becomes one word:\n\n|  | have | do not have |\n|---|---|---|\n| ja | imam | **nemam** |\n| ti | imaš | **nemaš** |\n| on, ona | ima | **nema** |"
+    },
+    "questions": [
+      {
+        "text": "Ja ___ adresu.",
+        "pl": "Nie mam adresu.",
+        "en": "I do not have the address.",
+        "answer": "nemam",
+        "wrong": ["nema", "nemaš"]
+      },
+      {
+        "text": "Ana ___ telefon.",
+        "pl": "Ana nie ma telefonu.",
+        "en": "Ana does not have a phone.",
+        "answer": "nema",
+        "wrong": ["nemam", "nemaš"]
+      },
+      {
+        "text": "Zašto ___ olovku?",
+        "pl": "Dlaczego nie masz ołówka?",
+        "en": "Why do you not have a pencil?",
+        "answer": "nemaš",
+        "wrong": ["nemam", "nema"]
+      },
+      {
+        "text": "Ja ___ pitanje.",
+        "pl": "Mam pytanie.",
+        "en": "I have a question.",
+        "answer": "imam",
+        "wrong": ["imaš", "ima"]
+      },
+      {
+        "text": "Moj brat ___ računalo.",
+        "pl": "Mój brat ma komputer.",
+        "en": "My brother has a computer.",
+        "answer": "ima",
+        "wrong": ["imam", "imaš"]
+      },
+      {
+        "text": "___ li moj broj?",
+        "pl": "Czy masz mój numer?",
+        "en": "Do you have my number?",
+        "answer": "Imaš",
+        "wrong": ["Imam", "Ima"]
+      }
+    ]
+  },
+  {
+    "unit": "free-time",
+    "lesson": 1,
+    "title": {
+      "pl": "Oglądam: gledam, gledaš, gleda",
+      "en": "I watch: gledam, gledaš, gleda"
+    },
+    "rule": {
+      "pl": "Ja gledam, ti gledaš, on gleda, mi gledamo.",
+      "en": "Ja gledam, ti gledaš, on gleda, mi gledamo."
+    },
+    "note": {
+      "pl": "Wiele czasowników na **-ati** ma -a w każdej formie:\n\n| Kto? | gledati | igrati |\n|---|---|---|\n| ja | gled**am** | igr**am** |\n| ti | gled**aš** | igr**aš** |\n| on, ona | gled**a** | igr**a** |\n| mi | gled**amo** | igr**amo** |",
+      "en": "Many verbs in **-ati** keep the -a:\n\n| Who? | gledati (watch) | igrati (play) |\n|---|---|---|\n| ja | gled**am** | igr**am** |\n| ti | gled**aš** | igr**aš** |\n| on, ona | gled**a** | igr**a** |\n| mi | gled**amo** | igr**amo** |"
+    },
+    "questions": [
+      {
+        "text": "Ja ___ film.",
+        "pl": "Oglądam film.",
+        "en": "I am watching a film.",
+        "answer": "gledam",
+        "wrong": ["gledaš", "gleda"]
+      },
+      {
+        "text": "Mi ___ nogomet.",
+        "pl": "Gramy w piłkę nożną.",
+        "en": "We play football.",
+        "answer": "igramo",
+        "wrong": ["igram", "igra"]
+      },
+      {
+        "text": "Što ti ___?",
+        "pl": "Co oglądasz?",
+        "en": "What are you watching?",
+        "answer": "gledaš",
+        "wrong": ["gledam", "gleda"]
+      },
+      {
+        "text": "Dječak ___ nogomet.",
+        "pl": "Chłopiec gra w piłkę nożną.",
+        "en": "The boy is playing football.",
+        "answer": "igra",
+        "wrong": ["igram", "igraš"]
+      },
+      {
+        "text": "Ana ___ glazbu.",
+        "pl": "Ana słucha muzyki.",
+        "en": "Ana is listening to music.",
+        "answer": "sluša",
+        "wrong": ["slušam", "slušaš"]
+      },
+      {
+        "text": "Mi ___ film.",
+        "pl": "Oglądamy film.",
+        "en": "We are watching a film.",
+        "answer": "gledamo",
+        "wrong": ["gleda", "gledaš"]
+      }
+    ]
+  },
+  {
+    "unit": "free-time",
+    "lesson": 2,
+    "title": {
+      "pl": "My i wy: -mo, -te",
+      "en": "We and you: -mo, -te"
+    },
+    "rule": {
+      "pl": "Mi igramo, vi igrate.",
+      "en": "Mi igramo, vi igrate."
+    },
+    "note": {
+      "pl": "Do formy „on” dodaj **-mo** albo **-te**:\n\n| on, ona | mi | vi |\n|---|---|---|\n| igra | igra**mo** | igra**te** |\n| trči | trči**mo** | trči**te** |\n| vozi | vozi**mo** | vozi**te** |\n\n**Vi** to „wy”, a także grzeczne „pan, pani”.",
+      "en": "Take the form for *he* and add **-mo** or **-te**:\n\n| on, ona | mi (we) | vi (you) |\n|---|---|---|\n| igra | igra**mo** | igra**te** |\n| trči | trči**mo** | trči**te** |\n| vozi | vozi**mo** | vozi**te** |\n\n**Vi** means *you* for many people and is also the polite form."
+    },
+    "questions": [
+      {
+        "text": "Mi ___ u parku.",
+        "pl": "Biegamy w parku.",
+        "en": "We are running in the park.",
+        "answer": "trčimo",
+        "wrong": ["trčite", "trči"]
+      },
+      {
+        "text": "Vi ___ nogomet.",
+        "pl": "Gracie w piłkę nożną.",
+        "en": "You are playing football.",
+        "answer": "igrate",
+        "wrong": ["igramo", "igra"]
+      },
+      {
+        "text": "Mi ___ bicikl.",
+        "pl": "Jeździmy na rowerze.",
+        "en": "We are riding a bicycle.",
+        "answer": "vozimo",
+        "wrong": ["vozite", "vozi"]
+      },
+      {
+        "text": "___ li vi dobro?",
+        "pl": "Czy dobrze pływacie?",
+        "en": "Do you swim well?",
+        "answer": "Plivate",
+        "wrong": ["Plivamo", "Pliva"]
+      },
+      {
+        "text": "Mi ___ sport.",
+        "pl": "Lubimy sport.",
+        "en": "We like sport.",
+        "answer": "volimo",
+        "wrong": ["volite", "voli"]
+      },
+      {
+        "text": "Vi ___ kavu.",
+        "pl": "Pijecie kawę.",
+        "en": "You are drinking coffee.",
+        "answer": "pijete",
+        "wrong": ["pijemo", "pije"]
+      }
+    ]
+  },
+  {
+    "unit": "free-time",
+    "lesson": 3,
+    "title": {
+      "pl": "Lubię tańczyć",
+      "en": "I like dancing"
+    },
+    "rule": {
+      "pl": "Po volim czasownik jest w formie ze słownika: volim plesati.",
+      "en": "After volim use the dictionary form: volim plesati."
+    },
+    "note": {
+      "pl": "Tak samo jak po polsku „lubię tańczyć”:\n\n- *Volim **plesati**.* (Lubię tańczyć.)\n- *Ne volim **pjevati**.* (Nie lubię śpiewać.)\n- *Želim **ići** u kino.* (Chcę iść do kina.)",
+      "en": "The second verb stays in its dictionary form:\n\n- *Volim **plesati**.* (I like dancing.)\n- *Ne volim **pjevati**.* (I do not like singing.)\n- *Želim **ići** u kino.* (I want to go to the cinema.)"
+    },
+    "questions": [
+      {
+        "text": "Volim ___.",
+        "pl": "Lubię tańczyć.",
+        "en": "I like dancing.",
+        "answer": "plesati",
+        "wrong": ["plešem", "pleše"]
+      },
+      {
+        "text": "Moja sestra voli ___.",
+        "pl": "Moja siostra lubi śpiewać.",
+        "en": "My sister likes singing.",
+        "answer": "pjevati",
+        "wrong": ["pjeva", "pjevam"]
+      },
+      {
+        "text": "Želim ___ u kino.",
+        "pl": "Chcę iść do kina.",
+        "en": "I want to go to the cinema.",
+        "answer": "ići",
+        "wrong": ["idem", "ide"]
+      },
+      {
+        "text": "Voliš li ___?",
+        "pl": "Czy lubisz pływać?",
+        "en": "Do you like swimming?",
+        "answer": "plivati",
+        "wrong": ["plivaš", "pliva"]
+      },
+      {
+        "text": "Ne volim ___.",
+        "pl": "Nie lubię biegać.",
+        "en": "I do not like running.",
+        "answer": "trčati",
+        "wrong": ["trčim", "trči"]
+      },
+      {
+        "text": "On želi ___ film.",
+        "pl": "On chce oglądać film.",
+        "en": "He wants to watch a film.",
+        "answer": "gledati",
+        "wrong": ["gleda", "gledam"]
+      }
+    ]
+  },
+  {
+    "unit": "free-time",
+    "lesson": 4,
+    "title": {
+      "pl": "Rysuję psa, rysuję most",
+      "en": "Drawing a dog, drawing a bridge"
+    },
+    "rule": {
+      "pl": "Męskie osoby i zwierzęta: -a. Rzeczy bez zmian.",
+      "en": "Masculine people and animals add -a. Things stay the same."
+    },
+    "note": {
+      "pl": "Działa jak po polsku:\n\n| Kto? Co? | Rysuję |\n|---|---|\n| pas | crtam ps**a** |\n| brat | crtam brat**a** |\n| most | crtam most |\n| mačk**a** | crtam mačk**u** |",
+      "en": "Masculine words change only for people and animals:\n\n| Who? What? | I am drawing |\n|---|---|\n| pas (dog) | crtam ps**a** |\n| brat (brother) | crtam brat**a** |\n| most (bridge) | crtam most |\n| mačk**a** (cat) | crtam mačk**u** |"
+    },
+    "questions": [
+      {
+        "text": "Djevojčica crta ___.",
+        "pl": "Dziewczynka rysuje psa.",
+        "en": "The girl is drawing a dog.",
+        "answer": "psa",
+        "wrong": ["pas", "psu"]
+      },
+      {
+        "text": "Crtam ___.",
+        "pl": "Rysuję most.",
+        "en": "I am drawing a bridge.",
+        "answer": "most",
+        "wrong": ["mosta", "mostu"]
+      },
+      {
+        "text": "Imam ___.",
+        "pl": "Mam brata.",
+        "en": "I have a brother.",
+        "answer": "brata",
+        "wrong": ["brat", "bratu"]
+      },
+      {
+        "text": "Crtaš li ___?",
+        "pl": "Czy rysujesz kota?",
+        "en": "Are you drawing a cat?",
+        "answer": "mačku",
+        "wrong": ["mačka", "mačke"]
+      },
+      {
+        "text": "Gledam ___.",
+        "pl": "Oglądam film.",
+        "en": "I am watching a film.",
+        "answer": "film",
+        "wrong": ["filma", "filmu"]
+      },
+      {
+        "text": "Slušam ___.",
+        "pl": "Słucham nauczyciela.",
+        "en": "I am listening to the teacher.",
+        "answer": "učitelja",
+        "wrong": ["učitelj", "učitelju"]
+      }
+    ]
+  },
+  {
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "title": {
+      "pl": "Jest zimno: hladno je",
+      "en": "It is cold: hladno je"
+    },
+    "rule": {
+      "pl": "O pogodzie: hladno, toplo, vruće. Z rzeczą: hladan vjetar.",
+      "en": "For weather: hladno, toplo, vruće. With a thing: hladan vjetar."
+    },
+    "note": {
+      "pl": "Gdy mówisz ogólnie, słowo kończy się na -o albo -e. Przy rzeczy pasuje do jej rodzaju:\n\n| Ogólnie | Z rzeczą |\n|---|---|\n| Hladn**o** je. | Vjetar je hlad**an**. |\n| Topl**o** je. | Voda je topl**a**. |\n| Vruć**e** je. | Kava je vruć**a**. |",
+      "en": "In general, the word ends in -o or -e. With a thing it matches the thing:\n\n| In general | With a thing |\n|---|---|\n| Hladn**o** je. (It is cold.) | Vjetar je hlad**an**. (wind) |\n| Topl**o** je. (It is warm.) | Voda je topl**a**. (water) |\n| Vruć**e** je. (It is hot.) | Kava je vruć**a**. (coffee) |"
+    },
+    "questions": [
+      {
+        "text": "Danas je ___.",
+        "pl": "Dzisiaj jest zimno.",
+        "en": "It is cold today.",
+        "answer": "hladno",
+        "wrong": ["hladan", "hladna"]
+      },
+      {
+        "text": "Voda je ___.",
+        "pl": "Woda jest ciepła.",
+        "en": "The water is warm.",
+        "answer": "topla",
+        "wrong": ["toplo", "topao"]
+      },
+      {
+        "text": "Vjetar je ___.",
+        "pl": "Wiatr jest zimny.",
+        "en": "The wind is cold.",
+        "answer": "hladan",
+        "wrong": ["hladno", "hladna"]
+      },
+      {
+        "text": "Danas je vrlo ___.",
+        "pl": "Dzisiaj jest bardzo gorąco.",
+        "en": "It is very hot today.",
+        "answer": "vruće",
+        "wrong": ["vruć", "vruća"]
+      },
+      {
+        "text": "Zima je ___.",
+        "pl": "Zima jest zimna.",
+        "en": "Winter is cold.",
+        "answer": "hladna",
+        "wrong": ["hladno", "hladan"]
+      },
+      {
+        "text": "Čaj je ___.",
+        "pl": "Herbata jest ciepła.",
+        "en": "The tea is warm.",
+        "answer": "topao",
+        "wrong": ["topla", "toplo"]
+      }
+    ]
+  },
+  {
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "title": {
+      "pl": "Latem, zimą: ljeti, zimi",
+      "en": "In summer, in winter: ljeti, zimi"
+    },
+    "rule": {
+      "pl": "Ljeti i zimi to jedno słowo. Wiosną i jesienią: u proljeće, u jesen.",
+      "en": "Ljeti and zimi are one word. For spring and autumn use u."
+    },
+    "note": {
+      "pl": "| Co? | Kiedy? |\n|---|---|\n| ljeto | **ljeti** |\n| zima | **zimi** |\n| proljeće | **u** proljeće |\n| jesen | **u** jesen |",
+      "en": "| What? | When? |\n|---|---|\n| ljeto (summer) | **ljeti** |\n| zima (winter) | **zimi** |\n| proljeće (spring) | **u** proljeće |\n| jesen (autumn) | **u** jesen |"
+    },
+    "questions": [
+      {
+        "text": "___ je vruće.",
+        "pl": "Latem jest gorąco.",
+        "en": "In summer it is hot.",
+        "answer": "Ljeti",
+        "wrong": ["Ljeto", "Ljeta"]
+      },
+      {
+        "text": "___ pada snijeg.",
+        "pl": "Zimą pada śnieg.",
+        "en": "In winter it snows.",
+        "answer": "Zimi",
+        "wrong": ["Zima", "Zimu"]
+      },
+      {
+        "text": "Često pada kiša u ___.",
+        "pl": "Jesienią często pada deszcz.",
+        "en": "It often rains in autumn.",
+        "answer": "jesen",
+        "wrong": ["jeseni", "jesenu"]
+      },
+      {
+        "text": "___ je hladna.",
+        "pl": "Zima jest zimna.",
+        "en": "Winter is cold.",
+        "answer": "Zima",
+        "wrong": ["Zimi", "Zimu"]
+      },
+      {
+        "text": "Volim ___.",
+        "pl": "Lubię lato.",
+        "en": "I like summer.",
+        "answer": "ljeto",
+        "wrong": ["ljeti", "ljeta"]
+      },
+      {
+        "text": "Trčim u parku u ___.",
+        "pl": "Wiosną biegam w parku.",
+        "en": "In spring I run in the park.",
+        "answer": "proljeće",
+        "wrong": ["proljeća", "proljeću"]
+      }
+    ]
+  },
+  {
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "title": {
+      "pl": "Nad morze, w morzu",
+      "en": "To the sea, in the sea"
+    },
+    "rule": {
+      "pl": "Dokąd: na more. Gdzie: na moru, u šumi.",
+      "en": "Where to: na more. Where: na moru, u šumi."
+    },
+    "note": {
+      "pl": "| Dokąd? | Gdzie? |\n|---|---|\n| Idem na mor**e** | Ja sam na mor**u** |\n| Idem na jezer**o** | Ja sam na jezer**u** |\n| Idem u šum**u** | Ja sam u šum**i** |\n\nNad morze i nad morzem to po chorwacku **na**: *na more*, *na moru*.",
+      "en": "| Where to? | Where? |\n|---|---|\n| Idem na mor**e** (sea) | Ja sam na mor**u** |\n| Idem na jezer**o** (lake) | Ja sam na jezer**u** |\n| Idem u šum**u** (forest) | Ja sam u šum**i** |\n\nTo the seaside and at the seaside both use **na**."
+    },
+    "questions": [
+      {
+        "text": "Plivam u ___.",
+        "pl": "Pływam w morzu.",
+        "en": "I am swimming in the sea.",
+        "answer": "moru",
+        "wrong": ["more", "mora"]
+      },
+      {
+        "text": "Idemo na ___.",
+        "pl": "Jedziemy nad morze.",
+        "en": "We are going to the seaside.",
+        "answer": "more",
+        "wrong": ["moru", "mora"]
+      },
+      {
+        "text": "Pas trči u ___.",
+        "pl": "Pies biega w lesie.",
+        "en": "The dog is running in the forest.",
+        "answer": "šumi",
+        "wrong": ["šumu", "šuma"]
+      },
+      {
+        "text": "Idem u ___.",
+        "pl": "Idę do lasu.",
+        "en": "I am going to the forest.",
+        "answer": "šumu",
+        "wrong": ["šumi", "šuma"]
+      },
+      {
+        "text": "Danas smo na ___.",
+        "pl": "Dzisiaj jesteśmy nad jeziorem.",
+        "en": "Today we are at the lake.",
+        "answer": "jezeru",
+        "wrong": ["jezero", "jezera"]
+      },
+      {
+        "text": "Idemo na ___.",
+        "pl": "Jedziemy nad jezioro.",
+        "en": "We are going to the lake.",
+        "answer": "jezero",
+        "wrong": ["jezeru", "jezera"]
+      }
+    ]
+  },
+  {
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "title": {
+      "pl": "Potrzebuję: trebam",
+      "en": "I need: trebam"
+    },
+    "rule": {
+      "pl": "Trebam i biernik: trebam kišobran, trebam kapu.",
+      "en": "After trebam feminine -a becomes -u: trebam kapu."
+    },
+    "note": {
+      "pl": "Po polsku „potrzebuję czapk**i**”, po chorwacku tak jak „mam czapkę”:\n\n| Co? | Potrzebuję |\n|---|---|\n| kišobran | trebam kišobran |\n| kap**a** | trebam kap**u** |\n| pomoć | trebam pomoć |\n\n**Trebati**: trebam, trebaš, treba.",
+      "en": "The thing you need has the same form as after *imam*:\n\n| What? | I need |\n|---|---|\n| kišobran (umbrella) | trebam kišobran |\n| kap**a** (cap) | trebam kap**u** |\n| pomoć (help) | trebam pomoć |\n\n**Trebati**: trebam, trebaš, treba."
+    },
+    "questions": [
+      {
+        "text": "Trebam ___.",
+        "pl": "Potrzebuję czapki.",
+        "en": "I need a cap.",
+        "answer": "kapu",
+        "wrong": ["kapa", "kape"]
+      },
+      {
+        "text": "Ja ___ kišobran.",
+        "pl": "Potrzebuję parasola.",
+        "en": "I need an umbrella.",
+        "answer": "trebam",
+        "wrong": ["trebaš", "treba"]
+      },
+      {
+        "text": "Ana ___ pomoć.",
+        "pl": "Ana potrzebuje pomocy.",
+        "en": "Ana needs help.",
+        "answer": "treba",
+        "wrong": ["trebam", "trebaš"]
+      },
+      {
+        "text": "Trebaš li ___?",
+        "pl": "Czy potrzebujesz mapy?",
+        "en": "Do you need a map?",
+        "answer": "kartu",
+        "wrong": ["karta", "karte"]
+      },
+      {
+        "text": "Trebam ___.",
+        "pl": "Potrzebuję płaszcza.",
+        "en": "I need a coat.",
+        "answer": "kaput",
+        "wrong": ["kaputa", "kaputu"]
+      },
+      {
+        "text": "Što ___?",
+        "pl": "Czego potrzebujesz?",
+        "en": "What do you need?",
+        "answer": "trebaš",
+        "wrong": ["trebam", "trebati"]
+      }
+    ]
+  },
+  {
+    "unit": "body-and-health",
+    "lesson": 1,
+    "title": {
+      "pl": "Oko, oči: nieregularna liczba mnoga",
+      "en": "Oko, oči: irregular plurals"
+    },
+    "rule": {
+      "pl": "Oko, oči. Uho, uši. Ruka, ruke. Noga, noge.",
+      "en": "Oko, oči. Uho, uši. Ruka, ruke. Noga, noge."
+    },
+    "note": {
+      "pl": "Oczy i uszy zmieniają się podobnie jak po polsku:\n\n| Jedno | Dwa |\n|---|---|\n| oko | **oči** |\n| uho | **uši** |\n| ruk**a** | ruk**e** |\n| nog**a** | nog**e** |\n\n**Oči** i **uši** są w liczbie mnogiej żeńskie: *plave oči*.",
+      "en": "Eyes and ears are irregular:\n\n| One | Two |\n|---|---|\n| oko (eye) | **oči** |\n| uho (ear) | **uši** |\n| ruk**a** (hand) | ruk**e** |\n| nog**a** (leg) | nog**e** |\n\nIn the plural **oči** and **uši** are feminine: *plave oči*."
+    },
+    "questions": [
+      {
+        "text": "Ona ima plave ___.",
+        "pl": "Ona ma niebieskie oczy.",
+        "en": "She has blue eyes.",
+        "answer": "oči",
+        "wrong": ["oko", "oka"]
+      },
+      {
+        "text": "Mačka ima male ___.",
+        "pl": "Kot ma małe uszy.",
+        "en": "The cat has small ears.",
+        "answer": "uši",
+        "wrong": ["uho", "uha"]
+      },
+      {
+        "text": "Pas ima četiri ___.",
+        "pl": "Pies ma cztery nogi.",
+        "en": "The dog has four legs.",
+        "answer": "noge",
+        "wrong": ["noga", "nogu"]
+      },
+      {
+        "text": "Moje ___ su hladne.",
+        "pl": "Moje ręce są zimne.",
+        "en": "My hands are cold.",
+        "answer": "ruke",
+        "wrong": ["ruka", "ruku"]
+      },
+      {
+        "text": "Moje ___ je crveno.",
+        "pl": "Moje oko jest czerwone.",
+        "en": "My eye is red.",
+        "answer": "oko",
+        "wrong": ["oči", "oka"]
+      },
+      {
+        "text": "Njegove oči su ___.",
+        "pl": "Jego oczy są zielone.",
+        "en": "His eyes are green.",
+        "answer": "zelene",
+        "wrong": ["zelena", "zeleni"]
+      }
+    ]
+  },
+  {
+    "unit": "body-and-health",
+    "lesson": 2,
+    "title": {
+      "pl": "Boli mnie, bolą mnie",
+      "en": "It hurts, they hurt"
+    },
+    "rule": {
+      "pl": "Jedna rzecz: boli me. Kilka: bole me.",
+      "en": "One thing: boli me. Many things: bole me."
+    },
+    "note": {
+      "pl": "|  | Przykład |\n|---|---|\n| jedna rzecz | **Boli** me glava. |\n| kilka | **Bole** me noge. |\n\nKogo boli? *me* (mnie), *te* (cię). Pytanie: *Boli li te zub?*",
+      "en": "|  | Example |\n|---|---|\n| one thing | **Boli** me glava. (head) |\n| many things | **Bole** me noge. (legs) |\n\nWho? *me* (me), *te* (you). A question: *Boli li te zub?* (Does your tooth hurt?)"
+    },
+    "questions": [
+      {
+        "text": "___ me glava.",
+        "pl": "Boli mnie głowa.",
+        "en": "I have a headache.",
+        "answer": "Boli",
+        "wrong": ["Bole", "Bolim"]
+      },
+      {
+        "text": "___ me noge.",
+        "pl": "Bolą mnie nogi.",
+        "en": "My legs hurt.",
+        "answer": "Bole",
+        "wrong": ["Boli", "Bolim"]
+      },
+      {
+        "text": "Boli li ___ zub?",
+        "pl": "Czy boli cię ząb?",
+        "en": "Does your tooth hurt?",
+        "answer": "te",
+        "wrong": ["ti", "tvoj"]
+      },
+      {
+        "text": "Boli ___ trbuh.",
+        "pl": "Boli mnie brzuch.",
+        "en": "I have a stomach ache.",
+        "answer": "me",
+        "wrong": ["ja", "moj"]
+      },
+      {
+        "text": "___ me oči.",
+        "pl": "Bolą mnie oczy.",
+        "en": "My eyes hurt.",
+        "answer": "Bole",
+        "wrong": ["Boli", "Boliš"]
+      },
+      {
+        "text": "___ me uho.",
+        "pl": "Boli mnie ucho.",
+        "en": "My ear hurts.",
+        "answer": "Boli",
+        "wrong": ["Bole", "Boliš"]
+      }
+    ]
+  },
+  {
+    "unit": "body-and-health",
+    "lesson": 3,
+    "title": {
+      "pl": "Muszę iść, mogę iść",
+      "en": "I have to go, I can go"
+    },
+    "rule": {
+      "pl": "Moram, mogu i czasownik ze słownika: moram ići.",
+      "en": "Moram, mogu and the dictionary form: moram ići."
+    },
+    "note": {
+      "pl": "| Kto? | muszę | mogę |\n|---|---|---|\n| ja | moram | **mogu** |\n| ti | moraš | možeš |\n| on, ona | mora | može |\n\n*Ne mogu spavati* (Nie mogę spać), *Moraš li raditi?* (Czy musisz pracować?).",
+      "en": "| Who? | must | can |\n|---|---|---|\n| ja | moram | **mogu** |\n| ti | moraš | možeš |\n| on, ona | mora | može |\n\n*Ne mogu spavati* (I cannot sleep), *Moraš li raditi?* (Do you have to work?)."
+    },
+    "questions": [
+      {
+        "text": "Ja ne ___ spavati.",
+        "pl": "Nie mogę spać.",
+        "en": "I cannot sleep.",
+        "answer": "mogu",
+        "wrong": ["možeš", "može"]
+      },
+      {
+        "text": "Moram ___ kod liječnika.",
+        "pl": "Muszę iść do lekarza.",
+        "en": "I have to go to the doctor.",
+        "answer": "ići",
+        "wrong": ["idem", "ide"]
+      },
+      {
+        "text": "Ti ___ raditi.",
+        "pl": "Musisz pracować.",
+        "en": "You have to work.",
+        "answer": "moraš",
+        "wrong": ["moram", "mora"]
+      },
+      {
+        "text": "___ li ići?",
+        "pl": "Czy możesz iść?",
+        "en": "Can you go?",
+        "answer": "Možeš",
+        "wrong": ["Mogu", "Moći"]
+      },
+      {
+        "text": "Ana ___ ležati.",
+        "pl": "Ana musi leżeć.",
+        "en": "Ana has to lie down.",
+        "answer": "mora",
+        "wrong": ["moram", "moraš"]
+      },
+      {
+        "text": "On ne može ___.",
+        "pl": "On nie może biegać.",
+        "en": "He cannot run.",
+        "answer": "trčati",
+        "wrong": ["trči", "trčim"]
+      }
+    ]
+  },
+  {
+    "unit": "body-and-health",
+    "lesson": 4,
+    "title": {
+      "pl": "Trochę cukru: malo šećera",
+      "en": "A little sugar: malo šećera"
+    },
+    "rule": {
+      "pl": "Po malo: šećer, malo šećera. Voda, malo vode.",
+      "en": "After malo: šećer, malo šećera. Voda, malo vode."
+    },
+    "note": {
+      "pl": "Jak po polsku „trochę cukr**u**”:\n\n| Co? | Trochę czego? |\n|---|---|\n| šećer | malo šećer**a** |\n| kruh | malo kruh**a** |\n| vod**a** | malo vod**e** |\n| mlijek**o** | malo mlijek**a** |",
+      "en": "After **malo** (a little) the ending changes:\n\n| What? | A little |\n|---|---|\n| šećer (sugar) | malo šećer**a** |\n| kruh (bread) | malo kruh**a** |\n| vod**a** (water) | malo vod**e** |\n| mlijek**o** (milk) | malo mlijek**a** |"
+    },
+    "questions": [
+      {
+        "text": "Želim malo ___.",
+        "pl": "Chcę trochę cukru.",
+        "en": "I want a little sugar.",
+        "answer": "šećera",
+        "wrong": ["šećer", "šećeru"]
+      },
+      {
+        "text": "Pijem malo ___.",
+        "pl": "Piję trochę wody.",
+        "en": "I am drinking a little water.",
+        "answer": "vode",
+        "wrong": ["voda", "vodu"]
+      },
+      {
+        "text": "Molim malo ___.",
+        "pl": "Poproszę trochę chleba.",
+        "en": "A little bread, please.",
+        "answer": "kruha",
+        "wrong": ["kruh", "kruhu"]
+      },
+      {
+        "text": "Imam malo ___.",
+        "pl": "Mam trochę mleka.",
+        "en": "I have a little milk.",
+        "answer": "mlijeka",
+        "wrong": ["mlijeko", "mlijeku"]
+      },
+      {
+        "text": "Želiš li malo ___?",
+        "pl": "Czy chcesz trochę kawy?",
+        "en": "Do you want a little coffee?",
+        "answer": "kave",
+        "wrong": ["kava", "kavu"]
+      },
+      {
+        "text": "Jedem malo ___.",
+        "pl": "Jem trochę sera.",
+        "en": "I am eating a little cheese.",
+        "answer": "sira",
+        "wrong": ["sir", "siru"]
+      }
+    ]
+  },
+  {
+    "unit": "travel",
+    "lesson": 1,
+    "title": {
+      "pl": "Czym? Autobusom, vlakom",
+      "en": "By bus, by train"
+    },
+    "rule": {
+      "pl": "Męskie środki transportu dostają -om: vlakom.",
+      "en": "Masculine means of transport add -om: vlakom."
+    },
+    "note": {
+      "pl": "Jak po polsku „autobus**em**”, tylko z końcówką -om:\n\n| Co? | Czym? |\n|---|---|\n| vlak | vlak**om** |\n| autobus | autobus**om** |\n| avion | avion**om** |\n| brod | brod**om** |\n| bicikl | bicikl**om** |",
+      "en": "Add **-om**, without a word for *by*:\n\n| What? | By what? |\n|---|---|\n| vlak (train) | vlak**om** |\n| autobus (bus) | autobus**om** |\n| avion (plane) | avion**om** |\n| brod (ship) | brod**om** |\n| bicikl (bicycle) | bicikl**om** |"
+    },
+    "questions": [
+      {
+        "text": "Idem ___.",
+        "pl": "Jadę autobusem.",
+        "en": "I am going by bus.",
+        "answer": "autobusom",
+        "wrong": ["autobus", "autobusa"]
+      },
+      {
+        "text": "Putujemo ___.",
+        "pl": "Podróżujemy pociągiem.",
+        "en": "We are travelling by train.",
+        "answer": "vlakom",
+        "wrong": ["vlak", "vlaku"]
+      },
+      {
+        "text": "Idemo na otok ___.",
+        "pl": "Płyniemy na wyspę statkiem.",
+        "en": "We are going to the island by ship.",
+        "answer": "brodom",
+        "wrong": ["brod", "broda"]
+      },
+      {
+        "text": "Ana putuje ___.",
+        "pl": "Ana podróżuje samolotem.",
+        "en": "Ana is travelling by plane.",
+        "answer": "avionom",
+        "wrong": ["avion", "avionu"]
+      },
+      {
+        "text": "Idem u školu ___.",
+        "pl": "Jadę do szkoły rowerem.",
+        "en": "I am going to school by bicycle.",
+        "answer": "biciklom",
+        "wrong": ["bicikl", "bicikla"]
+      },
+      {
+        "text": "___ je na kolodvoru.",
+        "pl": "Pociąg jest na dworcu.",
+        "en": "The train is at the station.",
+        "answer": "Vlak",
+        "wrong": ["Vlakom", "Vlaka"]
+      }
+    ]
+  },
+  {
+    "unit": "travel",
+    "lesson": 2,
+    "title": {
+      "pl": "Podróżuję: putujem",
+      "en": "I travel: putujem"
+    },
+    "rule": {
+      "pl": "Putovati: putujem. Kupovati: kupujem.",
+      "en": "Putovati: putujem. Kupovati: kupujem."
+    },
+    "note": {
+      "pl": "Czasowniki na **-ovati** mają w środku **-uj-**, tak jak polskie kupować, kup**uj**ę:\n\n| Kto? | putovati | kupovati |\n|---|---|---|\n| ja | put**ujem** | kup**ujem** |\n| ti | put**uješ** | kup**uješ** |\n| on, ona | put**uje** | kup**uje** |",
+      "en": "Verbs in **-ovati** change to **-uj-**:\n\n| Who? | putovati (travel) | kupovati (buy) |\n|---|---|---|\n| ja | put**ujem** | kup**ujem** |\n| ti | put**uješ** | kup**uješ** |\n| on, ona | put**uje** | kup**uje** |"
+    },
+    "questions": [
+      {
+        "text": "Ja ___ u Zagreb.",
+        "pl": "Podróżuję do Zagrzebia.",
+        "en": "I am travelling to Zagreb.",
+        "answer": "putujem",
+        "wrong": ["putuješ", "putuje"]
+      },
+      {
+        "text": "Moj brat često ___.",
+        "pl": "Mój brat często podróżuje.",
+        "en": "My brother often travels.",
+        "answer": "putuje",
+        "wrong": ["putujem", "putuješ"]
+      },
+      {
+        "text": "Ja ___ kartu.",
+        "pl": "Kupuję bilet.",
+        "en": "I am buying a ticket.",
+        "answer": "kupujem",
+        "wrong": ["kupuješ", "kupuje"]
+      },
+      {
+        "text": "Kada ___?",
+        "pl": "Kiedy podróżujesz?",
+        "en": "When are you travelling?",
+        "answer": "putuješ",
+        "wrong": ["putujem", "putovati"]
+      },
+      {
+        "text": "Volim ___.",
+        "pl": "Lubię podróżować.",
+        "en": "I like travelling.",
+        "answer": "putovati",
+        "wrong": ["putujem", "putuje"]
+      },
+      {
+        "text": "Što ti ___?",
+        "pl": "Co kupujesz?",
+        "en": "What are you buying?",
+        "answer": "kupuješ",
+        "wrong": ["kupujem", "kupuje"]
+      }
+    ]
+  },
+  {
+    "unit": "travel",
+    "lesson": 3,
+    "title": {
+      "pl": "Poproszę klucz: molim",
+      "en": "The key, please: molim"
+    },
+    "rule": {
+      "pl": "Molim i biernik: molim ključ, molim kartu.",
+      "en": "After molim feminine -a becomes -u: molim kartu."
+    },
+    "note": {
+      "pl": "Najprostsza grzeczna prośba to **molim** i rzecz:\n\n| Co? | Poproszę |\n|---|---|\n| ključ | Molim ključ. |\n| kart**a** | Molim kart**u**. |\n| kav**a** | Molim kav**u**. |\n| voda i kruh | Molim vod**u** i kruh. |",
+      "en": "The easiest polite request is **molim** and the thing:\n\n| What? | Please |\n|---|---|\n| ključ (key) | Molim ključ. |\n| kart**a** (ticket) | Molim kart**u**. |\n| kav**a** (coffee) | Molim kav**u**. |\n| voda i kruh (water and bread) | Molim vod**u** i kruh. |"
+    },
+    "questions": [
+      {
+        "text": "Molim ___.",
+        "pl": "Poproszę klucz.",
+        "en": "The key, please.",
+        "answer": "ključ",
+        "wrong": ["ključa", "ključu"]
+      },
+      {
+        "text": "Molim ___.",
+        "pl": "Poproszę bilet.",
+        "en": "A ticket, please.",
+        "answer": "kartu",
+        "wrong": ["karta", "karte"]
+      },
+      {
+        "text": "Molim ___.",
+        "pl": "Poproszę wodę.",
+        "en": "Water, please.",
+        "answer": "vodu",
+        "wrong": ["voda", "vode"]
+      },
+      {
+        "text": "Imam ___.",
+        "pl": "Mam rezerwację.",
+        "en": "I have a reservation.",
+        "answer": "rezervaciju",
+        "wrong": ["rezervacija", "rezervacije"]
+      },
+      {
+        "text": "Soba ima ___.",
+        "pl": "Pokój ma łazienkę.",
+        "en": "The room has a bathroom.",
+        "answer": "kupaonicu",
+        "wrong": ["kupaonica", "kupaonice"]
+      },
+      {
+        "text": "Molim ___.",
+        "pl": "Poproszę ręcznik.",
+        "en": "A towel, please.",
+        "answer": "ručnik",
+        "wrong": ["ručnika", "ručniku"]
+      }
+    ]
+  },
+  {
+    "unit": "travel",
+    "lesson": 4,
+    "title": {
+      "pl": "Skąd? Iz Zagreba, iz Poljske",
+      "en": "Where from? Iz Zagreba, iz Poljske"
+    },
+    "rule": {
+      "pl": "Po iz: męskie dostają -a, a żeńskie -a zmienia się w -e.",
+      "en": "After iz: masculine words add -a, feminine -a becomes -e."
+    },
+    "note": {
+      "pl": "| Miejsce | Skąd? |\n|---|---|\n| Zagreb | iz Zagreb**a** |\n| Poljsk**a** | iz Poljsk**e** |\n| hotel | iz hotel**a** |\n| škol**a** | iz škol**e** |\n\nTak samo po **blizu**: *blizu hotela*, *blizu škole*.",
+      "en": "| Place | Where from? |\n|---|---|\n| Zagreb | iz Zagreb**a** |\n| Poljsk**a** (Poland) | iz Poljsk**e** |\n| hotel | iz hotel**a** |\n| škol**a** (school) | iz škol**e** |\n\nThe same after **blizu** (near): *blizu hotela*, *blizu škole*."
+    },
+    "questions": [
+      {
+        "text": "Ja sam iz ___.",
+        "pl": "Jestem z Polski.",
+        "en": "I am from Poland.",
+        "answer": "Poljske",
+        "wrong": ["Poljska", "Poljsku"]
+      },
+      {
+        "text": "Ana je iz ___.",
+        "pl": "Ana jest z Zagrzebia.",
+        "en": "Ana is from Zagreb.",
+        "answer": "Zagreba",
+        "wrong": ["Zagreb", "Zagrebu"]
+      },
+      {
+        "text": "Plaža je blizu ___.",
+        "pl": "Plaża jest blisko hotelu.",
+        "en": "The beach is near the hotel.",
+        "answer": "hotela",
+        "wrong": ["hotel", "hotelu"]
+      },
+      {
+        "text": "Dječak ide iz ___.",
+        "pl": "Chłopiec idzie ze szkoły.",
+        "en": "The boy is coming from school.",
+        "answer": "škole",
+        "wrong": ["školu", "škola"]
+      },
+      {
+        "text": "Stanica je blizu ___.",
+        "pl": "Przystanek jest blisko banku.",
+        "en": "The stop is near the bank.",
+        "answer": "banke",
+        "wrong": ["banka", "banku"]
+      },
+      {
+        "text": "Odakle ___?",
+        "pl": "Skąd jesteś?",
+        "en": "Where are you from?",
+        "answer": "si",
+        "wrong": ["sam", "je"]
+      }
+    ]
+  },
+  {
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "title": {
+      "pl": "Jutro będę: sutra ću",
+      "en": "Tomorrow I will: sutra ću"
+    },
+    "rule": {
+      "pl": "Ja ću, ti ćeš, on će i czasownik ze słownika.",
+      "en": "Ja ću, ti ćeš, on će and the dictionary form."
+    },
+    "note": {
+      "pl": "| Kto? | Przyszłość |\n|---|---|\n| ja | ću raditi |\n| ti | ćeš raditi |\n| on, ona | će raditi |\n| mi | ćemo raditi |\n\n**Ću** stoi zawsze na drugim miejscu: *Sutra **ću** raditi*, *Ja **ću** raditi*.",
+      "en": "| Who? | Future |\n|---|---|\n| ja | ću raditi |\n| ti | ćeš raditi |\n| on, ona | će raditi |\n| mi | ćemo raditi |\n\n**Ću** always comes second: *Sutra **ću** raditi*, *Ja **ću** raditi* (I will work)."
+    },
+    "questions": [
+      {
+        "text": "Sutra ___ raditi.",
+        "pl": "Jutro będę pracować.",
+        "en": "I will work tomorrow.",
+        "answer": "ću",
+        "wrong": ["ćeš", "sam"]
+      },
+      {
+        "text": "Ti ___ doći.",
+        "pl": "Ty przyjdziesz.",
+        "en": "You will come.",
+        "answer": "ćeš",
+        "wrong": ["ću", "će"]
+      },
+      {
+        "text": "Ana ___ kuhati.",
+        "pl": "Ana będzie gotować.",
+        "en": "Ana will cook.",
+        "answer": "će",
+        "wrong": ["ću", "ćeš"]
+      },
+      {
+        "text": "Mi ___ slaviti.",
+        "pl": "Będziemy świętować.",
+        "en": "We will celebrate.",
+        "answer": "ćemo",
+        "wrong": ["će", "ću"]
+      },
+      {
+        "text": "Ja ću ___ knjigu.",
+        "pl": "Będę czytać książkę.",
+        "en": "I will read a book.",
+        "answer": "čitati",
+        "wrong": ["čitam", "čita"]
+      },
+      {
+        "text": "On će ___ u petak.",
+        "pl": "On przyjdzie w piątek.",
+        "en": "He will come on Friday.",
+        "answer": "doći",
+        "wrong": ["dođe", "dođem"]
+      }
+    ]
+  },
+  {
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "title": {
+      "pl": "Hoćeš? Neću!",
+      "en": "Will you? I will not!"
+    },
+    "rule": {
+      "pl": "Pytanie: hoćeš li. Odmowa: neću, nećeš, neće.",
+      "en": "A question: hoćeš li. Saying no: neću, nećeš, neće."
+    },
+    "note": {
+      "pl": "Na początku pytania stoi pełna forma, a przeczenie to jedno słowo:\n\n| Kto? | Czy...? | Nie |\n|---|---|---|\n| ja | hoću li | neću |\n| ti | hoćeš li | nećeš |\n| on, ona | hoće li | neće |\n\n*Hoćeš li doći?* (Czy przyjdziesz?) *Neću doći.* (Nie przyjdę.)",
+      "en": "A question starts with the long form, and the negative is one word:\n\n| Who? | Will...? | Will not |\n|---|---|---|\n| ja | hoću li | neću |\n| ti | hoćeš li | nećeš |\n| on, ona | hoće li | neće |\n\n*Hoćeš li doći?* (Will you come?) *Neću doći.* (I will not come.)"
+    },
+    "questions": [
+      {
+        "text": "___ li doći?",
+        "pl": "Czy przyjdziesz?",
+        "en": "Will you come?",
+        "answer": "Hoćeš",
+        "wrong": ["Ćeš", "Nećeš"]
+      },
+      {
+        "text": "Ja ___ doći.",
+        "pl": "Nie przyjdę.",
+        "en": "I will not come.",
+        "answer": "neću",
+        "wrong": ["nećeš", "hoću"]
+      },
+      {
+        "text": "___ li Ana kuhati?",
+        "pl": "Czy Ana będzie gotować?",
+        "en": "Will Ana cook?",
+        "answer": "Hoće",
+        "wrong": ["Će", "Hoću"]
+      },
+      {
+        "text": "On ___ raditi sutra.",
+        "pl": "On nie będzie jutro pracować.",
+        "en": "He will not work tomorrow.",
+        "answer": "neće",
+        "wrong": ["neću", "nećeš"]
+      },
+      {
+        "text": "Ti ___ kasniti.",
+        "pl": "Nie spóźnisz się.",
+        "en": "You will not be late.",
+        "answer": "nećeš",
+        "wrong": ["neću", "neće"]
+      },
+      {
+        "text": "Hoćeš li ___ u kino?",
+        "pl": "Czy pójdziesz do kina?",
+        "en": "Will you go to the cinema?",
+        "answer": "ići",
+        "wrong": ["ideš", "idem"]
+      }
+    ]
+  },
+  {
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "title": {
+      "pl": "Czekam na ciebie: čekam te",
+      "en": "I am waiting for you: čekam te"
+    },
+    "rule": {
+      "pl": "Me to mnie, te to ciebie. Bez „na”: čekam te.",
+      "en": "Me is me, te is you. No word for “for”: čekam te."
+    },
+    "note": {
+      "pl": "Krótkie słówka stoją na drugim miejscu:\n\n| Kto? | Kogo? | Przykład |\n|---|---|---|\n| ja | **me** | Čekaš li **me**? |\n| ti | **te** | Čekam **te**. |\n| on | **ga** | Vidim **ga**. |\n| ona | **je** | Vidim **je**. |",
+      "en": "These short words come second in the sentence:\n\n| Who? | Whom? | Example |\n|---|---|---|\n| ja | **me** | Čekaš li **me**? |\n| ti | **te** | Čekam **te**. |\n| on | **ga** | Vidim **ga**. (I see him.) |\n| ona | **je** | Vidim **je**. (I see her.) |"
+    },
+    "questions": [
+      {
+        "text": "Čekam ___ ispred kina.",
+        "pl": "Czekam na ciebie przed kinem.",
+        "en": "I am waiting for you in front of the cinema.",
+        "answer": "te",
+        "wrong": ["ti", "me"]
+      },
+      {
+        "text": "Vidiš li ___?",
+        "pl": "Czy mnie widzisz?",
+        "en": "Do you see me?",
+        "answer": "me",
+        "wrong": ["ja", "moj"]
+      },
+      {
+        "text": "To je Marko. Vidim ___.",
+        "pl": "To jest Marko. Widzę go.",
+        "en": "That is Marko. I see him.",
+        "answer": "ga",
+        "wrong": ["on", "je"]
+      },
+      {
+        "text": "To je Ana. Čekam ___.",
+        "pl": "To jest Ana. Czekam na nią.",
+        "en": "That is Ana. I am waiting for her.",
+        "answer": "je",
+        "wrong": ["ona", "ga"]
+      },
+      {
+        "text": "Volim ___.",
+        "pl": "Kocham cię.",
+        "en": "I love you.",
+        "answer": "te",
+        "wrong": ["ti", "tvoj"]
+      },
+      {
+        "text": "Slušaš li ___?",
+        "pl": "Czy mnie słuchasz?",
+        "en": "Are you listening to me?",
+        "answer": "me",
+        "wrong": ["ja", "ti"]
+      }
+    ]
+  },
+  {
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "title": {
+      "pl": "Kieliszek wina: čaša vina",
+      "en": "A glass of wine: čaša vina"
+    },
+    "rule": {
+      "pl": "Szklanka czego? Vino, čaša vina. Voda, čaša vode.",
+      "en": "A glass of what? Vino, čaša vina. Voda, čaša vode."
+    },
+    "note": {
+      "pl": "Jak po polsku „szklanka wod**y**”:\n\n| Co? | Szklanka czego? |\n|---|---|\n| vin**o** | čaša vin**a** |\n| mlijek**o** | čaša mlijek**a** |\n| vod**a** | čaša vod**e** |\n| sok | čaša sok**a** |\n\nGdy prosisz: *Molim čaš**u** vina*.",
+      "en": "There is no word for *of*, the ending changes:\n\n| What? | A glass of |\n|---|---|\n| vin**o** (wine) | čaša vin**a** |\n| mlijek**o** (milk) | čaša mlijek**a** |\n| vod**a** (water) | čaša vod**e** |\n| sok (juice) | čaša sok**a** |\n\nWhen you ask for one: *Molim čaš**u** vina*."
+    },
+    "questions": [
+      {
+        "text": "Molim čašu ___.",
+        "pl": "Poproszę kieliszek wina.",
+        "en": "A glass of wine, please.",
+        "answer": "vina",
+        "wrong": ["vino", "vinu"]
+      },
+      {
+        "text": "Molim čašu ___.",
+        "pl": "Poproszę szklankę wody.",
+        "en": "A glass of water, please.",
+        "answer": "vode",
+        "wrong": ["voda", "vodu"]
+      },
+      {
+        "text": "Molim ___ mlijeka.",
+        "pl": "Poproszę szklankę mleka.",
+        "en": "A glass of milk, please.",
+        "answer": "čašu",
+        "wrong": ["čaša", "čaše"]
+      },
+      {
+        "text": "Čaša ___ je na stolu.",
+        "pl": "Szklanka piwa jest na stole.",
+        "en": "The glass of beer is on the table.",
+        "answer": "piva",
+        "wrong": ["pivo", "pivu"]
+      },
+      {
+        "text": "Želiš li čašu ___?",
+        "pl": "Czy chcesz szklankę mleka?",
+        "en": "Do you want a glass of milk?",
+        "answer": "mlijeka",
+        "wrong": ["mlijeko", "mlijeku"]
+      },
+      {
+        "text": "Pijem čašu ___.",
+        "pl": "Piję szklankę wody.",
+        "en": "I am drinking a glass of water.",
+        "answer": "vode",
+        "wrong": ["vodu", "voda"]
+      }
+    ]
   }
 ]

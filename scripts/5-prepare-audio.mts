@@ -54,7 +54,7 @@ for (const voice of names ? voicesOf(target.code) : [undefined]) {
   const texts = missing.map(spoken);
   const recordings =
     names && voice
-      ? await recordWithGemini(texts, names[voice]!)
+      ? await recordWithGemini(texts, names[voice]!, target.code)
       : recordWithPiper(texts, rawFile(target.voice!), temp);
 
   const minTempo = names ? MIN_TEMPO.gemini : MIN_TEMPO.piper;

@@ -48,7 +48,7 @@ export const sources = [
     license: "CC BY 2.0 FR",
     licenseUrl: "https://creativecommons.org/licenses/by/2.0/fr/",
     attribution:
-      "Our own Croatian sentences, and Polish translations of sentences from Tatoeba.",
+      "Our own Croatian and Spanish sentences, and Polish translations of sentences from Tatoeba.",
   },
   {
     slug: "lingua-libre",

@@ -395,10 +395,7 @@
     "frequencyRank": 1557,
     "forms": [
       { "form": "quiero", "tags": "first-person indicative present singular" },
-      {
-        "form": "quieres",
-        "tags": "indicative present second-person singular"
-      },
+      { "form": "quieres", "tags": "indicative present second-person singular" },
       { "form": "quiere", "tags": "indicative present singular third-person" },
       { "form": "queremos", "tags": "first-person indicative plural present" },
       { "form": "queréis", "tags": "indicative plural present second-person" },
@@ -805,5 +802,2391 @@
     "gender": null,
     "frequencyRank": 374,
     "forms": []
+  },
+  {
+    "lemma": "seis",
+    "pos": "num",
+    "ipa": "/ˈseis/",
+    "gender": null,
+    "frequencyRank": 528,
+    "forms": []
+  },
+  {
+    "lemma": "siete",
+    "pos": "num",
+    "ipa": "/ˈsjete/",
+    "gender": null,
+    "frequencyRank": 844,
+    "forms": []
+  },
+  {
+    "lemma": "ocho",
+    "pos": "num",
+    "ipa": "/ˈot͡ʃo/",
+    "gender": null,
+    "frequencyRank": 928,
+    "forms": []
+  },
+  {
+    "lemma": "nueve",
+    "pos": "num",
+    "ipa": "/ˈnwebe/",
+    "gender": null,
+    "frequencyRank": 1288,
+    "forms": []
+  },
+  {
+    "lemma": "diez",
+    "pos": "num",
+    "ipa": "/ˈdjeθ/",
+    "gender": null,
+    "frequencyRank": 594,
+    "forms": []
+  },
+  {
+    "lemma": "hora",
+    "pos": "noun",
+    "ipa": "/ˈoɾa/",
+    "gender": "f",
+    "frequencyRank": 245,
+    "forms": [{ "form": "horas", "tags": "plural" }]
+  },
+  {
+    "lemma": "ahora",
+    "pos": "adv",
+    "ipa": "/aˈoɾa/",
+    "gender": null,
+    "frequencyRank": 42,
+    "forms": []
+  },
+  {
+    "lemma": "mañana",
+    "pos": "noun",
+    "ipa": "/maˈɲana/",
+    "gender": "f",
+    "frequencyRank": 173,
+    "forms": [{ "form": "mañanas", "tags": "plural" }]
+  },
+  {
+    "lemma": "tarde",
+    "pos": "noun",
+    "ipa": "/ˈtaɾde/",
+    "gender": "f",
+    "frequencyRank": 243,
+    "forms": [{ "form": "tardes", "tags": "plural" }]
+  },
+  {
+    "lemma": "noche",
+    "pos": "noun",
+    "ipa": "/ˈnot͡ʃe/",
+    "gender": "f",
+    "frequencyRank": 136,
+    "forms": [{ "form": "noches", "tags": "plural" }]
+  },
+  {
+    "lemma": "día",
+    "pos": "noun",
+    "ipa": "/ˈdia/",
+    "gender": "m",
+    "frequencyRank": 134,
+    "forms": [{ "form": "días", "tags": "plural" }]
+  },
+  {
+    "lemma": "hoy",
+    "pos": "adv",
+    "ipa": "/ˈoi/",
+    "gender": null,
+    "frequencyRank": 201,
+    "forms": []
+  },
+  {
+    "lemma": "temprano",
+    "pos": "adv",
+    "ipa": "/temˈpɾano/",
+    "gender": null,
+    "frequencyRank": 1085,
+    "forms": []
+  },
+  {
+    "lemma": "siempre",
+    "pos": "adv",
+    "ipa": "/ˈsjempɾe/",
+    "gender": null,
+    "frequencyRank": 125,
+    "forms": []
+  },
+  {
+    "lemma": "lunes",
+    "pos": "noun",
+    "ipa": "/ˈlunes/",
+    "gender": "m",
+    "frequencyRank": 2202,
+    "forms": []
+  },
+  {
+    "lemma": "martes",
+    "pos": "noun",
+    "ipa": "/ˈmaɾtes/",
+    "gender": "m",
+    "frequencyRank": 2906,
+    "forms": []
+  },
+  {
+    "lemma": "miércoles",
+    "pos": "noun",
+    "ipa": "/ˈmjeɾkoles/",
+    "gender": "m",
+    "frequencyRank": 3632,
+    "forms": []
+  },
+  {
+    "lemma": "jueves",
+    "pos": "noun",
+    "ipa": "/ˈxwebes/",
+    "gender": "m",
+    "frequencyRank": 2882,
+    "forms": []
+  },
+  {
+    "lemma": "viernes",
+    "pos": "noun",
+    "ipa": "/ˈbjeɾnes/",
+    "gender": "m",
+    "frequencyRank": 1726,
+    "forms": []
+  },
+  {
+    "lemma": "sábado",
+    "pos": "noun",
+    "ipa": "/ˈsabado/",
+    "gender": "m",
+    "frequencyRank": 2039,
+    "forms": [{ "form": "sábados", "tags": "plural" }]
+  },
+  {
+    "lemma": "domingo",
+    "pos": "noun",
+    "ipa": "/doˈminɡo/",
+    "gender": "m",
+    "frequencyRank": 2006,
+    "forms": [{ "form": "domingos", "tags": "plural" }]
+  },
+  {
+    "lemma": "trabajar",
+    "pos": "verb",
+    "ipa": "/tɾabaˈxaɾ/",
+    "gender": null,
+    "frequencyRank": 431,
+    "forms": [
+      { "form": "trabajo", "tags": "first-person indicative present singular" },
+      { "form": "trabajas", "tags": "indicative present second-person singular" },
+      { "form": "trabaja", "tags": "indicative present singular third-person" },
+      { "form": "trabajamos", "tags": "first-person indicative plural present" },
+      { "form": "trabajáis", "tags": "indicative plural present second-person" },
+      { "form": "trabajan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "dormir",
+    "pos": "verb",
+    "ipa": "/doɾˈmiɾ/",
+    "gender": null,
+    "frequencyRank": 557,
+    "forms": [
+      { "form": "duermo", "tags": "first-person indicative present singular" },
+      { "form": "duermes", "tags": "indicative present second-person singular" },
+      { "form": "duerme", "tags": "indicative present singular third-person" },
+      { "form": "dormimos", "tags": "first-person indicative plural present" },
+      { "form": "dormís", "tags": "indicative plural present second-person" },
+      { "form": "duermen", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "leer",
+    "pos": "verb",
+    "ipa": "/leˈeɾ/",
+    "gender": null,
+    "frequencyRank": 1171,
+    "forms": [
+      { "form": "leo", "tags": "first-person indicative present singular" },
+      { "form": "lees", "tags": "indicative present second-person singular" },
+      { "form": "lee", "tags": "indicative present singular third-person" },
+      { "form": "leemos", "tags": "first-person indicative plural present" },
+      { "form": "leéis", "tags": "indicative plural present second-person" },
+      { "form": "leen", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "ir",
+    "pos": "verb",
+    "ipa": "/ˈiɾ/",
+    "gender": null,
+    "frequencyRank": 128,
+    "forms": [
+      { "form": "voy", "tags": "first-person indicative present singular" },
+      { "form": "vas", "tags": "indicative present second-person singular" },
+      { "form": "va", "tags": "indicative present singular third-person" },
+      { "form": "vamos", "tags": "first-person indicative plural present" },
+      { "form": "vais", "tags": "indicative plural present second-person" },
+      { "form": "van", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "escuela",
+    "pos": "noun",
+    "ipa": "/esˈkwela/",
+    "gender": "f",
+    "frequencyRank": 463,
+    "forms": [{ "form": "escuelas", "tags": "plural" }]
+  },
+  {
+    "lemma": "trabajo",
+    "pos": "noun",
+    "ipa": "/tɾaˈbaxo/",
+    "gender": "m",
+    "frequencyRank": 142,
+    "forms": [{ "form": "trabajos", "tags": "plural" }]
+  },
+  {
+    "lemma": "semana",
+    "pos": "noun",
+    "ipa": "/seˈmana/",
+    "gender": "f",
+    "frequencyRank": 326,
+    "forms": [{ "form": "semanas", "tags": "plural" }]
+  },
+  {
+    "lemma": "ciudad",
+    "pos": "noun",
+    "ipa": "/θjuˈdad/",
+    "gender": "f",
+    "frequencyRank": 336,
+    "forms": [{ "form": "ciudades", "tags": "plural" }]
+  },
+  {
+    "lemma": "calle",
+    "pos": "noun",
+    "ipa": "/ˈkaʝe/",
+    "gender": "f",
+    "frequencyRank": 607,
+    "forms": [{ "form": "calles", "tags": "plural" }]
+  },
+  {
+    "lemma": "plaza",
+    "pos": "noun",
+    "ipa": "/ˈplaθa/",
+    "gender": "f",
+    "frequencyRank": 3505,
+    "forms": [{ "form": "plazas", "tags": "plural" }]
+  },
+  {
+    "lemma": "tienda",
+    "pos": "noun",
+    "ipa": "/ˈtjenda/",
+    "gender": "f",
+    "frequencyRank": 817,
+    "forms": [{ "form": "tiendas", "tags": "plural" }]
+  },
+  {
+    "lemma": "farmacia",
+    "pos": "noun",
+    "ipa": "/faɾˈmaθja/",
+    "gender": "f",
+    "frequencyRank": 6877,
+    "forms": [{ "form": "farmacias", "tags": "plural" }]
+  },
+  {
+    "lemma": "iglesia",
+    "pos": "noun",
+    "ipa": "/iˈɡlesja/",
+    "gender": "f",
+    "frequencyRank": 1000,
+    "forms": [{ "form": "iglesias", "tags": "plural" }]
+  },
+  {
+    "lemma": "puente",
+    "pos": "noun",
+    "ipa": "/ˈpwente/",
+    "gender": "m",
+    "frequencyRank": 1670,
+    "forms": [{ "form": "puentes", "tags": "plural" }]
+  },
+  {
+    "lemma": "cerca",
+    "pos": "adv",
+    "ipa": "/ˈθeɾka/",
+    "gender": null,
+    "frequencyRank": 381,
+    "forms": []
+  },
+  {
+    "lemma": "lejos",
+    "pos": "adv",
+    "ipa": "/ˈlexos/",
+    "gender": null,
+    "frequencyRank": 523,
+    "forms": []
+  },
+  {
+    "lemma": "delante",
+    "pos": "adv",
+    "ipa": "/deˈlante/",
+    "gender": null,
+    "frequencyRank": 941,
+    "forms": []
+  },
+  {
+    "lemma": "detrás",
+    "pos": "adv",
+    "ipa": "/deˈtɾas/",
+    "gender": null,
+    "frequencyRank": 627,
+    "forms": []
+  },
+  {
+    "lemma": "lado",
+    "pos": "noun",
+    "ipa": "/ˈlado/",
+    "gender": "m",
+    "frequencyRank": 285,
+    "forms": [{ "form": "lados", "tags": "plural" }]
+  },
+  {
+    "lemma": "allí",
+    "pos": "adv",
+    "ipa": "/aˈʝi/",
+    "gender": null,
+    "frequencyRank": 189,
+    "forms": []
+  },
+  {
+    "lemma": "centro",
+    "pos": "noun",
+    "ipa": "/ˈθentɾo/",
+    "gender": "m",
+    "frequencyRank": 820,
+    "forms": [{ "form": "centros", "tags": "plural" }]
+  },
+  {
+    "lemma": "izquierda",
+    "pos": "noun",
+    "ipa": "/iθˈkjeɾda/",
+    "gender": "f",
+    "frequencyRank": 1051,
+    "forms": []
+  },
+  {
+    "lemma": "derecha",
+    "pos": "noun",
+    "ipa": "/deˈɾet͡ʃa/",
+    "gender": "f",
+    "frequencyRank": 973,
+    "forms": [{ "form": "derechas", "tags": "plural" }]
+  },
+  {
+    "lemma": "recto",
+    "pos": "adj",
+    "ipa": "/ˈreɡto/",
+    "gender": null,
+    "frequencyRank": 7106,
+    "forms": [
+      { "form": "recta", "tags": "feminine" },
+      { "form": "rectos", "tags": "masculine plural" },
+      { "form": "rectas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "camino",
+    "pos": "noun",
+    "ipa": "/kaˈmino/",
+    "gender": "m",
+    "frequencyRank": 305,
+    "forms": [{ "form": "caminos", "tags": "plural" }]
+  },
+  {
+    "lemma": "mapa",
+    "pos": "noun",
+    "ipa": "/ˈmapa/",
+    "gender": "m",
+    "frequencyRank": 2241,
+    "forms": [{ "form": "mapas", "tags": "plural" }]
+  },
+  {
+    "lemma": "buscar",
+    "pos": "verb",
+    "ipa": "/busˈkaɾ/",
+    "gender": null,
+    "frequencyRank": 635,
+    "forms": [
+      { "form": "busco", "tags": "first-person indicative present singular" },
+      { "form": "buscas", "tags": "indicative present second-person singular" },
+      { "form": "busca", "tags": "indicative present singular third-person" },
+      { "form": "buscamos", "tags": "first-person indicative plural present" },
+      { "form": "buscáis", "tags": "indicative plural present second-person" },
+      { "form": "buscan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "saber",
+    "pos": "verb",
+    "ipa": "/saˈbeɾ/",
+    "gender": null,
+    "frequencyRank": 236,
+    "forms": [
+      { "form": "sé", "tags": "first-person indicative present singular" },
+      { "form": "sabes", "tags": "indicative present second-person singular" },
+      { "form": "sabe", "tags": "indicative present singular third-person" },
+      { "form": "sabemos", "tags": "first-person indicative plural present" },
+      { "form": "sabéis", "tags": "indicative plural present second-person" },
+      { "form": "saben", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "hotel",
+    "pos": "noun",
+    "ipa": "/oˈtel/",
+    "gender": "m",
+    "frequencyRank": 764,
+    "forms": [{ "form": "hoteles", "tags": "plural" }]
+  },
+  {
+    "lemma": "museo",
+    "pos": "noun",
+    "ipa": "/muˈseo/",
+    "gender": "m",
+    "frequencyRank": 3190,
+    "forms": [{ "form": "museos", "tags": "plural" }]
+  },
+  {
+    "lemma": "parque",
+    "pos": "noun",
+    "ipa": "/ˈpaɾke/",
+    "gender": "m",
+    "frequencyRank": 1646,
+    "forms": [{ "form": "parques", "tags": "plural" }]
+  },
+  {
+    "lemma": "banco",
+    "pos": "noun",
+    "ipa": "/ˈbanko/",
+    "gender": "m",
+    "frequencyRank": 1103,
+    "forms": [{ "form": "bancos", "tags": "plural" }]
+  },
+  {
+    "lemma": "hospital",
+    "pos": "noun",
+    "ipa": "/ospiˈtal/",
+    "gender": "m",
+    "frequencyRank": 596,
+    "forms": [{ "form": "hospitales", "tags": "plural" }]
+  },
+  {
+    "lemma": "abierto",
+    "pos": "adj",
+    "ipa": "/aˈbjeɾto/",
+    "gender": null,
+    "frequencyRank": 1714,
+    "forms": [
+      { "form": "abierta", "tags": "feminine" },
+      { "form": "abiertos", "tags": "masculine plural" },
+      { "form": "abiertas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "cerrado",
+    "pos": "adj",
+    "ipa": "/θeˈrado/",
+    "gender": null,
+    "frequencyRank": 1914,
+    "forms": [
+      { "form": "cerrada", "tags": "feminine" },
+      { "form": "cerrados", "tags": "masculine plural" },
+      { "form": "cerradas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "costar",
+    "pos": "verb",
+    "ipa": "/kosˈtaɾ/",
+    "gender": null,
+    "frequencyRank": 8133,
+    "forms": [
+      { "form": "cuesto", "tags": "first-person indicative present singular" },
+      { "form": "cuestas", "tags": "indicative present second-person singular" },
+      { "form": "cuesta", "tags": "indicative present singular third-person" },
+      { "form": "costamos", "tags": "first-person indicative plural present" },
+      { "form": "costáis", "tags": "indicative plural present second-person" },
+      { "form": "cuestan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "cuánto",
+    "pos": "adv",
+    "ipa": "/ˈkwanto/",
+    "gender": null,
+    "frequencyRank": 343,
+    "forms": []
+  },
+  {
+    "lemma": "dinero",
+    "pos": "noun",
+    "ipa": "/diˈneɾo/",
+    "gender": "m",
+    "frequencyRank": 164,
+    "forms": [{ "form": "dineros", "tags": "plural" }]
+  },
+  {
+    "lemma": "euro",
+    "pos": "noun",
+    "ipa": "/ˈeuɾo/",
+    "gender": "m",
+    "frequencyRank": 30398,
+    "forms": [{ "form": "euros", "tags": "plural" }]
+  },
+  {
+    "lemma": "caro",
+    "pos": "adj",
+    "ipa": "/ˈkaɾo/",
+    "gender": null,
+    "frequencyRank": 3034,
+    "forms": [
+      { "form": "cara", "tags": "feminine" },
+      { "form": "caros", "tags": "masculine plural" },
+      { "form": "caras", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "barato",
+    "pos": "adj",
+    "ipa": "/baˈɾato/",
+    "gender": null,
+    "frequencyRank": 3627,
+    "forms": [
+      { "form": "barata", "tags": "feminine" },
+      { "form": "baratos", "tags": "masculine plural" },
+      { "form": "baratas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "necesitar",
+    "pos": "verb",
+    "ipa": "/neθesiˈtaɾ/",
+    "gender": null,
+    "frequencyRank": 1692,
+    "forms": [
+      { "form": "necesito", "tags": "first-person indicative present singular" },
+      { "form": "necesitas", "tags": "indicative present second-person singular" },
+      { "form": "necesita", "tags": "indicative present singular third-person" },
+      { "form": "necesitamos", "tags": "first-person indicative plural present" },
+      { "form": "necesitáis", "tags": "indicative plural present second-person" },
+      { "form": "necesitan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "camiseta",
+    "pos": "noun",
+    "ipa": "/kamiˈseta/",
+    "gender": "f",
+    "frequencyRank": 3926,
+    "forms": [{ "form": "camisetas", "tags": "plural" }]
+  },
+  {
+    "lemma": "pantalón",
+    "pos": "noun",
+    "ipa": "/pantaˈlon/",
+    "gender": "m",
+    "frequencyRank": 9783,
+    "forms": [{ "form": "pantalones", "tags": "plural" }]
+  },
+  {
+    "lemma": "vestido",
+    "pos": "noun",
+    "ipa": "/besˈtido/",
+    "gender": "m",
+    "frequencyRank": 1018,
+    "forms": [{ "form": "vestidos", "tags": "plural" }]
+  },
+  {
+    "lemma": "zapato",
+    "pos": "noun",
+    "ipa": "/θaˈpato/",
+    "gender": "m",
+    "frequencyRank": 4628,
+    "forms": [{ "form": "zapatos", "tags": "plural" }]
+  },
+  {
+    "lemma": "abrigo",
+    "pos": "noun",
+    "ipa": "/aˈbɾiɡo/",
+    "gender": "m",
+    "frequencyRank": 2475,
+    "forms": [{ "form": "abrigos", "tags": "plural" }]
+  },
+  {
+    "lemma": "gorra",
+    "pos": "noun",
+    "ipa": "/ˈɡora/",
+    "gender": "f",
+    "frequencyRank": 6624,
+    "forms": [{ "form": "gorras", "tags": "plural" }]
+  },
+  {
+    "lemma": "llevar",
+    "pos": "verb",
+    "ipa": "/ʝeˈbaɾ/",
+    "gender": null,
+    "frequencyRank": 602,
+    "forms": [
+      { "form": "llevo", "tags": "first-person indicative present singular" },
+      { "form": "llevas", "tags": "indicative present second-person singular" },
+      { "form": "lleva", "tags": "indicative present singular third-person" },
+      { "form": "llevamos", "tags": "first-person indicative plural present" },
+      { "form": "lleváis", "tags": "indicative plural present second-person" },
+      { "form": "llevan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "rojo",
+    "pos": "adj",
+    "ipa": "/ˈroxo/",
+    "gender": null,
+    "frequencyRank": 1313,
+    "forms": [
+      { "form": "roja", "tags": "feminine" },
+      { "form": "rojos", "tags": "masculine plural" },
+      { "form": "rojas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "azul",
+    "pos": "adj",
+    "ipa": "/aˈθul/",
+    "gender": null,
+    "frequencyRank": 1244,
+    "forms": [{ "form": "azules", "tags": "feminine masculine plural" }]
+  },
+  {
+    "lemma": "verde",
+    "pos": "adj",
+    "ipa": "/ˈbeɾde/",
+    "gender": null,
+    "frequencyRank": 1611,
+    "forms": [{ "form": "verdes", "tags": "feminine masculine plural" }]
+  },
+  {
+    "lemma": "amarillo",
+    "pos": "adj",
+    "ipa": "/amaˈɾiʝo/",
+    "gender": null,
+    "frequencyRank": 4254,
+    "forms": [
+      { "form": "amarilla", "tags": "feminine" },
+      { "form": "amarillos", "tags": "masculine plural" },
+      { "form": "amarillas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "negro",
+    "pos": "adj",
+    "ipa": "/ˈneɡɾo/",
+    "gender": null,
+    "frequencyRank": 739,
+    "forms": [
+      { "form": "negra", "tags": "feminine" },
+      { "form": "negros", "tags": "masculine plural" },
+      { "form": "negras", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "blanco",
+    "pos": "adj",
+    "ipa": "/ˈblanko/",
+    "gender": null,
+    "frequencyRank": 850,
+    "forms": [
+      { "form": "blanca", "tags": "feminine" },
+      { "form": "blancos", "tags": "masculine plural" },
+      { "form": "blancas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "color",
+    "pos": "noun",
+    "ipa": "/koˈloɾ/",
+    "gender": "m",
+    "frequencyRank": 1207,
+    "forms": [{ "form": "colores", "tags": "plural" }]
+  },
+  {
+    "lemma": "comprar",
+    "pos": "verb",
+    "ipa": "/komˈpɾaɾ/",
+    "gender": null,
+    "frequencyRank": 818,
+    "forms": [
+      { "form": "compro", "tags": "first-person indicative present singular" },
+      { "form": "compras", "tags": "indicative present second-person singular" },
+      { "form": "compra", "tags": "indicative present singular third-person" },
+      { "form": "compramos", "tags": "first-person indicative plural present" },
+      { "form": "compráis", "tags": "indicative plural present second-person" },
+      { "form": "compran", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "talla",
+    "pos": "noun",
+    "ipa": "/ˈtaʝa/",
+    "gender": "f",
+    "frequencyRank": 5623,
+    "forms": [{ "form": "tallas", "tags": "plural" }]
+  },
+  {
+    "lemma": "bolso",
+    "pos": "noun",
+    "ipa": "/ˈbolso/",
+    "gender": "m",
+    "frequencyRank": 2358,
+    "forms": [{ "form": "bolsos", "tags": "plural" }]
+  },
+  {
+    "lemma": "nuevo",
+    "pos": "adj",
+    "ipa": "/ˈnwebo/",
+    "gender": null,
+    "frequencyRank": 185,
+    "forms": [
+      { "form": "nueva", "tags": "feminine" },
+      { "form": "nuevos", "tags": "masculine plural" },
+      { "form": "nuevas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "viejo",
+    "pos": "adj",
+    "ipa": "/ˈbjexo/",
+    "gender": null,
+    "frequencyRank": 382,
+    "forms": [
+      { "form": "vieja", "tags": "feminine" },
+      { "form": "viejos", "tags": "masculine plural" },
+      { "form": "viejas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "bonito",
+    "pos": "adj",
+    "ipa": "/boˈnito/",
+    "gender": null,
+    "frequencyRank": 805,
+    "forms": [
+      { "form": "bonita", "tags": "feminine" },
+      { "form": "bonitos", "tags": "masculine plural" },
+      { "form": "bonitas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "solo",
+    "pos": "adv",
+    "ipa": "/ˈsolo/",
+    "gender": null,
+    "frequencyRank": 89,
+    "forms": []
+  },
+  {
+    "lemma": "aprender",
+    "pos": "verb",
+    "ipa": "/apɾenˈdeɾ/",
+    "gender": null,
+    "frequencyRank": 1229,
+    "forms": [
+      { "form": "aprendo", "tags": "first-person indicative present singular" },
+      { "form": "aprendes", "tags": "indicative present second-person singular" },
+      { "form": "aprende", "tags": "indicative present singular third-person" },
+      { "form": "aprendemos", "tags": "first-person indicative plural present" },
+      { "form": "aprendéis", "tags": "indicative plural present second-person" },
+      { "form": "aprenden", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "profesor",
+    "pos": "noun",
+    "ipa": "/pɾofeˈsoɾ/",
+    "gender": "m",
+    "frequencyRank": 852,
+    "forms": [
+      { "form": "profesores", "tags": "plural" },
+      { "form": "profesora", "tags": "feminine" },
+      { "form": "profesoras", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "libro",
+    "pos": "noun",
+    "ipa": "/ˈlibɾo/",
+    "gender": "m",
+    "frequencyRank": 612,
+    "forms": [{ "form": "libros", "tags": "plural" }]
+  },
+  {
+    "lemma": "cuaderno",
+    "pos": "noun",
+    "ipa": "/kwaˈdeɾno/",
+    "gender": "m",
+    "frequencyRank": 8839,
+    "forms": [{ "form": "cuadernos", "tags": "plural" }]
+  },
+  {
+    "lemma": "bolígrafo",
+    "pos": "noun",
+    "ipa": "/boˈliɡɾafo/",
+    "gender": "m",
+    "frequencyRank": 9728,
+    "forms": [{ "form": "bolígrafos", "tags": "plural" }]
+  },
+  {
+    "lemma": "idioma",
+    "pos": "noun",
+    "ipa": "/iˈdjoma/",
+    "gender": "m",
+    "frequencyRank": 4692,
+    "forms": [{ "form": "idiomas", "tags": "plural" }]
+  },
+  {
+    "lemma": "entender",
+    "pos": "verb",
+    "ipa": "/entenˈdeɾ/",
+    "gender": null,
+    "frequencyRank": 1064,
+    "forms": [
+      { "form": "entiendo", "tags": "first-person indicative present singular" },
+      { "form": "entiendes", "tags": "indicative present second-person singular" },
+      { "form": "entiende", "tags": "indicative present singular third-person" },
+      { "form": "entendemos", "tags": "first-person indicative plural present" },
+      { "form": "entendéis", "tags": "indicative plural present second-person" },
+      { "form": "entienden", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "médico",
+    "pos": "noun",
+    "ipa": "/ˈmediko/",
+    "gender": "m",
+    "frequencyRank": 704,
+    "forms": [
+      { "form": "médicos", "tags": "plural" },
+      { "form": "médica", "tags": "feminine" },
+      { "form": "médicas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "camarero",
+    "pos": "noun",
+    "ipa": "/kamaˈɾeɾo/",
+    "gender": "m",
+    "frequencyRank": 4292,
+    "forms": [
+      { "form": "camareros", "tags": "plural" },
+      { "form": "camarera", "tags": "feminine" },
+      { "form": "camareras", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "vendedor",
+    "pos": "noun",
+    "ipa": "/bendeˈdoɾ/",
+    "gender": "m",
+    "frequencyRank": 4438,
+    "forms": [
+      { "form": "vendedores", "tags": "plural" },
+      { "form": "vendedora", "tags": "feminine" },
+      { "form": "vendedoras", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "cocinero",
+    "pos": "noun",
+    "ipa": "/koθiˈneɾo/",
+    "gender": "m",
+    "frequencyRank": 5999,
+    "forms": [
+      { "form": "cocineros", "tags": "plural" },
+      { "form": "cocinera", "tags": "feminine" },
+      { "form": "cocineras", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "conductor",
+    "pos": "noun",
+    "ipa": "/konduɡˈtoɾ/",
+    "gender": "m",
+    "frequencyRank": 2613,
+    "forms": [
+      { "form": "conductores", "tags": "plural" },
+      { "form": "conductora", "tags": "feminine" },
+      { "form": "conductoras", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "oficina",
+    "pos": "noun",
+    "ipa": "/ofiˈθina/",
+    "gender": "f",
+    "frequencyRank": 537,
+    "forms": [{ "form": "oficinas", "tags": "plural" }]
+  },
+  {
+    "lemma": "empresa",
+    "pos": "noun",
+    "ipa": "/emˈpɾesa/",
+    "gender": "f",
+    "frequencyRank": 1458,
+    "forms": [{ "form": "empresas", "tags": "plural" }]
+  },
+  {
+    "lemma": "escribir",
+    "pos": "verb",
+    "ipa": "/eskɾiˈbiɾ/",
+    "gender": null,
+    "frequencyRank": 1178,
+    "forms": [
+      { "form": "escribo", "tags": "first-person indicative present singular" },
+      { "form": "escribes", "tags": "indicative present second-person singular" },
+      { "form": "escribe", "tags": "indicative present singular third-person" },
+      { "form": "escribimos", "tags": "first-person indicative plural present" },
+      { "form": "escribís", "tags": "indicative plural present second-person" },
+      { "form": "escriben", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "hablar",
+    "pos": "verb",
+    "ipa": "/aˈblaɾ/",
+    "gender": null,
+    "frequencyRank": 154,
+    "forms": [
+      { "form": "hablo", "tags": "first-person indicative present singular" },
+      { "form": "hablas", "tags": "indicative present second-person singular" },
+      { "form": "habla", "tags": "indicative present singular third-person" },
+      { "form": "hablamos", "tags": "first-person indicative plural present" },
+      { "form": "habláis", "tags": "indicative plural present second-person" },
+      { "form": "hablan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "escuchar",
+    "pos": "verb",
+    "ipa": "/eskuˈt͡ʃaɾ/",
+    "gender": null,
+    "frequencyRank": 888,
+    "forms": [
+      { "form": "escucho", "tags": "first-person indicative present singular" },
+      { "form": "escuchas", "tags": "indicative present second-person singular" },
+      { "form": "escucha", "tags": "indicative present singular third-person" },
+      { "form": "escuchamos", "tags": "first-person indicative plural present" },
+      { "form": "escucháis", "tags": "indicative plural present second-person" },
+      { "form": "escuchan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "pregunta",
+    "pos": "noun",
+    "ipa": "/pɾeˈɡunta/",
+    "gender": "f",
+    "frequencyRank": 470,
+    "forms": [{ "form": "preguntas", "tags": "plural" }]
+  },
+  {
+    "lemma": "respuesta",
+    "pos": "noun",
+    "ipa": "/resˈpwesta/",
+    "gender": "f",
+    "frequencyRank": 829,
+    "forms": [{ "form": "respuestas", "tags": "plural" }]
+  },
+  {
+    "lemma": "palabra",
+    "pos": "noun",
+    "ipa": "/paˈlabɾa/",
+    "gender": "f",
+    "frequencyRank": 534,
+    "forms": [{ "form": "palabras", "tags": "plural" }]
+  },
+  {
+    "lemma": "despacio",
+    "pos": "adv",
+    "ipa": "/desˈpaθjo/",
+    "gender": null,
+    "frequencyRank": 1760,
+    "forms": []
+  },
+  {
+    "lemma": "ordenador",
+    "pos": "noun",
+    "ipa": "/oɾdenaˈdoɾ/",
+    "gender": "m",
+    "frequencyRank": 3218,
+    "forms": [{ "form": "ordenadores", "tags": "plural" }]
+  },
+  {
+    "lemma": "teléfono",
+    "pos": "noun",
+    "ipa": "/teˈlefono/",
+    "gender": "m",
+    "frequencyRank": 443,
+    "forms": [{ "form": "teléfonos", "tags": "plural" }]
+  },
+  {
+    "lemma": "reunión",
+    "pos": "noun",
+    "ipa": "/reuˈnjon/",
+    "gender": "f",
+    "frequencyRank": 855,
+    "forms": [{ "form": "reuniones", "tags": "plural" }]
+  },
+  {
+    "lemma": "mensaje",
+    "pos": "noun",
+    "ipa": "/menˈsaxe/",
+    "gender": "m",
+    "frequencyRank": 691,
+    "forms": [{ "form": "mensajes", "tags": "plural" }]
+  },
+  {
+    "lemma": "número",
+    "pos": "noun",
+    "ipa": "/ˈnumeɾo/",
+    "gender": "m",
+    "frequencyRank": 458,
+    "forms": [{ "form": "números", "tags": "plural" }]
+  },
+  {
+    "lemma": "dirección",
+    "pos": "noun",
+    "ipa": "/diɾeɡˈθjon/",
+    "gender": "f",
+    "frequencyRank": 843,
+    "forms": [{ "form": "direcciones", "tags": "plural" }]
+  },
+  {
+    "lemma": "ayuda",
+    "pos": "noun",
+    "ipa": "/aˈʝuda/",
+    "gender": "f",
+    "frequencyRank": 313,
+    "forms": [{ "form": "ayudas", "tags": "plural" }]
+  },
+  {
+    "lemma": "música",
+    "pos": "noun",
+    "ipa": "/ˈmusika/",
+    "gender": "f",
+    "frequencyRank": 577,
+    "forms": [{ "form": "músicas", "tags": "plural" }]
+  },
+  {
+    "lemma": "película",
+    "pos": "noun",
+    "ipa": "/peˈlikula/",
+    "gender": "f",
+    "frequencyRank": 641,
+    "forms": [{ "form": "películas", "tags": "plural" }]
+  },
+  {
+    "lemma": "canción",
+    "pos": "noun",
+    "ipa": "/kanˈθjon/",
+    "gender": "f",
+    "frequencyRank": 866,
+    "forms": [{ "form": "canciones", "tags": "plural" }]
+  },
+  {
+    "lemma": "juego",
+    "pos": "noun",
+    "ipa": "/ˈxweɡo/",
+    "gender": "m",
+    "frequencyRank": 433,
+    "forms": [{ "form": "juegos", "tags": "plural" }]
+  },
+  {
+    "lemma": "ver",
+    "pos": "verb",
+    "ipa": "/ˈbeɾ/",
+    "gender": null,
+    "frequencyRank": 120,
+    "forms": [
+      { "form": "veo", "tags": "first-person indicative present singular" },
+      { "form": "ves", "tags": "indicative present second-person singular" },
+      { "form": "ve", "tags": "indicative present singular third-person" },
+      { "form": "vemos", "tags": "first-person indicative plural present" },
+      { "form": "veis", "tags": "indicative plural present second-person" },
+      { "form": "ven", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "jugar",
+    "pos": "verb",
+    "ipa": "/xuˈɡaɾ/",
+    "gender": null,
+    "frequencyRank": 639,
+    "forms": [
+      { "form": "juego", "tags": "first-person indicative present singular" },
+      { "form": "juegas", "tags": "indicative present second-person singular" },
+      { "form": "juega", "tags": "indicative present singular third-person" },
+      { "form": "jugamos", "tags": "first-person indicative plural present" },
+      { "form": "jugáis", "tags": "indicative plural present second-person" },
+      { "form": "juegan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "interesante",
+    "pos": "adj",
+    "ipa": "/inteɾeˈsante/",
+    "gender": null,
+    "frequencyRank": 886,
+    "forms": [{ "form": "interesantes", "tags": "feminine masculine plural" }]
+  },
+  {
+    "lemma": "fútbol",
+    "pos": "noun",
+    "ipa": "/ˈfudbol/",
+    "gender": "m",
+    "frequencyRank": 2035,
+    "forms": []
+  },
+  {
+    "lemma": "pelota",
+    "pos": "noun",
+    "ipa": "/peˈlota/",
+    "gender": "f",
+    "frequencyRank": 2447,
+    "forms": [{ "form": "pelotas", "tags": "plural" }]
+  },
+  {
+    "lemma": "nadar",
+    "pos": "verb",
+    "ipa": "/naˈdaɾ/",
+    "gender": null,
+    "frequencyRank": 3141,
+    "forms": [
+      { "form": "nado", "tags": "first-person indicative present singular" },
+      { "form": "nadas", "tags": "indicative present second-person singular" },
+      { "form": "nada", "tags": "indicative present singular third-person" },
+      { "form": "nadamos", "tags": "first-person indicative plural present" },
+      { "form": "nadáis", "tags": "indicative plural present second-person" },
+      { "form": "nadan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "correr",
+    "pos": "verb",
+    "ipa": "/koˈreɾ/",
+    "gender": null,
+    "frequencyRank": 1339,
+    "forms": [
+      { "form": "corro", "tags": "first-person indicative present singular" },
+      { "form": "corres", "tags": "indicative present second-person singular" },
+      { "form": "corre", "tags": "indicative present singular third-person" },
+      { "form": "corremos", "tags": "first-person indicative plural present" },
+      { "form": "corréis", "tags": "indicative plural present second-person" },
+      { "form": "corren", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "bicicleta",
+    "pos": "noun",
+    "ipa": "/biθiˈkleta/",
+    "gender": "f",
+    "frequencyRank": 3371,
+    "forms": [{ "form": "bicicletas", "tags": "plural" }]
+  },
+  {
+    "lemma": "montar",
+    "pos": "verb",
+    "ipa": "/monˈtaɾ/",
+    "gender": null,
+    "frequencyRank": 3270,
+    "forms": [
+      { "form": "monto", "tags": "first-person indicative present singular" },
+      { "form": "montas", "tags": "indicative present second-person singular" },
+      { "form": "monta", "tags": "indicative present singular third-person" },
+      { "form": "montamos", "tags": "first-person indicative plural present" },
+      { "form": "montáis", "tags": "indicative plural present second-person" },
+      { "form": "montan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "deporte",
+    "pos": "noun",
+    "ipa": "/deˈpoɾte/",
+    "gender": "m",
+    "frequencyRank": 4299,
+    "forms": [{ "form": "deportes", "tags": "plural" }]
+  },
+  {
+    "lemma": "cine",
+    "pos": "noun",
+    "ipa": "/ˈθine/",
+    "gender": "m",
+    "frequencyRank": 1406,
+    "forms": [{ "form": "cines", "tags": "plural" }]
+  },
+  {
+    "lemma": "fiesta",
+    "pos": "noun",
+    "ipa": "/ˈfjesta/",
+    "gender": "f",
+    "frequencyRank": 447,
+    "forms": [{ "form": "fiestas", "tags": "plural" }]
+  },
+  {
+    "lemma": "regalo",
+    "pos": "noun",
+    "ipa": "/reˈɡalo/",
+    "gender": "m",
+    "frequencyRank": 918,
+    "forms": [{ "form": "regalos", "tags": "plural" }]
+  },
+  {
+    "lemma": "cumpleaños",
+    "pos": "noun",
+    "ipa": "/kumpleˈaɲos/",
+    "gender": "m",
+    "frequencyRank": 863,
+    "forms": []
+  },
+  {
+    "lemma": "cantar",
+    "pos": "verb",
+    "ipa": "/kanˈtaɾ/",
+    "gender": null,
+    "frequencyRank": 1620,
+    "forms": [
+      { "form": "canto", "tags": "first-person indicative present singular" },
+      { "form": "cantas", "tags": "indicative present second-person singular" },
+      { "form": "canta", "tags": "indicative present singular third-person" },
+      { "form": "cantamos", "tags": "first-person indicative plural present" },
+      { "form": "cantáis", "tags": "indicative plural present second-person" },
+      { "form": "cantan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "bailar",
+    "pos": "verb",
+    "ipa": "/baiˈlaɾ/",
+    "gender": null,
+    "frequencyRank": 1222,
+    "forms": [
+      { "form": "bailo", "tags": "first-person indicative present singular" },
+      { "form": "bailas", "tags": "indicative present second-person singular" },
+      { "form": "baila", "tags": "indicative present singular third-person" },
+      { "form": "bailamos", "tags": "first-person indicative plural present" },
+      { "form": "bailáis", "tags": "indicative plural present second-person" },
+      { "form": "bailan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "mucho",
+    "pos": "adv",
+    "ipa": "/ˈmut͡ʃo/",
+    "gender": null,
+    "frequencyRank": 103,
+    "forms": []
+  },
+  {
+    "lemma": "cocinar",
+    "pos": "verb",
+    "ipa": "/koθiˈnaɾ/",
+    "gender": null,
+    "frequencyRank": 3132,
+    "forms": [
+      { "form": "cocino", "tags": "first-person indicative present singular" },
+      { "form": "cocinas", "tags": "indicative present second-person singular" },
+      { "form": "cocina", "tags": "indicative present singular third-person" },
+      { "form": "cocinamos", "tags": "first-person indicative plural present" },
+      { "form": "cocináis", "tags": "indicative plural present second-person" },
+      { "form": "cocinan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "dibujar",
+    "pos": "verb",
+    "ipa": "/dibuˈxaɾ/",
+    "gender": null,
+    "frequencyRank": 8640,
+    "forms": [
+      { "form": "dibujo", "tags": "first-person indicative present singular" },
+      { "form": "dibujas", "tags": "indicative present second-person singular" },
+      { "form": "dibuja", "tags": "indicative present singular third-person" },
+      { "form": "dibujamos", "tags": "first-person indicative plural present" },
+      { "form": "dibujáis", "tags": "indicative plural present second-person" },
+      { "form": "dibujan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "foto",
+    "pos": "noun",
+    "ipa": "/ˈfoto/",
+    "gender": "f",
+    "frequencyRank": 767,
+    "forms": [{ "form": "fotos", "tags": "plural" }]
+  },
+  {
+    "lemma": "jardín",
+    "pos": "noun",
+    "ipa": "/xaɾˈdin/",
+    "gender": "m",
+    "frequencyRank": 1829,
+    "forms": [{ "form": "jardines", "tags": "plural" }]
+  },
+  {
+    "lemma": "flor",
+    "pos": "noun",
+    "ipa": "/ˈfloɾ/",
+    "gender": "f",
+    "frequencyRank": 3172,
+    "forms": [{ "form": "flores", "tags": "plural" }]
+  },
+  {
+    "lemma": "libre",
+    "pos": "adj",
+    "ipa": "/ˈlibɾe/",
+    "gender": null,
+    "frequencyRank": 634,
+    "forms": [{ "form": "libres", "tags": "feminine masculine plural" }]
+  },
+  {
+    "lemma": "tiempo",
+    "pos": "noun",
+    "ipa": "/ˈtjempo/",
+    "gender": "m",
+    "frequencyRank": 95,
+    "forms": [{ "form": "tiempos", "tags": "plural" }]
+  },
+  {
+    "lemma": "sol",
+    "pos": "noun",
+    "ipa": "/ˈsol/",
+    "gender": "m",
+    "frequencyRank": 824,
+    "forms": [{ "form": "soles", "tags": "plural" }]
+  },
+  {
+    "lemma": "lluvia",
+    "pos": "noun",
+    "ipa": "/ˈʝubja/",
+    "gender": "f",
+    "frequencyRank": 2173,
+    "forms": [{ "form": "lluvias", "tags": "plural" }]
+  },
+  {
+    "lemma": "nieve",
+    "pos": "noun",
+    "ipa": "/ˈnjebe/",
+    "gender": "f",
+    "frequencyRank": 2273,
+    "forms": [{ "form": "nieves", "tags": "plural" }]
+  },
+  {
+    "lemma": "viento",
+    "pos": "noun",
+    "ipa": "/ˈbjento/",
+    "gender": "m",
+    "frequencyRank": 1658,
+    "forms": [{ "form": "vientos", "tags": "plural" }]
+  },
+  {
+    "lemma": "frío",
+    "pos": "noun",
+    "ipa": "/ˈfɾio/",
+    "gender": "m",
+    "frequencyRank": 1044,
+    "forms": [{ "form": "fríos", "tags": "plural" }]
+  },
+  {
+    "lemma": "calor",
+    "pos": "noun",
+    "ipa": "/kaˈloɾ/",
+    "gender": "m",
+    "frequencyRank": 1369,
+    "forms": [{ "form": "calores", "tags": "plural" }]
+  },
+  {
+    "lemma": "hacer",
+    "pos": "verb",
+    "ipa": "/aˈθeɾ/",
+    "gender": null,
+    "frequencyRank": 68,
+    "forms": [
+      { "form": "hago", "tags": "first-person indicative present singular" },
+      { "form": "haces", "tags": "indicative present second-person singular" },
+      { "form": "hace", "tags": "indicative present singular third-person" },
+      { "form": "hacemos", "tags": "first-person indicative plural present" },
+      { "form": "hacéis", "tags": "indicative plural present second-person" },
+      { "form": "hacen", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "primavera",
+    "pos": "noun",
+    "ipa": "/pɾimaˈbeɾa/",
+    "gender": "f",
+    "frequencyRank": 2900,
+    "forms": [{ "form": "primaveras", "tags": "plural" }]
+  },
+  {
+    "lemma": "verano",
+    "pos": "noun",
+    "ipa": "/beˈɾano/",
+    "gender": "m",
+    "frequencyRank": 1331,
+    "forms": [{ "form": "veranos", "tags": "plural" }]
+  },
+  {
+    "lemma": "otoño",
+    "pos": "noun",
+    "ipa": "/oˈtoɲo/",
+    "gender": "m",
+    "frequencyRank": 5113,
+    "forms": [{ "form": "otoños", "tags": "plural" }]
+  },
+  {
+    "lemma": "invierno",
+    "pos": "noun",
+    "ipa": "/imˈbjeɾno/",
+    "gender": "m",
+    "frequencyRank": 2609,
+    "forms": [{ "form": "inviernos", "tags": "plural" }]
+  },
+  {
+    "lemma": "año",
+    "pos": "noun",
+    "ipa": "/ˈaɲo/",
+    "gender": "m",
+    "frequencyRank": 331,
+    "forms": [{ "form": "años", "tags": "plural" }]
+  },
+  {
+    "lemma": "mes",
+    "pos": "noun",
+    "ipa": "/ˈmes/",
+    "gender": "m",
+    "frequencyRank": 822,
+    "forms": [{ "form": "meses", "tags": "plural" }]
+  },
+  {
+    "lemma": "cuándo",
+    "pos": "adv",
+    "ipa": "/ˈkwando/",
+    "gender": null,
+    "frequencyRank": 394,
+    "forms": []
+  },
+  {
+    "lemma": "mar",
+    "pos": "noun",
+    "ipa": "/ˈmaɾ/",
+    "gender": "m",
+    "frequencyRank": 1036,
+    "forms": [{ "form": "mares", "tags": "plural" }]
+  },
+  {
+    "lemma": "montaña",
+    "pos": "noun",
+    "ipa": "/monˈtaɲa/",
+    "gender": "f",
+    "frequencyRank": 2026,
+    "forms": [{ "form": "montañas", "tags": "plural" }]
+  },
+  {
+    "lemma": "río",
+    "pos": "noun",
+    "ipa": "/ˈrio/",
+    "gender": "m",
+    "frequencyRank": 1259,
+    "forms": [{ "form": "ríos", "tags": "plural" }]
+  },
+  {
+    "lemma": "lago",
+    "pos": "noun",
+    "ipa": "/ˈlaɡo/",
+    "gender": "m",
+    "frequencyRank": 2191,
+    "forms": [{ "form": "lagos", "tags": "plural" }]
+  },
+  {
+    "lemma": "bosque",
+    "pos": "noun",
+    "ipa": "/ˈboske/",
+    "gender": "m",
+    "frequencyRank": 1385,
+    "forms": [{ "form": "bosques", "tags": "plural" }]
+  },
+  {
+    "lemma": "isla",
+    "pos": "noun",
+    "ipa": "/ˈisla/",
+    "gender": "f",
+    "frequencyRank": 1353,
+    "forms": [{ "form": "islas", "tags": "plural" }]
+  },
+  {
+    "lemma": "árbol",
+    "pos": "noun",
+    "ipa": "/ˈaɾbol/",
+    "gender": "m",
+    "frequencyRank": 1517,
+    "forms": [{ "form": "árboles", "tags": "plural" }]
+  },
+  {
+    "lemma": "paraguas",
+    "pos": "noun",
+    "ipa": "/paˈɾaɡwas/",
+    "gender": "m",
+    "frequencyRank": 8706,
+    "forms": []
+  },
+  {
+    "lemma": "cielo",
+    "pos": "noun",
+    "ipa": "/ˈθjelo/",
+    "gender": "m",
+    "frequencyRank": 623,
+    "forms": [{ "form": "cielos", "tags": "plural" }]
+  },
+  {
+    "lemma": "estrella",
+    "pos": "noun",
+    "ipa": "/esˈtɾeʝa/",
+    "gender": "f",
+    "frequencyRank": 1183,
+    "forms": [{ "form": "estrellas", "tags": "plural" }]
+  },
+  {
+    "lemma": "fuera",
+    "pos": "adv",
+    "ipa": "/ˈfweɾa/",
+    "gender": null,
+    "frequencyRank": 160,
+    "forms": []
+  },
+  {
+    "lemma": "fuerte",
+    "pos": "adj",
+    "ipa": "/ˈfweɾte/",
+    "gender": null,
+    "frequencyRank": 465,
+    "forms": [{ "form": "fuertes", "tags": "feminine masculine plural" }]
+  },
+  {
+    "lemma": "helado",
+    "pos": "noun",
+    "ipa": "/eˈlado/",
+    "gender": "m",
+    "frequencyRank": 2231,
+    "forms": [{ "form": "helados", "tags": "plural" }]
+  },
+  {
+    "lemma": "mojado",
+    "pos": "adj",
+    "ipa": "/moˈxado/",
+    "gender": null,
+    "frequencyRank": 7449,
+    "forms": [
+      { "form": "mojada", "tags": "feminine" },
+      { "form": "mojados", "tags": "masculine plural" },
+      { "form": "mojadas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "cabeza",
+    "pos": "noun",
+    "ipa": "/kaˈbeθa/",
+    "gender": "f",
+    "frequencyRank": 274,
+    "forms": [{ "form": "cabezas", "tags": "plural" }]
+  },
+  {
+    "lemma": "ojo",
+    "pos": "noun",
+    "ipa": "/ˈoxo/",
+    "gender": "m",
+    "frequencyRank": 1240,
+    "forms": [{ "form": "ojos", "tags": "plural" }]
+  },
+  {
+    "lemma": "oreja",
+    "pos": "noun",
+    "ipa": "/oˈɾexa/",
+    "gender": "f",
+    "frequencyRank": 4942,
+    "forms": [{ "form": "orejas", "tags": "plural" }]
+  },
+  {
+    "lemma": "nariz",
+    "pos": "noun",
+    "ipa": "/naˈɾiθ/",
+    "gender": "f",
+    "frequencyRank": 1693,
+    "forms": [{ "form": "narices", "tags": "plural" }]
+  },
+  {
+    "lemma": "boca",
+    "pos": "noun",
+    "ipa": "/ˈboka/",
+    "gender": "f",
+    "frequencyRank": 705,
+    "forms": [{ "form": "bocas", "tags": "plural" }]
+  },
+  {
+    "lemma": "mano",
+    "pos": "noun",
+    "ipa": "/ˈmano/",
+    "gender": "f",
+    "frequencyRank": 373,
+    "forms": [{ "form": "manos", "tags": "plural" }]
+  },
+  {
+    "lemma": "pierna",
+    "pos": "noun",
+    "ipa": "/ˈpjeɾna/",
+    "gender": "f",
+    "frequencyRank": 1676,
+    "forms": [{ "form": "piernas", "tags": "plural" }]
+  },
+  {
+    "lemma": "doler",
+    "pos": "verb",
+    "ipa": "/doˈleɾ/",
+    "gender": null,
+    "frequencyRank": 7661,
+    "forms": [
+      { "form": "duelo", "tags": "first-person indicative present singular" },
+      { "form": "dueles", "tags": "indicative present second-person singular" },
+      { "form": "duele", "tags": "indicative present singular third-person" },
+      { "form": "dolemos", "tags": "first-person indicative plural present" },
+      { "form": "doléis", "tags": "indicative plural present second-person" },
+      { "form": "duelen", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "enfermo",
+    "pos": "adj",
+    "ipa": "/enˈfeɾmo/",
+    "gender": null,
+    "frequencyRank": 1184,
+    "forms": [
+      { "form": "enferma", "tags": "feminine" },
+      { "form": "enfermos", "tags": "masculine plural" },
+      { "form": "enfermas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "sano",
+    "pos": "adj",
+    "ipa": "/ˈsano/",
+    "gender": null,
+    "frequencyRank": 4063,
+    "forms": [
+      { "form": "sana", "tags": "feminine" },
+      { "form": "sanos", "tags": "masculine plural" },
+      { "form": "sanas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "fiebre",
+    "pos": "noun",
+    "ipa": "/ˈfjebɾe/",
+    "gender": "f",
+    "frequencyRank": 3120,
+    "forms": [{ "form": "fiebres", "tags": "plural" }]
+  },
+  {
+    "lemma": "tos",
+    "pos": "noun",
+    "ipa": "/ˈtos/",
+    "gender": "f",
+    "frequencyRank": 9618,
+    "forms": [{ "form": "toses", "tags": "plural" }]
+  },
+  {
+    "lemma": "estómago",
+    "pos": "noun",
+    "ipa": "/esˈtomaɡo/",
+    "gender": "m",
+    "frequencyRank": 2318,
+    "forms": [{ "form": "estómagos", "tags": "plural" }]
+  },
+  {
+    "lemma": "diente",
+    "pos": "noun",
+    "ipa": "/ˈdjente/",
+    "gender": "m",
+    "frequencyRank": 5809,
+    "forms": [{ "form": "dientes", "tags": "plural" }]
+  },
+  {
+    "lemma": "medicina",
+    "pos": "noun",
+    "ipa": "/mediˈθina/",
+    "gender": "f",
+    "frequencyRank": 1838,
+    "forms": [{ "form": "medicinas", "tags": "plural" }]
+  },
+  {
+    "lemma": "pastilla",
+    "pos": "noun",
+    "ipa": "/pasˈtiʝa/",
+    "gender": "f",
+    "frequencyRank": 8797,
+    "forms": [{ "form": "pastillas", "tags": "plural" }]
+  },
+  {
+    "lemma": "descansar",
+    "pos": "verb",
+    "ipa": "/deskanˈsaɾ/",
+    "gender": null,
+    "frequencyRank": 1937,
+    "forms": [
+      { "form": "descanso", "tags": "first-person indicative present singular" },
+      { "form": "descansas", "tags": "indicative present second-person singular" },
+      { "form": "descansa", "tags": "indicative present singular third-person" },
+      { "form": "descansamos", "tags": "first-person indicative plural present" },
+      { "form": "descansáis", "tags": "indicative plural present second-person" },
+      { "form": "descansan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "poder",
+    "pos": "verb",
+    "ipa": "/poˈdeɾ/",
+    "gender": null,
+    "frequencyRank": 362,
+    "forms": [
+      { "form": "puedo", "tags": "first-person indicative present singular" },
+      { "form": "puedes", "tags": "indicative present second-person singular" },
+      { "form": "puede", "tags": "indicative present singular third-person" },
+      { "form": "podemos", "tags": "first-person indicative plural present" },
+      { "form": "podéis", "tags": "indicative plural present second-person" },
+      { "form": "pueden", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "caminar",
+    "pos": "verb",
+    "ipa": "/kamiˈnaɾ/",
+    "gender": null,
+    "frequencyRank": 1560,
+    "forms": [
+      { "form": "camino", "tags": "first-person indicative present singular" },
+      { "form": "caminas", "tags": "indicative present second-person singular" },
+      { "form": "camina", "tags": "indicative present singular third-person" },
+      { "form": "caminamos", "tags": "first-person indicative plural present" },
+      { "form": "camináis", "tags": "indicative plural present second-person" },
+      { "form": "caminan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "todavía",
+    "pos": "adv",
+    "ipa": "/todaˈbia/",
+    "gender": null,
+    "frequencyRank": 264,
+    "forms": []
+  },
+  {
+    "lemma": "cuidado",
+    "pos": "noun",
+    "ipa": "/kwiˈdado/",
+    "gender": "m",
+    "frequencyRank": 379,
+    "forms": [{ "form": "cuidados", "tags": "plural" }]
+  },
+  {
+    "lemma": "verdura",
+    "pos": "noun",
+    "ipa": "/beɾˈduɾa/",
+    "gender": "f",
+    "frequencyRank": 24570,
+    "forms": [{ "form": "verduras", "tags": "plural" }]
+  },
+  {
+    "lemma": "salud",
+    "pos": "noun",
+    "ipa": "/saˈlud/",
+    "gender": "f",
+    "frequencyRank": 983,
+    "forms": [{ "form": "saludes", "tags": "plural" }]
+  },
+  {
+    "lemma": "azúcar",
+    "pos": "noun",
+    "ipa": "/aˈθukaɾ/",
+    "gender": "m",
+    "frequencyRank": 2630,
+    "forms": [{ "form": "azúcares", "tags": "plural" }]
+  },
+  {
+    "lemma": "cuerpo",
+    "pos": "noun",
+    "ipa": "/ˈkweɾpo/",
+    "gender": "m",
+    "frequencyRank": 435,
+    "forms": [{ "form": "cuerpos", "tags": "plural" }]
+  },
+  {
+    "lemma": "corazón",
+    "pos": "noun",
+    "ipa": "/koɾaˈθon/",
+    "gender": "m",
+    "frequencyRank": 355,
+    "forms": [{ "form": "corazones", "tags": "plural" }]
+  },
+  {
+    "lemma": "poco",
+    "pos": "adv",
+    "ipa": "/ˈpoko/",
+    "gender": null,
+    "frequencyRank": 133,
+    "forms": []
+  },
+  {
+    "lemma": "vaso",
+    "pos": "noun",
+    "ipa": "/ˈbaso/",
+    "gender": "m",
+    "frequencyRank": 2522,
+    "forms": [{ "form": "vasos", "tags": "plural" }]
+  },
+  {
+    "lemma": "tren",
+    "pos": "noun",
+    "ipa": "/ˈtɾen/",
+    "gender": "m",
+    "frequencyRank": 951,
+    "forms": [{ "form": "trenes", "tags": "plural" }]
+  },
+  {
+    "lemma": "autobús",
+    "pos": "noun",
+    "ipa": "/autoˈbus/",
+    "gender": "m",
+    "frequencyRank": 1702,
+    "forms": [{ "form": "autobuses", "tags": "plural" }]
+  },
+  {
+    "lemma": "coche",
+    "pos": "noun",
+    "ipa": "/ˈkot͡ʃe/",
+    "gender": "m",
+    "frequencyRank": 408,
+    "forms": [{ "form": "coches", "tags": "plural" }]
+  },
+  {
+    "lemma": "avión",
+    "pos": "noun",
+    "ipa": "/aˈbjon/",
+    "gender": "m",
+    "frequencyRank": 929,
+    "forms": [{ "form": "aviones", "tags": "plural" }]
+  },
+  {
+    "lemma": "barco",
+    "pos": "noun",
+    "ipa": "/ˈbaɾko/",
+    "gender": "m",
+    "frequencyRank": 849,
+    "forms": [{ "form": "barcos", "tags": "plural" }]
+  },
+  {
+    "lemma": "estación",
+    "pos": "noun",
+    "ipa": "/estaˈθjon/",
+    "gender": "f",
+    "frequencyRank": 1179,
+    "forms": [{ "form": "estaciones", "tags": "plural" }]
+  },
+  {
+    "lemma": "parada",
+    "pos": "noun",
+    "ipa": "/paˈɾada/",
+    "gender": "f",
+    "frequencyRank": 2567,
+    "forms": [{ "form": "paradas", "tags": "plural" }]
+  },
+  {
+    "lemma": "viajar",
+    "pos": "verb",
+    "ipa": "/bjaˈxaɾ/",
+    "gender": null,
+    "frequencyRank": 2530,
+    "forms": [
+      { "form": "viajo", "tags": "first-person indicative present singular" },
+      { "form": "viajas", "tags": "indicative present second-person singular" },
+      { "form": "viaja", "tags": "indicative present singular third-person" },
+      { "form": "viajamos", "tags": "first-person indicative plural present" },
+      { "form": "viajáis", "tags": "indicative plural present second-person" },
+      { "form": "viajan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "pasaporte",
+    "pos": "noun",
+    "ipa": "/pasaˈpoɾte/",
+    "gender": "m",
+    "frequencyRank": 4119,
+    "forms": [{ "form": "pasaportes", "tags": "plural" }]
+  },
+  {
+    "lemma": "maleta",
+    "pos": "noun",
+    "ipa": "/maˈleta/",
+    "gender": "f",
+    "frequencyRank": 3226,
+    "forms": [{ "form": "maletas", "tags": "plural" }]
+  },
+  {
+    "lemma": "viaje",
+    "pos": "noun",
+    "ipa": "/biˈaxe/",
+    "gender": "m",
+    "frequencyRank": 626,
+    "forms": [{ "form": "viajes", "tags": "plural" }]
+  },
+  {
+    "lemma": "salida",
+    "pos": "noun",
+    "ipa": "/saˈlida/",
+    "gender": "f",
+    "frequencyRank": 1200,
+    "forms": [{ "form": "salidas", "tags": "plural" }]
+  },
+  {
+    "lemma": "llegada",
+    "pos": "noun",
+    "ipa": "/ʝeˈɡada/",
+    "gender": "f",
+    "frequencyRank": 3885,
+    "forms": [{ "form": "llegadas", "tags": "plural" }]
+  },
+  {
+    "lemma": "billete",
+    "pos": "noun",
+    "ipa": "/biˈʝete/",
+    "gender": "m",
+    "frequencyRank": 3981,
+    "forms": [{ "form": "billetes", "tags": "plural" }]
+  },
+  {
+    "lemma": "llave",
+    "pos": "noun",
+    "ipa": "/ˈʝabe/",
+    "gender": "f",
+    "frequencyRank": 1131,
+    "forms": [{ "form": "llaves", "tags": "plural" }]
+  },
+  {
+    "lemma": "baño",
+    "pos": "noun",
+    "ipa": "/ˈbaɲo/",
+    "gender": "m",
+    "frequencyRank": 715,
+    "forms": [{ "form": "baños", "tags": "plural" }]
+  },
+  {
+    "lemma": "reserva",
+    "pos": "noun",
+    "ipa": "/reˈseɾba/",
+    "gender": "f",
+    "frequencyRank": 3405,
+    "forms": [{ "form": "reservas", "tags": "plural" }]
+  },
+  {
+    "lemma": "toalla",
+    "pos": "noun",
+    "ipa": "/toˈaʝa/",
+    "gender": "f",
+    "frequencyRank": 5272,
+    "forms": [{ "form": "toallas", "tags": "plural" }]
+  },
+  {
+    "lemma": "ducha",
+    "pos": "noun",
+    "ipa": "/ˈdut͡ʃa/",
+    "gender": "f",
+    "frequencyRank": 2822,
+    "forms": [{ "form": "duchas", "tags": "plural" }]
+  },
+  {
+    "lemma": "ascensor",
+    "pos": "noun",
+    "ipa": "/asθenˈsoɾ/",
+    "gender": "m",
+    "frequencyRank": 3548,
+    "forms": [{ "form": "ascensores", "tags": "plural" }]
+  },
+  {
+    "lemma": "funcionar",
+    "pos": "verb",
+    "ipa": "/funθjoˈnaɾ/",
+    "gender": null,
+    "frequencyRank": 1989,
+    "forms": [
+      { "form": "funciono", "tags": "first-person indicative present singular" },
+      { "form": "funcionas", "tags": "indicative present second-person singular" },
+      { "form": "funciona", "tags": "indicative present singular third-person" },
+      { "form": "funcionamos", "tags": "first-person indicative plural present" },
+      { "form": "funcionáis", "tags": "indicative plural present second-person" },
+      { "form": "funcionan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "playa",
+    "pos": "noun",
+    "ipa": "/ˈplaʝa/",
+    "gender": "f",
+    "frequencyRank": 1619,
+    "forms": [{ "form": "playas", "tags": "plural" }]
+  },
+  {
+    "lemma": "turista",
+    "pos": "noun",
+    "ipa": "/tuˈɾista/",
+    "gender": null,
+    "frequencyRank": 11448,
+    "forms": [{ "form": "turistas", "tags": "plural" }]
+  },
+  {
+    "lemma": "país",
+    "pos": "noun",
+    "ipa": "/paˈis/",
+    "gender": "m",
+    "frequencyRank": 583,
+    "forms": [{ "form": "países", "tags": "plural" }]
+  },
+  {
+    "lemma": "postal",
+    "pos": "noun",
+    "ipa": "/posˈtal/",
+    "gender": "f",
+    "frequencyRank": 6499,
+    "forms": [{ "form": "postales", "tags": "plural" }]
+  },
+  {
+    "lemma": "recuerdo",
+    "pos": "noun",
+    "ipa": "/reˈkweɾdo/",
+    "gender": "m",
+    "frequencyRank": 547,
+    "forms": [{ "form": "recuerdos", "tags": "plural" }]
+  },
+  {
+    "lemma": "visitar",
+    "pos": "verb",
+    "ipa": "/bisiˈtaɾ/",
+    "gender": null,
+    "frequencyRank": 2994,
+    "forms": [
+      { "form": "visito", "tags": "first-person indicative present singular" },
+      { "form": "visitas", "tags": "indicative present second-person singular" },
+      { "form": "visita", "tags": "indicative present singular third-person" },
+      { "form": "visitamos", "tags": "first-person indicative plural present" },
+      { "form": "visitáis", "tags": "indicative plural present second-person" },
+      { "form": "visitan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "famoso",
+    "pos": "adj",
+    "ipa": "/faˈmoso/",
+    "gender": null,
+    "frequencyRank": 2258,
+    "forms": [
+      { "form": "famosa", "tags": "feminine" },
+      { "form": "famosos", "tags": "masculine plural" },
+      { "form": "famosas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "plan",
+    "pos": "noun",
+    "ipa": "/ˈplan/",
+    "gender": "m",
+    "frequencyRank": 565,
+    "forms": [{ "form": "planes", "tags": "plural" }]
+  },
+  {
+    "lemma": "próximo",
+    "pos": "adj",
+    "ipa": "/ˈpɾoɡsimo/",
+    "gender": null,
+    "frequencyRank": 1213,
+    "forms": [
+      { "form": "próxima", "tags": "feminine" },
+      { "form": "próximos", "tags": "masculine plural" },
+      { "form": "próximas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "venir",
+    "pos": "verb",
+    "ipa": "/beˈniɾ/",
+    "gender": null,
+    "frequencyRank": 339,
+    "forms": [
+      { "form": "vengo", "tags": "first-person indicative present singular" },
+      { "form": "vienes", "tags": "indicative present second-person singular" },
+      { "form": "viene", "tags": "indicative present singular third-person" },
+      { "form": "venimos", "tags": "first-person indicative plural present" },
+      { "form": "venís", "tags": "indicative plural present second-person" },
+      { "form": "vienen", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "después",
+    "pos": "adv",
+    "ipa": "/desˈpwes/",
+    "gender": null,
+    "frequencyRank": 161,
+    "forms": []
+  },
+  {
+    "lemma": "invitar",
+    "pos": "verb",
+    "ipa": "/imbiˈtaɾ/",
+    "gender": null,
+    "frequencyRank": 5616,
+    "forms": [
+      { "form": "invito", "tags": "first-person indicative present singular" },
+      { "form": "invitas", "tags": "indicative present second-person singular" },
+      { "form": "invita", "tags": "indicative present singular third-person" },
+      { "form": "invitamos", "tags": "first-person indicative plural present" },
+      { "form": "invitáis", "tags": "indicative plural present second-person" },
+      { "form": "invitan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "fin",
+    "pos": "noun",
+    "ipa": "/ˈfin/",
+    "gender": "m",
+    "frequencyRank": 386,
+    "forms": [{ "form": "fines", "tags": "plural" }]
+  },
+  {
+    "lemma": "idea",
+    "pos": "noun",
+    "ipa": "/iˈdea/",
+    "gender": "f",
+    "frequencyRank": 241,
+    "forms": [{ "form": "ideas", "tags": "plural" }]
+  },
+  {
+    "lemma": "junto",
+    "pos": "adj",
+    "ipa": "/ˈxunto/",
+    "gender": null,
+    "frequencyRank": 959,
+    "forms": [
+      { "form": "junta", "tags": "feminine" },
+      { "form": "juntos", "tags": "masculine plural" },
+      { "form": "juntas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "claro",
+    "pos": "adv",
+    "ipa": "/ˈklaɾo/",
+    "gender": null,
+    "frequencyRank": 166,
+    "forms": []
+  },
+  {
+    "lemma": "quizás",
+    "pos": "adv",
+    "ipa": "/kiˈθas/",
+    "gender": null,
+    "frequencyRank": 328,
+    "forms": []
+  },
+  {
+    "lemma": "invitación",
+    "pos": "noun",
+    "ipa": "/imbitaˈθjon/",
+    "gender": "f",
+    "frequencyRank": 3577,
+    "forms": [{ "form": "invitaciones", "tags": "plural" }]
+  },
+  {
+    "lemma": "pena",
+    "pos": "noun",
+    "ipa": "/ˈpena/",
+    "gender": "f",
+    "frequencyRank": 710,
+    "forms": [{ "form": "penas", "tags": "plural" }]
+  },
+  {
+    "lemma": "acuerdo",
+    "pos": "noun",
+    "ipa": "/aˈkweɾdo/",
+    "gender": "m",
+    "frequencyRank": 141,
+    "forms": [{ "form": "acuerdos", "tags": "plural" }]
+  },
+  {
+    "lemma": "vale",
+    "pos": "intj",
+    "ipa": "/ˈbale/",
+    "gender": null,
+    "frequencyRank": 176,
+    "forms": []
+  },
+  {
+    "lemma": "esperar",
+    "pos": "verb",
+    "ipa": "/espeˈɾaɾ/",
+    "gender": null,
+    "frequencyRank": 522,
+    "forms": [
+      { "form": "espero", "tags": "first-person indicative present singular" },
+      { "form": "esperas", "tags": "indicative present second-person singular" },
+      { "form": "espera", "tags": "indicative present singular third-person" },
+      { "form": "esperamos", "tags": "first-person indicative plural present" },
+      { "form": "esperáis", "tags": "indicative plural present second-person" },
+      { "form": "esperan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "llegar",
+    "pos": "verb",
+    "ipa": "/ʝeˈɡaɾ/",
+    "gender": null,
+    "frequencyRank": 400,
+    "forms": [
+      { "form": "llego", "tags": "first-person indicative present singular" },
+      { "form": "llegas", "tags": "indicative present second-person singular" },
+      { "form": "llega", "tags": "indicative present singular third-person" },
+      { "form": "llegamos", "tags": "first-person indicative plural present" },
+      { "form": "llegáis", "tags": "indicative plural present second-person" },
+      { "form": "llegan", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "luego",
+    "pos": "adv",
+    "ipa": "/ˈlweɡo/",
+    "gender": null,
+    "frequencyRank": 197,
+    "forms": []
+  },
+  {
+    "lemma": "pronto",
+    "pos": "adv",
+    "ipa": "/ˈpɾonto/",
+    "gender": null,
+    "frequencyRank": 333,
+    "forms": []
+  },
+  {
+    "lemma": "minuto",
+    "pos": "noun",
+    "ipa": "/miˈnuto/",
+    "gender": "m",
+    "frequencyRank": 579,
+    "forms": [{ "form": "minutos", "tags": "plural" }]
+  },
+  {
+    "lemma": "listo",
+    "pos": "adj",
+    "ipa": "/ˈlisto/",
+    "gender": null,
+    "frequencyRank": 446,
+    "forms": [
+      { "form": "lista", "tags": "feminine" },
+      { "form": "listos", "tags": "masculine plural" },
+      { "form": "listas", "tags": "feminine plural" }
+    ]
+  },
+  {
+    "lemma": "sitio",
+    "pos": "noun",
+    "ipa": "/ˈsitjo/",
+    "gender": "m",
+    "frequencyRank": 558,
+    "forms": [{ "form": "sitios", "tags": "plural" }]
+  },
+  {
+    "lemma": "tarta",
+    "pos": "noun",
+    "ipa": "/ˈtaɾta/",
+    "gender": "f",
+    "frequencyRank": 3893,
+    "forms": [{ "form": "tartas", "tags": "plural" }]
+  },
+  {
+    "lemma": "vino",
+    "pos": "noun",
+    "ipa": "/ˈbino/",
+    "gender": "m",
+    "frequencyRank": 489,
+    "forms": [{ "form": "vinos", "tags": "plural" }]
+  },
+  {
+    "lemma": "cerveza",
+    "pos": "noun",
+    "ipa": "/θeɾˈbeθa/",
+    "gender": "f",
+    "frequencyRank": 1075,
+    "forms": [{ "form": "cervezas", "tags": "plural" }]
+  },
+  {
+    "lemma": "copa",
+    "pos": "noun",
+    "ipa": "/ˈkopa/",
+    "gender": "f",
+    "frequencyRank": 1464,
+    "forms": [{ "form": "copas", "tags": "plural" }]
+  },
+  {
+    "lemma": "celebrar",
+    "pos": "verb",
+    "ipa": "/θeleˈbɾaɾ/",
+    "gender": null,
+    "frequencyRank": 2943,
+    "forms": [
+      { "form": "celebro", "tags": "first-person indicative present singular" },
+      { "form": "celebras", "tags": "indicative present second-person singular" },
+      { "form": "celebra", "tags": "indicative present singular third-person" },
+      { "form": "celebramos", "tags": "first-person indicative plural present" },
+      { "form": "celebráis", "tags": "indicative plural present second-person" },
+      { "form": "celebran", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "traer",
+    "pos": "verb",
+    "ipa": "/tɾaˈeɾ/",
+    "gender": null,
+    "frequencyRank": 1297,
+    "forms": [
+      { "form": "traigo", "tags": "first-person indicative present singular" },
+      { "form": "traes", "tags": "indicative present second-person singular" },
+      { "form": "trae", "tags": "indicative present singular third-person" },
+      { "form": "traemos", "tags": "first-person indicative plural present" },
+      { "form": "traéis", "tags": "indicative plural present second-person" },
+      { "form": "traen", "tags": "indicative plural present third-person" }
+    ]
+  },
+  {
+    "lemma": "vecino",
+    "pos": "noun",
+    "ipa": "/beˈθino/",
+    "gender": "m",
+    "frequencyRank": 3260,
+    "forms": [
+      { "form": "vecinos", "tags": "plural" },
+      { "form": "vecina", "tags": "feminine" },
+      { "form": "vecinas", "tags": "feminine plural" }
+    ]
   }
 ]

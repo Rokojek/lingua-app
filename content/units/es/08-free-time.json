@@ -1,0 +1,294 @@
+{
+  "slug": "free-time",
+  "position": 8,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Free time",
+    "pl": "Wolny czas"
+  },
+  "grammarNote": {
+    "en": "## I like doing it\n\nAfter **me gusta** use the dictionary form of the verb: *Me gusta bailar* (I like dancing), *¿Te gusta cocinar?* (Do you like cooking?).\n\n## Playing\n\n**Jugar** goes with **a**: *Juego al fútbol* (I play football).\n\n| yo | tú | él, ella | nosotros |\n|---|---|---|---|\n| juego | juegas | juega | jugamos |\n\n## We do it\n\nThe ending for *we*: *cant**amos***, *corr**emos***, *escrib**imos***.",
+    "pl": "## Lubię to robić\n\nPo **me gusta** wstaw czasownik ze słownika: *Me gusta bailar* (Lubię tańczyć), *¿Te gusta cocinar?* (Czy lubisz gotować?).\n\n## Gram w piłkę\n\n**Jugar** łączy się z **a**: *Juego al fútbol* (Gram w piłkę nożną).\n\n| yo | tú | él, ella | nosotros |\n|---|---|---|---|\n| juego | juegas | juega | jugamos |\n\n## My robimy\n\nKońcówka dla „my”: *cant**amos***, *corr**emos***, *escrib**imos***."
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "Music and films",
+        "pl": "Muzyka i filmy"
+      },
+      "words": [
+        {
+          "lemma": "música",
+          "pos": "noun",
+          "translation": {
+            "en": "music",
+            "pl": "muzyka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "película",
+          "pos": "noun",
+          "translation": {
+            "en": "film",
+            "pl": "film"
+          }
+        },
+        {
+          "lemma": "canción",
+          "pos": "noun",
+          "translation": {
+            "en": "song",
+            "pl": "piosenka"
+          }
+        },
+        {
+          "lemma": "juego",
+          "pos": "noun",
+          "translation": {
+            "en": "game",
+            "pl": "gra, zabawa"
+          },
+          "image": true
+        },
+        {
+          "lemma": "ver",
+          "pos": "verb",
+          "translation": {
+            "en": "to see, to watch",
+            "pl": "widzieć, oglądać"
+          }
+        },
+        {
+          "lemma": "jugar",
+          "pos": "verb",
+          "translation": {
+            "en": "to play",
+            "pl": "grać, bawić się"
+          }
+        },
+        {
+          "lemma": "interesante",
+          "pos": "adj",
+          "translation": {
+            "en": "interesting",
+            "pl": "ciekawy"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Sport",
+        "pl": "Sport"
+      },
+      "words": [
+        {
+          "lemma": "fútbol",
+          "pos": "noun",
+          "translation": {
+            "en": "football",
+            "pl": "piłka nożna"
+          },
+          "image": true
+        },
+        {
+          "lemma": "pelota",
+          "pos": "noun",
+          "translation": {
+            "en": "ball",
+            "pl": "piłka"
+          },
+          "accept": ["balón"],
+          "image": true
+        },
+        {
+          "lemma": "nadar",
+          "pos": "verb",
+          "translation": {
+            "en": "to swim",
+            "pl": "pływać"
+          },
+          "image": true
+        },
+        {
+          "lemma": "correr",
+          "pos": "verb",
+          "translation": {
+            "en": "to run",
+            "pl": "biegać"
+          },
+          "image": true
+        },
+        {
+          "lemma": "bicicleta",
+          "pos": "noun",
+          "translation": {
+            "en": "bicycle",
+            "pl": "rower"
+          },
+          "accept": ["bici"],
+          "image": true
+        },
+        {
+          "lemma": "montar",
+          "pos": "verb",
+          "translation": {
+            "en": "to ride",
+            "pl": "jeździć"
+          }
+        },
+        {
+          "lemma": "deporte",
+          "pos": "noun",
+          "translation": {
+            "en": "sport",
+            "pl": "sport"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "With friends",
+        "pl": "Ze znajomymi"
+      },
+      "words": [
+        {
+          "lemma": "cine",
+          "pos": "noun",
+          "translation": {
+            "en": "cinema",
+            "pl": "kino"
+          },
+          "image": true
+        },
+        {
+          "lemma": "fiesta",
+          "pos": "noun",
+          "translation": {
+            "en": "party",
+            "pl": "impreza, święto"
+          },
+          "image": true
+        },
+        {
+          "lemma": "regalo",
+          "pos": "noun",
+          "translation": {
+            "en": "present, gift",
+            "pl": "prezent"
+          },
+          "image": true
+        },
+        {
+          "lemma": "cumpleaños",
+          "pos": "noun",
+          "translation": {
+            "en": "birthday",
+            "pl": "urodziny"
+          },
+          "image": true
+        },
+        {
+          "lemma": "cantar",
+          "pos": "verb",
+          "translation": {
+            "en": "to sing",
+            "pl": "śpiewać"
+          },
+          "image": true
+        },
+        {
+          "lemma": "bailar",
+          "pos": "verb",
+          "translation": {
+            "en": "to dance",
+            "pl": "tańczyć"
+          },
+          "image": true
+        },
+        {
+          "lemma": "mucho",
+          "pos": "adv",
+          "translation": {
+            "en": "a lot",
+            "pl": "dużo, bardzo"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "My hobby",
+        "pl": "Moje hobby"
+      },
+      "words": [
+        {
+          "lemma": "cocinar",
+          "pos": "verb",
+          "translation": {
+            "en": "to cook",
+            "pl": "gotować"
+          },
+          "image": true
+        },
+        {
+          "lemma": "dibujar",
+          "pos": "verb",
+          "translation": {
+            "en": "to draw",
+            "pl": "rysować"
+          },
+          "image": true
+        },
+        {
+          "lemma": "foto",
+          "pos": "noun",
+          "translation": {
+            "en": "photo",
+            "pl": "zdjęcie"
+          },
+          "tip": {
+            "pl": "Kończy się na -o, ale jest żeńskie: la foto."
+          },
+          "image": true
+        },
+        {
+          "lemma": "jardín",
+          "pos": "noun",
+          "translation": {
+            "en": "garden",
+            "pl": "ogród"
+          },
+          "image": true
+        },
+        {
+          "lemma": "flor",
+          "pos": "noun",
+          "translation": {
+            "en": "flower",
+            "pl": "kwiat"
+          },
+          "image": true
+        },
+        {
+          "lemma": "libre",
+          "pos": "adj",
+          "translation": {
+            "en": "free",
+            "pl": "wolny"
+          }
+        },
+        {
+          "lemma": "tiempo",
+          "pos": "noun",
+          "translation": {
+            "en": "time, weather",
+            "pl": "czas, pogoda"
+          }
+        }
+      ]
+    }
+  ]
+}

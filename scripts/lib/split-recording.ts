@@ -55,29 +55,61 @@ export function findTexts(file: string, texts: string[]): (Part | null)[] {
     }
   }
 
+  const widen = widener(file);
   const found: (Part | null)[] = texts.map(() => null);
   for (let t = texts.length, p = parts.length; t > 0 && p > 0;) {
     const { from, text, cost } = best[t][p];
     if (cost === Infinity) break;
     if (text) {
-      found[--t] = {
-        // Soft sounds like "s" and "h" at the edges are too quiet to be found.
-        start: Math.max(0, parts[from].start - 0.12),
-        end: parts[p - 1].end + 0.15,
-      };
+      found[--t] = widen(
+        { start: parts[from].start - 0.12, end: parts[p - 1].end + 0.15 },
+        { start: parts[from - 1]?.end ?? 0, end: parts[p]?.start ?? Infinity },
+      );
     }
     p = from;
   }
   return found;
 }
 
-/** Everything between pauses. */
-function findSpeech(file: string): Part[] {
-  const samples = execFileSync(
+/**
+ * Sounds like "s" and "ć" are too high for findSpeech. This moves the edges of a part out
+ * until it is really quiet, but never into the texts around it.
+ */
+function widener(file: string) {
+  const rate = 24_000;
+  const samples = readSamples(file, rate);
+  const step = 0.02;
+  const isLoud = (time: number) => {
+    const first = Math.max(0, Math.round(time * rate));
+    const last = Math.min(samples.length / 2, first + step * rate);
+    for (let i = first; i < last; i++) {
+      if (Math.abs(samples.readInt16LE(i * 2)) > 200) return true;
+    }
+    return false;
+  };
+  const near = [0, 1, 2];
+  return (part: Part, limits: Part): Part => {
+    let { start, end } = part;
+    while (start > limits.start && near.some((i) => isLoud(start - (i + 1) * step)))
+      start -= step;
+    while (end < limits.end && near.some((i) => isLoud(end + i * step))) end += step;
+    return {
+      start: Math.max(0, limits.start, start - 2 * step),
+      end: Math.min(samples.length / 2 / rate, limits.end, end + 2 * step),
+    };
+  };
+}
+
+const readSamples = (file: string, rate: number) =>
+  execFileSync(
     "ffmpeg",
-    ["-v", "error", "-i", file, "-ac", "1", "-ar", "1000", "-f", "s16le", "-"],
+    ["-v", "error", "-i", file, "-ac", "1", "-ar", `${rate}`, "-f", "s16le", "-"],
     { maxBuffer: 1e8 },
   );
+
+/** Everything between pauses. */
+function findSpeech(file: string): Part[] {
+  const samples = readSamples(file, 1000);
   const parts: Part[] = [];
   for (let i = 0; i < samples.length / 2; i++) {
     if (Math.abs(samples.readInt16LE(i * 2)) < 330) continue; // quieter than -40 dB

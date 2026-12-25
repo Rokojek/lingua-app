@@ -123,5 +123,10 @@ Później: kolejne pary językowe, prawdziwi native speakerzy, gamifikacja.
 - Aplikacja to gotowe pliki bez serwera (`output: "export"`) na GitHub Pages: https://rokojek.github.io/lingua-app/. Baza SQLite służy tylko do zbudowania stron. Tabele użytkowników i postępów w schemacie czekają na Etap 8.
 - Postępy, głos, ostatni kurs i zgłoszenia są w localStorage (`src/lib/learner.ts`), osobno na każdym urządzeniu. Lekcje nie są zablokowane.
 - Offline: `scripts/finish-export.mts` tworzy `sw.js`, który zapisuje na telefonie całą aplikację (ok. 17 MB) i potem pobiera tylko zmiany.
-- Publikacja: `npm run publish:app`. Publiczne repo dostaje same pliki, bez lokalnej historii (jest w niej prywatny e-mail). Nie używaj zwykłego `git push`.
+- Publikacja: `npm run publish:app`. Publiczne repo dostaje same pliki, bez lokalnej historii (jest w niej prywatny e-mail). Nie używaj zwykłego `git push`. Na innej gałęzi niż `main` to samo polecenie tylko zapisuje ją w repo, aplikacja się nie zmienia. Użytkownik chce (2026-12-25), żeby repo było na bieżąco z nową pracą.
 - Główne przyciski lekcji trzyma na dole ekranu `ActionBar`.
+- Cel kursu (zaakceptowany 2026-12-25): od A1 do C2, ok. 80 działów na język: A1 12, A2 14, B1 16, B2 18, C1 12, C2 8. Od B2 potrzebne też dłuższe teksty, słuchanie i rozmowa z AI oraz sprawdzenie treści przez native speakera.
+- Kolejność: hiszpańskie głosy Gemini, potem pełne A1, potem pierwsze działy A2 razem z testem poziomującym.
+- Działy A1: 1 Poznawanie ludzi, 2 Jedzenie i picie, 3 Rodzina i dom, 4 Dzień i czas, 5 Miasto i droga, 6 Zakupy i ubrania, 7 Szkoła i praca, 8 Wolny czas, 9 Pogoda i pory roku, 10 Ciało i zdrowie, 11 Podróże, 12 Plany i zaproszenia.
+- Test poziomujący: przy pierwszym wejściu w kurs „Zaczynam od zera” albo „Sprawdź mój poziom” (ok. 5 minut, trudność dopasowuje się do odpowiedzi). Proponuje dział startowy, można go przerwać i powtórzyć w Ustawieniach.
+- Nowe działy powstają na gałęzi `a1-units` i trafiają do `main` dopiero z nagraniami.

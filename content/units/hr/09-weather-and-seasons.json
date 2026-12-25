@@ -1,0 +1,302 @@
+{
+  "slug": "weather-and-seasons",
+  "position": 9,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Weather and seasons",
+    "pl": "Pogoda i pory roku"
+  },
+  "grammarNote": {
+    "en": "## Cold, warm\n\nThere is no word for *it*: *Hladno je* (It is cold), *Toplo je* (It is warm), *Pada kiša* (It is raining).\n\n## When?\n\n| Season | When? |\n|---|---|\n| proljeće (spring) | u proljeće |\n| ljeto (summer) | ljeti |\n| jesen (autumn) | u jesen |\n| zima (winter) | zimi |",
+    "pl": "## Zimno, ciepło\n\nO pogodzie mówisz jak po polsku, bez podmiotu: *Hladno je* (Jest zimno), *Toplo je* (Jest ciepło), *Pada kiša* (Pada deszcz).\n\n## Kiedy?\n\n| Pora roku | Kiedy? |\n|---|---|\n| proljeće | u proljeće |\n| ljeto | ljeti |\n| jesen | u jesen |\n| zima | zimi |\n\n## Uwaga na słowa, które mylą\n\n- **godina** to rok, a godzina to **sat**\n- **mjesec** to miesiąc i księżyc"
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "What is the weather like?",
+        "pl": "Jaka jest pogoda?"
+      },
+      "words": [
+        {
+          "lemma": "sunce",
+          "pos": "noun",
+          "translation": {
+            "en": "sun",
+            "pl": "słońce"
+          },
+          "image": true
+        },
+        {
+          "lemma": "kiša",
+          "pos": "noun",
+          "translation": {
+            "en": "rain",
+            "pl": "deszcz"
+          },
+          "image": true
+        },
+        {
+          "lemma": "snijeg",
+          "pos": "noun",
+          "translation": {
+            "en": "snow",
+            "pl": "śnieg"
+          },
+          "image": true
+        },
+        {
+          "lemma": "vjetar",
+          "pos": "noun",
+          "translation": {
+            "en": "wind",
+            "pl": "wiatr"
+          },
+          "image": true
+        },
+        {
+          "lemma": "hladan",
+          "pos": "adj",
+          "translation": {
+            "en": "cold",
+            "pl": "zimny"
+          },
+          "tip": {
+            "pl": "Jak „chłodny”."
+          }
+        },
+        {
+          "lemma": "topao",
+          "pos": "adj",
+          "translation": {
+            "en": "warm",
+            "pl": "ciepły"
+          }
+        },
+        {
+          "lemma": "padati",
+          "pos": "verb",
+          "translation": {
+            "en": "to fall",
+            "pl": "padać"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Seasons",
+        "pl": "Pory roku"
+      },
+      "words": [
+        {
+          "lemma": "proljeće",
+          "pos": "noun",
+          "translation": {
+            "en": "spring",
+            "pl": "wiosna"
+          },
+          "image": true
+        },
+        {
+          "lemma": "ljeto",
+          "pos": "noun",
+          "translation": {
+            "en": "summer",
+            "pl": "lato"
+          },
+          "image": true
+        },
+        {
+          "lemma": "jesen",
+          "pos": "noun",
+          "translation": {
+            "en": "autumn",
+            "pl": "jesień"
+          },
+          "image": true
+        },
+        {
+          "lemma": "zima",
+          "pos": "noun",
+          "translation": {
+            "en": "winter",
+            "pl": "zima"
+          },
+          "image": true
+        },
+        {
+          "lemma": "godina",
+          "pos": "noun",
+          "translation": {
+            "en": "year",
+            "pl": "rok"
+          },
+          "tip": {
+            "pl": "Nie godzina! Godina to rok."
+          }
+        },
+        {
+          "lemma": "mjesec",
+          "pos": "noun",
+          "translation": {
+            "en": "month, moon",
+            "pl": "miesiąc, księżyc"
+          },
+          "image": true
+        },
+        {
+          "lemma": "kada",
+          "pos": "adv",
+          "translation": {
+            "en": "when",
+            "pl": "kiedy"
+          },
+          "accept": ["kad"]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Nature",
+        "pl": "Przyroda"
+      },
+      "words": [
+        {
+          "lemma": "more",
+          "pos": "noun",
+          "translation": {
+            "en": "sea",
+            "pl": "morze"
+          },
+          "image": true
+        },
+        {
+          "lemma": "planina",
+          "pos": "noun",
+          "translation": {
+            "en": "mountain",
+            "pl": "góra"
+          },
+          "gender": "f",
+          "image": true
+        },
+        {
+          "lemma": "rijeka",
+          "pos": "noun",
+          "translation": {
+            "en": "river",
+            "pl": "rzeka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "jezero",
+          "pos": "noun",
+          "translation": {
+            "en": "lake",
+            "pl": "jezioro"
+          },
+          "image": true
+        },
+        {
+          "lemma": "šuma",
+          "pos": "noun",
+          "translation": {
+            "en": "forest",
+            "pl": "las"
+          },
+          "image": true
+        },
+        {
+          "lemma": "otok",
+          "pos": "noun",
+          "translation": {
+            "en": "island",
+            "pl": "wyspa"
+          },
+          "image": true
+        },
+        {
+          "lemma": "drvo",
+          "pos": "noun",
+          "translation": {
+            "en": "tree",
+            "pl": "drzewo"
+          },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Outside",
+        "pl": "Na dworze"
+      },
+      "words": [
+        {
+          "lemma": "kišobran",
+          "pos": "noun",
+          "translation": {
+            "en": "umbrella",
+            "pl": "parasol"
+          },
+          "image": true
+        },
+        {
+          "lemma": "nebo",
+          "pos": "noun",
+          "translation": {
+            "en": "sky",
+            "pl": "niebo"
+          },
+          "image": true
+        },
+        {
+          "lemma": "zvijezda",
+          "pos": "noun",
+          "translation": {
+            "en": "star",
+            "pl": "gwiazda"
+          },
+          "image": true
+        },
+        {
+          "lemma": "vani",
+          "pos": "adv",
+          "translation": {
+            "en": "outside",
+            "pl": "na dworze"
+          }
+        },
+        {
+          "lemma": "jak",
+          "pos": "adj",
+          "translation": {
+            "en": "strong",
+            "pl": "silny"
+          }
+        },
+        {
+          "lemma": "sladoled",
+          "pos": "noun",
+          "translation": {
+            "en": "ice cream",
+            "pl": "lody"
+          },
+          "tip": {
+            "pl": "Po chorwacku w liczbie pojedynczej."
+          },
+          "image": true
+        },
+        {
+          "lemma": "mokar",
+          "pos": "adj",
+          "translation": {
+            "en": "wet",
+            "pl": "mokry"
+          }
+        }
+      ]
+    }
+  ]
+}

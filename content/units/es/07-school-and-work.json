@@ -1,0 +1,303 @@
+{
+  "slug": "school-and-work",
+  "position": 7,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "School and work",
+    "pl": "Szkoła i praca"
+  },
+  "grammarNote": {
+    "en": "## What is your job?\n\nUse **ser** and the job, without *un* or *una*: *Soy cocinero* (I am a cook). Women: *profesora*, *camarera*, *cocinera*.\n\n## Three groups of verbs\n\n|  | hablar | aprender | escribir |\n|---|---|---|---|\n| yo | habl**o** | aprend**o** | escrib**o** |\n| tú | habl**as** | aprend**es** | escrib**es** |\n| él, ella | habl**a** | aprend**e** | escrib**e** |\n\nIn **entender** the middle changes: *entiendo, entiendes, entiende*.",
+    "pl": "## Kim jesteś z zawodu?\n\n**Ser** i zawód, bez „un” ani „una”: *Soy cocinero* (Jestem kucharzem). Kobiety: *profesora*, *camarera*, *cocinera*.\n\n## Trzy grupy czasowników\n\n|  | hablar | aprender | escribir |\n|---|---|---|---|\n| yo | habl**o** | aprend**o** | escrib**o** |\n| tú | habl**as** | aprend**es** | escrib**es** |\n| él, ella | habl**a** | aprend**e** | escrib**e** |\n\nW **entender** zmienia się środek: *entiendo, entiendes, entiende*."
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "At school",
+        "pl": "W szkole"
+      },
+      "words": [
+        {
+          "lemma": "aprender",
+          "pos": "verb",
+          "translation": {
+            "en": "to learn",
+            "pl": "uczyć się"
+          }
+        },
+        {
+          "lemma": "profesor",
+          "pos": "noun",
+          "translation": {
+            "en": "teacher",
+            "pl": "nauczyciel"
+          },
+          "tip": {
+            "pl": "Kobieta to profesora."
+          },
+          "image": true
+        },
+        {
+          "lemma": "libro",
+          "pos": "noun",
+          "translation": {
+            "en": "book",
+            "pl": "książka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "cuaderno",
+          "pos": "noun",
+          "translation": {
+            "en": "notebook",
+            "pl": "zeszyt"
+          },
+          "image": true
+        },
+        {
+          "lemma": "bolígrafo",
+          "pos": "noun",
+          "translation": {
+            "en": "pen",
+            "pl": "długopis"
+          },
+          "accept": ["boli"],
+          "image": true
+        },
+        {
+          "lemma": "idioma",
+          "pos": "noun",
+          "translation": {
+            "en": "language",
+            "pl": "język"
+          },
+          "tip": {
+            "pl": "Kończy się na -a, ale jest męski: el idioma."
+          }
+        },
+        {
+          "lemma": "entender",
+          "pos": "verb",
+          "translation": {
+            "en": "to understand",
+            "pl": "rozumieć"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Jobs",
+        "pl": "Zawody"
+      },
+      "words": [
+        {
+          "lemma": "médico",
+          "pos": "noun",
+          "translation": {
+            "en": "doctor",
+            "pl": "lekarz"
+          },
+          "tip": {
+            "pl": "Kobieta to médica."
+          },
+          "gender": "m",
+          "image": true
+        },
+        {
+          "lemma": "camarero",
+          "pos": "noun",
+          "translation": {
+            "en": "waiter",
+            "pl": "kelner"
+          },
+          "tip": {
+            "pl": "Kobieta to camarera."
+          },
+          "image": true
+        },
+        {
+          "lemma": "vendedor",
+          "pos": "noun",
+          "translation": {
+            "en": "shop assistant",
+            "pl": "sprzedawca"
+          }
+        },
+        {
+          "lemma": "cocinero",
+          "pos": "noun",
+          "translation": {
+            "en": "cook",
+            "pl": "kucharz"
+          },
+          "image": true
+        },
+        {
+          "lemma": "conductor",
+          "pos": "noun",
+          "translation": {
+            "en": "driver",
+            "pl": "kierowca"
+          },
+          "image": true
+        },
+        {
+          "lemma": "oficina",
+          "pos": "noun",
+          "translation": {
+            "en": "office",
+            "pl": "biuro"
+          },
+          "image": true
+        },
+        {
+          "lemma": "empresa",
+          "pos": "noun",
+          "translation": {
+            "en": "company",
+            "pl": "firma"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Speaking and writing",
+        "pl": "Mówię i piszę"
+      },
+      "words": [
+        {
+          "lemma": "escribir",
+          "pos": "verb",
+          "translation": {
+            "en": "to write",
+            "pl": "pisać"
+          },
+          "image": true
+        },
+        {
+          "lemma": "hablar",
+          "pos": "verb",
+          "translation": {
+            "en": "to speak",
+            "pl": "mówić"
+          }
+        },
+        {
+          "lemma": "escuchar",
+          "pos": "verb",
+          "translation": {
+            "en": "to listen",
+            "pl": "słuchać"
+          },
+          "image": true
+        },
+        {
+          "lemma": "pregunta",
+          "pos": "noun",
+          "translation": {
+            "en": "question",
+            "pl": "pytanie"
+          }
+        },
+        {
+          "lemma": "respuesta",
+          "pos": "noun",
+          "translation": {
+            "en": "answer",
+            "pl": "odpowiedź"
+          }
+        },
+        {
+          "lemma": "palabra",
+          "pos": "noun",
+          "translation": {
+            "en": "word",
+            "pl": "słowo"
+          }
+        },
+        {
+          "lemma": "despacio",
+          "pos": "adv",
+          "translation": {
+            "en": "slowly",
+            "pl": "powoli"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "At the office",
+        "pl": "W biurze"
+      },
+      "words": [
+        {
+          "lemma": "ordenador",
+          "pos": "noun",
+          "translation": {
+            "en": "computer",
+            "pl": "komputer"
+          },
+          "accept": ["computadora"],
+          "image": true
+        },
+        {
+          "lemma": "teléfono",
+          "pos": "noun",
+          "translation": {
+            "en": "telephone",
+            "pl": "telefon"
+          },
+          "image": true
+        },
+        {
+          "lemma": "reunión",
+          "pos": "noun",
+          "translation": {
+            "en": "meeting",
+            "pl": "spotkanie, zebranie"
+          },
+          "image": true
+        },
+        {
+          "lemma": "mensaje",
+          "pos": "noun",
+          "translation": {
+            "en": "message",
+            "pl": "wiadomość"
+          }
+        },
+        {
+          "lemma": "número",
+          "pos": "noun",
+          "translation": {
+            "en": "number",
+            "pl": "numer, liczba"
+          }
+        },
+        {
+          "lemma": "dirección",
+          "pos": "noun",
+          "translation": {
+            "en": "address",
+            "pl": "adres"
+          },
+          "tip": {
+            "pl": "Nie dyrekcja! Dirección to adres."
+          }
+        },
+        {
+          "lemma": "ayuda",
+          "pos": "noun",
+          "translation": {
+            "en": "help",
+            "pl": "pomoc"
+          }
+        }
+      ]
+    }
+  ]
+}

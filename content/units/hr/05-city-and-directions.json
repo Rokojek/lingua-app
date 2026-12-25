@@ -1,0 +1,298 @@
+{
+  "slug": "city-and-directions",
+  "position": 5,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "City and directions",
+    "pl": "Miasto i droga"
+  },
+  "grammarNote": {
+    "en": "## In front of, behind, next to\n\nAfter **ispred**, **iza** and **pored** the ending changes:\n\n| What? | Next to what? |\n|---|---|\n| crkv**a** (church) | pored crkv**e** |\n| kuć**a** (house) | ispred kuć**e** |\n| most (bridge) | iza most**a** |\n\n## Which way?\n\n*Idi ravno* (go straight), *lijevo* (left), *desno* (right). To a stranger say **idite**.",
+    "pl": "## Przed, za, obok\n\nPo **ispred**, **iza** i **pored** końcówka się zmienia, jak po polsku w „obok domu”:\n\n| Co? | Obok czego? |\n|---|---|\n| crkv**a** | pored crkv**e** |\n| kuć**a** | ispred kuć**e** |\n| most | iza most**a** |\n\n## Którędy?\n\n*Idi ravno* (idź prosto), *lijevo* (w lewo), *desno* (w prawo). Do kogoś obcego powiedz **idite**.\n\n## Uwaga na słowa, które mylą\n\n- **banka** to bank, a **pošta** to poczta\n- **karta** to mapa albo bilet"
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "In the city",
+        "pl": "W mieście"
+      },
+      "words": [
+        {
+          "lemma": "grad",
+          "pos": "noun",
+          "translation": {
+            "en": "city",
+            "pl": "miasto"
+          },
+          "image": true
+        },
+        {
+          "lemma": "ulica",
+          "pos": "noun",
+          "translation": {
+            "en": "street",
+            "pl": "ulica"
+          },
+          "image": true
+        },
+        {
+          "lemma": "trg",
+          "pos": "noun",
+          "translation": {
+            "en": "square",
+            "pl": "plac, rynek"
+          },
+          "tip": {
+            "pl": "Jak „targ”, ale to plac."
+          },
+          "image": true
+        },
+        {
+          "lemma": "trgovina",
+          "pos": "noun",
+          "translation": {
+            "en": "shop",
+            "pl": "sklep"
+          },
+          "accept": ["dućan"],
+          "image": true
+        },
+        {
+          "lemma": "ljekarna",
+          "pos": "noun",
+          "translation": {
+            "en": "pharmacy",
+            "pl": "apteka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "crkva",
+          "pos": "noun",
+          "translation": {
+            "en": "church",
+            "pl": "kościół"
+          },
+          "tip": {
+            "pl": "Jak „cerkiew”."
+          },
+          "image": true
+        },
+        {
+          "lemma": "most",
+          "pos": "noun",
+          "translation": {
+            "en": "bridge",
+            "pl": "most"
+          },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Near and far",
+        "pl": "Blisko i daleko"
+      },
+      "words": [
+        {
+          "lemma": "blizu",
+          "pos": "adv",
+          "translation": {
+            "en": "near",
+            "pl": "blisko"
+          }
+        },
+        {
+          "lemma": "daleko",
+          "pos": "adv",
+          "translation": {
+            "en": "far",
+            "pl": "daleko"
+          }
+        },
+        {
+          "lemma": "ispred",
+          "pos": "prep",
+          "translation": {
+            "en": "in front of",
+            "pl": "przed"
+          }
+        },
+        {
+          "lemma": "iza",
+          "pos": "prep",
+          "translation": {
+            "en": "behind",
+            "pl": "za"
+          }
+        },
+        {
+          "lemma": "pored",
+          "pos": "prep",
+          "translation": {
+            "en": "next to",
+            "pl": "obok"
+          },
+          "accept": ["kraj", "do"]
+        },
+        {
+          "lemma": "tamo",
+          "pos": "adv",
+          "translation": {
+            "en": "there",
+            "pl": "tam"
+          }
+        },
+        {
+          "lemma": "centar",
+          "pos": "noun",
+          "translation": {
+            "en": "centre",
+            "pl": "centrum"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Which way?",
+        "pl": "Którędy?"
+      },
+      "words": [
+        {
+          "lemma": "lijevo",
+          "pos": "adv",
+          "translation": {
+            "en": "left",
+            "pl": "w lewo, po lewej"
+          }
+        },
+        {
+          "lemma": "desno",
+          "pos": "adv",
+          "translation": {
+            "en": "right",
+            "pl": "w prawo, po prawej"
+          }
+        },
+        {
+          "lemma": "ravno",
+          "pos": "adv",
+          "translation": {
+            "en": "straight ahead",
+            "pl": "prosto"
+          },
+          "tip": {
+            "pl": "Jak „równo”."
+          }
+        },
+        {
+          "lemma": "put",
+          "pos": "noun",
+          "translation": {
+            "en": "way",
+            "pl": "droga"
+          }
+        },
+        {
+          "lemma": "karta",
+          "pos": "noun",
+          "translation": {
+            "en": "map, ticket",
+            "pl": "mapa, bilet"
+          },
+          "image": true
+        },
+        {
+          "lemma": "tražiti",
+          "pos": "verb",
+          "translation": {
+            "en": "to look for",
+            "pl": "szukać"
+          }
+        },
+        {
+          "lemma": "znati",
+          "pos": "verb",
+          "translation": {
+            "en": "to know",
+            "pl": "wiedzieć, znać"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Open or closed?",
+        "pl": "Otwarte czy zamknięte?"
+      },
+      "words": [
+        {
+          "lemma": "hotel",
+          "pos": "noun",
+          "translation": {
+            "en": "hotel",
+            "pl": "hotel"
+          },
+          "image": true
+        },
+        {
+          "lemma": "muzej",
+          "pos": "noun",
+          "translation": {
+            "en": "museum",
+            "pl": "muzeum"
+          },
+          "image": true
+        },
+        {
+          "lemma": "park",
+          "pos": "noun",
+          "translation": {
+            "en": "park",
+            "pl": "park"
+          },
+          "image": true
+        },
+        {
+          "lemma": "banka",
+          "pos": "noun",
+          "translation": {
+            "en": "bank",
+            "pl": "bank"
+          },
+          "tip": {
+            "pl": "Nie bańka! Banka to bank."
+          }
+        },
+        {
+          "lemma": "pošta",
+          "pos": "noun",
+          "translation": {
+            "en": "post office",
+            "pl": "poczta"
+          }
+        },
+        {
+          "lemma": "otvoren",
+          "pos": "adj",
+          "translation": {
+            "en": "open",
+            "pl": "otwarty"
+          },
+          "image": true
+        },
+        {
+          "lemma": "zatvoren",
+          "pos": "adj",
+          "translation": {
+            "en": "closed",
+            "pl": "zamknięty"
+          },
+          "image": true
+        }
+      ]
+    }
+  ]
+}

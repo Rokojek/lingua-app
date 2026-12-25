@@ -1,0 +1,295 @@
+{
+  "slug": "weather-and-seasons",
+  "position": 9,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Weather and seasons",
+    "pl": "Pogoda i pory roku"
+  },
+  "grammarNote": {
+    "en": "## Weather with hacer\n\nFor weather say **hace**: *hace frío* (it is cold), *hace calor* (it is hot), *hace sol* (it is sunny), *hace viento* (it is windy).\n\nWhen you feel cold yourself, use **tener**: *Tengo frío* (I am cold).\n\n## When?\n\n**En** and the season: *en verano* (in summer), *en invierno* (in winter).\n\n## To do\n\n| yo | tú | él, ella |\n|---|---|---|\n| hago | haces | hace |",
+    "pl": "## Pogoda z hacer\n\nO pogodzie mówisz **hace**: *hace frío* (jest zimno), *hace calor* (jest gorąco), *hace sol* (świeci słońce), *hace viento* (wieje).\n\nGdy to tobie jest zimno, użyj **tener**: *Tengo frío* (Zimno mi).\n\n## Kiedy?\n\n**En** i pora roku: *en verano* (latem), *en invierno* (zimą).\n\n## Robić\n\n| yo | tú | él, ella |\n|---|---|---|\n| hago | haces | hace |"
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "What is the weather like?",
+        "pl": "Jaka jest pogoda?"
+      },
+      "words": [
+        {
+          "lemma": "sol",
+          "pos": "noun",
+          "translation": {
+            "en": "sun",
+            "pl": "słońce"
+          },
+          "image": true
+        },
+        {
+          "lemma": "lluvia",
+          "pos": "noun",
+          "translation": {
+            "en": "rain",
+            "pl": "deszcz"
+          },
+          "image": true
+        },
+        {
+          "lemma": "nieve",
+          "pos": "noun",
+          "translation": {
+            "en": "snow",
+            "pl": "śnieg"
+          },
+          "image": true
+        },
+        {
+          "lemma": "viento",
+          "pos": "noun",
+          "translation": {
+            "en": "wind",
+            "pl": "wiatr"
+          },
+          "image": true
+        },
+        {
+          "lemma": "frío",
+          "pos": "noun",
+          "translation": {
+            "en": "cold",
+            "pl": "zimno"
+          }
+        },
+        {
+          "lemma": "calor",
+          "pos": "noun",
+          "translation": {
+            "en": "heat",
+            "pl": "gorąco, upał"
+          },
+          "gender": "m"
+        },
+        {
+          "lemma": "hacer",
+          "pos": "verb",
+          "translation": {
+            "en": "to do, to make",
+            "pl": "robić"
+          },
+          "tip": {
+            "pl": "O pogodzie: hace frío, jest zimno."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Seasons",
+        "pl": "Pory roku"
+      },
+      "words": [
+        {
+          "lemma": "primavera",
+          "pos": "noun",
+          "translation": {
+            "en": "spring",
+            "pl": "wiosna"
+          },
+          "image": true
+        },
+        {
+          "lemma": "verano",
+          "pos": "noun",
+          "translation": {
+            "en": "summer",
+            "pl": "lato"
+          },
+          "image": true
+        },
+        {
+          "lemma": "otoño",
+          "pos": "noun",
+          "translation": {
+            "en": "autumn",
+            "pl": "jesień"
+          },
+          "image": true
+        },
+        {
+          "lemma": "invierno",
+          "pos": "noun",
+          "translation": {
+            "en": "winter",
+            "pl": "zima"
+          },
+          "image": true
+        },
+        {
+          "lemma": "año",
+          "pos": "noun",
+          "translation": {
+            "en": "year",
+            "pl": "rok"
+          }
+        },
+        {
+          "lemma": "mes",
+          "pos": "noun",
+          "translation": {
+            "en": "month",
+            "pl": "miesiąc"
+          }
+        },
+        {
+          "lemma": "cuándo",
+          "pos": "adv",
+          "translation": {
+            "en": "when",
+            "pl": "kiedy"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Nature",
+        "pl": "Przyroda"
+      },
+      "words": [
+        {
+          "lemma": "mar",
+          "pos": "noun",
+          "translation": {
+            "en": "sea",
+            "pl": "morze"
+          },
+          "image": true
+        },
+        {
+          "lemma": "montaña",
+          "pos": "noun",
+          "translation": {
+            "en": "mountain",
+            "pl": "góra"
+          },
+          "image": true
+        },
+        {
+          "lemma": "río",
+          "pos": "noun",
+          "translation": {
+            "en": "river",
+            "pl": "rzeka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "lago",
+          "pos": "noun",
+          "translation": {
+            "en": "lake",
+            "pl": "jezioro"
+          },
+          "image": true
+        },
+        {
+          "lemma": "bosque",
+          "pos": "noun",
+          "translation": {
+            "en": "forest",
+            "pl": "las"
+          },
+          "image": true
+        },
+        {
+          "lemma": "isla",
+          "pos": "noun",
+          "translation": {
+            "en": "island",
+            "pl": "wyspa"
+          },
+          "image": true
+        },
+        {
+          "lemma": "árbol",
+          "pos": "noun",
+          "translation": {
+            "en": "tree",
+            "pl": "drzewo"
+          },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Outside",
+        "pl": "Na dworze"
+      },
+      "words": [
+        {
+          "lemma": "paraguas",
+          "pos": "noun",
+          "translation": {
+            "en": "umbrella",
+            "pl": "parasol"
+          },
+          "image": true
+        },
+        {
+          "lemma": "cielo",
+          "pos": "noun",
+          "translation": {
+            "en": "sky",
+            "pl": "niebo"
+          },
+          "image": true
+        },
+        {
+          "lemma": "estrella",
+          "pos": "noun",
+          "translation": {
+            "en": "star",
+            "pl": "gwiazda"
+          },
+          "image": true
+        },
+        {
+          "lemma": "fuera",
+          "pos": "adv",
+          "translation": {
+            "en": "outside",
+            "pl": "na dworze, na zewnątrz"
+          },
+          "accept": ["afuera"]
+        },
+        {
+          "lemma": "fuerte",
+          "pos": "adj",
+          "translation": {
+            "en": "strong",
+            "pl": "silny"
+          }
+        },
+        {
+          "lemma": "helado",
+          "pos": "noun",
+          "translation": {
+            "en": "ice cream",
+            "pl": "lody"
+          },
+          "image": true
+        },
+        {
+          "lemma": "mojado",
+          "pos": "adj",
+          "translation": {
+            "en": "wet",
+            "pl": "mokry"
+          }
+        }
+      ]
+    }
+  ]
+}

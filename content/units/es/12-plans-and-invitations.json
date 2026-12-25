@@ -1,0 +1,285 @@
+{
+  "slug": "plans-and-invitations",
+  "position": 12,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Plans and invitations",
+    "pl": "Plany i zaproszenia"
+  },
+  "grammarNote": {
+    "en": "## Plans\n\nFor plans use **ir a** and the dictionary form of the verb:\n\n| yo | tú | él, ella | nosotros |\n|---|---|---|---|\n| voy a | vas a | va a | vamos a |\n\n*Voy a trabajar* (I am going to work), *¿Vas a venir?* (Are you going to come?).\n\n## Invitations\n\n- *¿Quieres venir?* (Do you want to come?)\n- *Claro que sí* (Of course)\n- *Qué pena, no puedo* (What a pity, I cannot)\n\n## Waiting for someone\n\nThere is no word for *for*: *Te espero* (I am waiting for you).",
+    "pl": "## Będę robić\n\nPlany to **ir a** i czasownik ze słownika:\n\n| yo | tú | él, ella | nosotros |\n|---|---|---|---|\n| voy a | vas a | va a | vamos a |\n\n*Voy a trabajar* (Będę pracować), *¿Vas a venir?* (Czy przyjdziesz?).\n\n## Zaproszenia\n\n- *¿Quieres venir?* (Chcesz przyjść?)\n- *Claro que sí* (Oczywiście, że tak)\n- *Qué pena, no puedo* (Szkoda, nie mogę)\n\n## Czekam na ciebie\n\nBez „na”: *Te espero*."
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "What are we going to do?",
+        "pl": "Co będziemy robić?"
+      },
+      "words": [
+        {
+          "lemma": "plan",
+          "pos": "noun",
+          "translation": {
+            "en": "plan",
+            "pl": "plan"
+          }
+        },
+        {
+          "lemma": "próximo",
+          "pos": "adj",
+          "translation": {
+            "en": "next",
+            "pl": "następny"
+          }
+        },
+        {
+          "lemma": "venir",
+          "pos": "verb",
+          "translation": {
+            "en": "to come",
+            "pl": "przyjść, przyjechać"
+          }
+        },
+        {
+          "lemma": "después",
+          "pos": "adv",
+          "translation": {
+            "en": "afterwards",
+            "pl": "potem"
+          },
+          "accept": ["luego"]
+        },
+        {
+          "lemma": "invitar",
+          "pos": "verb",
+          "translation": {
+            "en": "to invite",
+            "pl": "zapraszać"
+          }
+        },
+        {
+          "lemma": "fin",
+          "pos": "noun",
+          "translation": {
+            "en": "end",
+            "pl": "koniec"
+          },
+          "tip": {
+            "pl": "Fin de semana to weekend."
+          },
+          "gender": "m"
+        },
+        {
+          "lemma": "idea",
+          "pos": "noun",
+          "translation": {
+            "en": "idea",
+            "pl": "pomysł"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Come with us!",
+        "pl": "Chodź z nami!"
+      },
+      "words": [
+        {
+          "lemma": "junto",
+          "pos": "adj",
+          "translation": {
+            "en": "together",
+            "pl": "razem, wspólny"
+          }
+        },
+        {
+          "lemma": "claro",
+          "pos": "adv",
+          "translation": {
+            "en": "of course",
+            "pl": "oczywiście, jasne"
+          }
+        },
+        {
+          "lemma": "quizás",
+          "pos": "adv",
+          "translation": {
+            "en": "maybe",
+            "pl": "może"
+          },
+          "accept": ["quizá", "tal vez"]
+        },
+        {
+          "lemma": "invitación",
+          "pos": "noun",
+          "translation": {
+            "en": "invitation",
+            "pl": "zaproszenie"
+          }
+        },
+        {
+          "lemma": "pena",
+          "pos": "noun",
+          "translation": {
+            "en": "pity",
+            "pl": "szkoda, żal"
+          }
+        },
+        {
+          "lemma": "acuerdo",
+          "pos": "noun",
+          "translation": {
+            "en": "agreement",
+            "pl": "zgoda, umowa"
+          },
+          "tip": {
+            "pl": "De acuerdo to „zgoda”."
+          }
+        },
+        {
+          "lemma": "vale",
+          "pos": "intj",
+          "translation": {
+            "en": "okay",
+            "pl": "dobra, okej"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Meeting up",
+        "pl": "Umawiamy się"
+      },
+      "words": [
+        {
+          "lemma": "esperar",
+          "pos": "verb",
+          "translation": {
+            "en": "to wait",
+            "pl": "czekać"
+          }
+        },
+        {
+          "lemma": "llegar",
+          "pos": "verb",
+          "translation": {
+            "en": "to arrive",
+            "pl": "przybywać, docierać"
+          }
+        },
+        {
+          "lemma": "luego",
+          "pos": "adv",
+          "translation": {
+            "en": "later",
+            "pl": "później"
+          }
+        },
+        {
+          "lemma": "pronto",
+          "pos": "adv",
+          "translation": {
+            "en": "soon",
+            "pl": "wkrótce"
+          }
+        },
+        {
+          "lemma": "minuto",
+          "pos": "noun",
+          "translation": {
+            "en": "minute",
+            "pl": "minuta"
+          }
+        },
+        {
+          "lemma": "listo",
+          "pos": "adj",
+          "translation": {
+            "en": "ready",
+            "pl": "gotowy"
+          }
+        },
+        {
+          "lemma": "sitio",
+          "pos": "noun",
+          "translation": {
+            "en": "place",
+            "pl": "miejsce"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Celebrating",
+        "pl": "Świętujemy"
+      },
+      "words": [
+        {
+          "lemma": "tarta",
+          "pos": "noun",
+          "translation": {
+            "en": "cake",
+            "pl": "tort, ciasto"
+          },
+          "image": true
+        },
+        {
+          "lemma": "vino",
+          "pos": "noun",
+          "translation": {
+            "en": "wine",
+            "pl": "wino"
+          },
+          "image": true
+        },
+        {
+          "lemma": "cerveza",
+          "pos": "noun",
+          "translation": {
+            "en": "beer",
+            "pl": "piwo"
+          },
+          "image": true
+        },
+        {
+          "lemma": "copa",
+          "pos": "noun",
+          "translation": {
+            "en": "wine glass",
+            "pl": "kieliszek"
+          },
+          "image": true
+        },
+        {
+          "lemma": "celebrar",
+          "pos": "verb",
+          "translation": {
+            "en": "to celebrate",
+            "pl": "świętować"
+          },
+          "image": true
+        },
+        {
+          "lemma": "traer",
+          "pos": "verb",
+          "translation": {
+            "en": "to bring",
+            "pl": "przynieść"
+          }
+        },
+        {
+          "lemma": "vecino",
+          "pos": "noun",
+          "translation": {
+            "en": "neighbour",
+            "pl": "sąsiad"
+          }
+        }
+      ]
+    }
+  ]
+}

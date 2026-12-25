@@ -1,3 +1,4 @@
+import { setTimeout } from "node:timers/promises";
 import { z } from "zod";
 
 const photoSchema = z.object({
@@ -20,7 +21,12 @@ export async function searchPhotos(query: Record<string, string>) {
     ...query,
     key,
   });
-  const response = await fetch(`https://pixabay.com/api/?${parameters}`);
+  const ask = () => fetch(`https://pixabay.com/api/?${parameters}`);
+  let response = await ask();
+  if (response.status === 429) {
+    await setTimeout(61_000);
+    response = await ask();
+  }
   // The address contains the key, so it stays out of the message.
   if (!response.ok) throw new Error(`Pixabay answered ${response.status}`);
   const { hits } = z.object({ hits: z.array(photoSchema) }).parse(await response.json());

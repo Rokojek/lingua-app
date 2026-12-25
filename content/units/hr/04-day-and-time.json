@@ -1,0 +1,284 @@
+{
+  "slug": "day-and-time",
+  "position": 4,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Day and time",
+    "pl": "Dzień i czas"
+  },
+  "grammarNote": {
+    "en": "## What time is it?\n\n*Koliko je sati?* The word for hour changes after numbers:\n\n| Number | Word |\n|---|---|\n| 1 | jedan **sat** |\n| 2, 3, 4 | dva **sata** |\n| 5 and more | pet **sati** |\n\n## On which day?\n\n**U** and the day. Days ending in -a change it to -u: *srijeda*, *u srijedu*. The others stay the same: *u petak*.\n\n## Where to?\n\nAfter **ići** (to go) feminine words also take -u: *Idem u školu* (I am going to school). When you are already there, use -i: *Ja sam u školi* (I am at school).",
+    "pl": "## Która godzina?\n\n*Koliko je sati?* Dosłownie: ile jest godzin? Słowo „sat” zmienia się po liczbach:\n\n| Liczba | Forma |\n|---|---|\n| 1 | jedan **sat** |\n| 2, 3, 4 | dva **sata** |\n| 5 i więcej | pet **sati** |\n\n## W jaki dzień?\n\n**U** i dzień. Końcówka -a zmienia się w -u: *srijeda*, *u srijedu*. Pozostałe dni się nie zmieniają: *u petak*.\n\n## Dokąd?\n\nPo **ići** (iść) żeńskie słowa też dostają -u: *Idem u školu* (Idę do szkoły). Gdy już tam jesteś, jest -i: *Ja sam u školi* (Jestem w szkole).\n\n## Uwaga na słowa, które mylą\n\n- **jutro** to ranek, a „jutro” to **sutra**\n- **sat** to godzina, a także zegar"
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "What time is it?",
+        "pl": "Która godzina?"
+      },
+      "words": [
+        {
+          "lemma": "šest",
+          "pos": "num",
+          "translation": {
+            "en": "six",
+            "pl": "sześć"
+          }
+        },
+        {
+          "lemma": "sedam",
+          "pos": "num",
+          "translation": {
+            "en": "seven",
+            "pl": "siedem"
+          }
+        },
+        {
+          "lemma": "osam",
+          "pos": "num",
+          "translation": {
+            "en": "eight",
+            "pl": "osiem"
+          }
+        },
+        {
+          "lemma": "devet",
+          "pos": "num",
+          "translation": {
+            "en": "nine",
+            "pl": "dziewięć"
+          }
+        },
+        {
+          "lemma": "deset",
+          "pos": "num",
+          "translation": {
+            "en": "ten",
+            "pl": "dziesięć"
+          }
+        },
+        {
+          "lemma": "sat",
+          "pos": "noun",
+          "translation": {
+            "en": "hour, clock",
+            "pl": "godzina, zegar"
+          },
+          "image": true
+        },
+        {
+          "lemma": "koliko",
+          "pos": "adv",
+          "translation": {
+            "en": "how much, how many",
+            "pl": "ile"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "From morning to night",
+        "pl": "Od rana do nocy"
+      },
+      "words": [
+        {
+          "lemma": "jutro",
+          "pos": "noun",
+          "translation": {
+            "en": "morning",
+            "pl": "ranek"
+          },
+          "tip": {
+            "pl": "Nie jutro! Jutro to po chorwacku sutra."
+          }
+        },
+        {
+          "lemma": "dan",
+          "pos": "noun",
+          "translation": {
+            "en": "day",
+            "pl": "dzień"
+          }
+        },
+        {
+          "lemma": "večer",
+          "pos": "noun",
+          "translation": {
+            "en": "evening",
+            "pl": "wieczór"
+          },
+          "tip": {
+            "pl": "Rodzaj żeński: dobra večer."
+          }
+        },
+        {
+          "lemma": "noć",
+          "pos": "noun",
+          "translation": {
+            "en": "night",
+            "pl": "noc"
+          }
+        },
+        {
+          "lemma": "rano",
+          "pos": "adv",
+          "translation": {
+            "en": "early",
+            "pl": "wcześnie"
+          }
+        },
+        {
+          "lemma": "kasno",
+          "pos": "adv",
+          "translation": {
+            "en": "late",
+            "pl": "późno"
+          }
+        },
+        {
+          "lemma": "uvijek",
+          "pos": "adv",
+          "translation": {
+            "en": "always",
+            "pl": "zawsze"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Days of the week",
+        "pl": "Dni tygodnia"
+      },
+      "words": [
+        {
+          "lemma": "ponedjeljak",
+          "pos": "noun",
+          "translation": {
+            "en": "Monday",
+            "pl": "poniedziałek"
+          }
+        },
+        {
+          "lemma": "utorak",
+          "pos": "noun",
+          "translation": {
+            "en": "Tuesday",
+            "pl": "wtorek"
+          }
+        },
+        {
+          "lemma": "srijeda",
+          "pos": "noun",
+          "translation": {
+            "en": "Wednesday",
+            "pl": "środa"
+          }
+        },
+        {
+          "lemma": "četvrtak",
+          "pos": "noun",
+          "translation": {
+            "en": "Thursday",
+            "pl": "czwartek"
+          }
+        },
+        {
+          "lemma": "petak",
+          "pos": "noun",
+          "translation": {
+            "en": "Friday",
+            "pl": "piątek"
+          }
+        },
+        {
+          "lemma": "subota",
+          "pos": "noun",
+          "translation": {
+            "en": "Saturday",
+            "pl": "sobota"
+          }
+        },
+        {
+          "lemma": "nedjelja",
+          "pos": "noun",
+          "translation": {
+            "en": "Sunday",
+            "pl": "niedziela"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "My day",
+        "pl": "Mój dzień"
+      },
+      "words": [
+        {
+          "lemma": "raditi",
+          "pos": "verb",
+          "translation": {
+            "en": "to work, to do",
+            "pl": "pracować, robić"
+          }
+        },
+        {
+          "lemma": "spavati",
+          "pos": "verb",
+          "translation": {
+            "en": "to sleep",
+            "pl": "spać"
+          },
+          "image": true
+        },
+        {
+          "lemma": "čitati",
+          "pos": "verb",
+          "translation": {
+            "en": "to read",
+            "pl": "czytać"
+          },
+          "image": true
+        },
+        {
+          "lemma": "ići",
+          "pos": "verb",
+          "translation": {
+            "en": "to go",
+            "pl": "iść"
+          }
+        },
+        {
+          "lemma": "škola",
+          "pos": "noun",
+          "translation": {
+            "en": "school",
+            "pl": "szkoła"
+          },
+          "image": true
+        },
+        {
+          "lemma": "posao",
+          "pos": "noun",
+          "translation": {
+            "en": "work, job",
+            "pl": "praca"
+          }
+        },
+        {
+          "lemma": "sutra",
+          "pos": "adv",
+          "translation": {
+            "en": "tomorrow",
+            "pl": "jutro"
+          },
+          "tip": {
+            "pl": "Nie ranek! Ranek to jutro."
+          }
+        }
+      ]
+    }
+  ]
+}

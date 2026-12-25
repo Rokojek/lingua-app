@@ -1,0 +1,292 @@
+{
+  "slug": "body-and-health",
+  "position": 10,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Body and health",
+    "pl": "Ciało i zdrowie"
+  },
+  "grammarNote": {
+    "en": "## It hurts\n\n**Doler** works like **gustar**: *Me duele la cabeza* (My head hurts), *Me duelen los pies* (My feet hurt).\n\nParts of the body take **el, la**, not *my*: *Me duele **la** cabeza*.\n\n## I have to, I can\n\n- **Tener que** and a verb: *Tengo que descansar* (I have to rest).\n- **Poder** and a verb: *No puedo dormir* (I cannot sleep).\n\n| yo | tú | él, ella |\n|---|---|---|\n| puedo | puedes | puede |",
+    "pl": "## Boli mnie\n\n**Doler** działa jak **gustar**: *Me duele la cabeza* (Boli mnie głowa), *Me duelen los pies* (Bolą mnie stopy).\n\nCzęści ciała mają **el, la**, a nie „mój”: *Me duele **la** cabeza*.\n\n## Muszę, mogę\n\n- **Tener que** i czasownik: *Tengo que descansar* (Muszę odpocząć).\n- **Poder** i czasownik: *No puedo dormir* (Nie mogę spać).\n\n| yo | tú | él, ella |\n|---|---|---|\n| puedo | puedes | puede |"
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "The body",
+        "pl": "Ciało"
+      },
+      "words": [
+        {
+          "lemma": "cabeza",
+          "pos": "noun",
+          "translation": {
+            "en": "head",
+            "pl": "głowa"
+          }
+        },
+        {
+          "lemma": "ojo",
+          "pos": "noun",
+          "translation": {
+            "en": "eye",
+            "pl": "oko"
+          },
+          "image": true
+        },
+        {
+          "lemma": "oreja",
+          "pos": "noun",
+          "translation": {
+            "en": "ear",
+            "pl": "ucho"
+          },
+          "image": true
+        },
+        {
+          "lemma": "nariz",
+          "pos": "noun",
+          "translation": {
+            "en": "nose",
+            "pl": "nos"
+          },
+          "image": true
+        },
+        {
+          "lemma": "boca",
+          "pos": "noun",
+          "translation": {
+            "en": "mouth",
+            "pl": "usta"
+          },
+          "image": true
+        },
+        {
+          "lemma": "mano",
+          "pos": "noun",
+          "translation": {
+            "en": "hand",
+            "pl": "ręka, dłoń"
+          },
+          "tip": {
+            "pl": "Kończy się na -o, ale jest żeńska: la mano."
+          },
+          "image": true
+        },
+        {
+          "lemma": "pierna",
+          "pos": "noun",
+          "translation": {
+            "en": "leg",
+            "pl": "noga"
+          },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "What hurts?",
+        "pl": "Co cię boli?"
+      },
+      "words": [
+        {
+          "lemma": "doler",
+          "pos": "verb",
+          "translation": {
+            "en": "to hurt",
+            "pl": "boleć"
+          }
+        },
+        {
+          "lemma": "enfermo",
+          "pos": "adj",
+          "translation": {
+            "en": "ill",
+            "pl": "chory"
+          },
+          "image": true
+        },
+        {
+          "lemma": "sano",
+          "pos": "adj",
+          "translation": {
+            "en": "healthy",
+            "pl": "zdrowy"
+          }
+        },
+        {
+          "lemma": "fiebre",
+          "pos": "noun",
+          "translation": {
+            "en": "fever",
+            "pl": "gorączka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "tos",
+          "pos": "noun",
+          "translation": {
+            "en": "cough",
+            "pl": "kaszel"
+          }
+        },
+        {
+          "lemma": "estómago",
+          "pos": "noun",
+          "translation": {
+            "en": "stomach",
+            "pl": "żołądek, brzuch"
+          },
+          "image": true
+        },
+        {
+          "lemma": "diente",
+          "pos": "noun",
+          "translation": {
+            "en": "tooth",
+            "pl": "ząb"
+          },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "At the doctor's",
+        "pl": "U lekarza"
+      },
+      "words": [
+        {
+          "lemma": "medicina",
+          "pos": "noun",
+          "translation": {
+            "en": "medicine",
+            "pl": "lekarstwo"
+          }
+        },
+        {
+          "lemma": "pastilla",
+          "pos": "noun",
+          "translation": {
+            "en": "pill",
+            "pl": "tabletka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "descansar",
+          "pos": "verb",
+          "translation": {
+            "en": "to rest",
+            "pl": "odpoczywać"
+          }
+        },
+        {
+          "lemma": "poder",
+          "pos": "verb",
+          "translation": {
+            "en": "can, to be able to",
+            "pl": "móc"
+          }
+        },
+        {
+          "lemma": "caminar",
+          "pos": "verb",
+          "translation": {
+            "en": "to walk",
+            "pl": "chodzić"
+          },
+          "accept": ["andar"],
+          "image": true
+        },
+        {
+          "lemma": "todavía",
+          "pos": "adv",
+          "translation": {
+            "en": "still",
+            "pl": "jeszcze, wciąż"
+          },
+          "accept": ["aún"]
+        },
+        {
+          "lemma": "cuidado",
+          "pos": "noun",
+          "translation": {
+            "en": "care",
+            "pl": "ostrożność, uwaga"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Healthy every day",
+        "pl": "Zdrowo na co dzień"
+      },
+      "words": [
+        {
+          "lemma": "verdura",
+          "pos": "noun",
+          "translation": {
+            "en": "vegetables",
+            "pl": "warzywa"
+          },
+          "image": true
+        },
+        {
+          "lemma": "salud",
+          "pos": "noun",
+          "translation": {
+            "en": "health",
+            "pl": "zdrowie"
+          }
+        },
+        {
+          "lemma": "azúcar",
+          "pos": "noun",
+          "translation": {
+            "en": "sugar",
+            "pl": "cukier"
+          },
+          "image": true
+        },
+        {
+          "lemma": "cuerpo",
+          "pos": "noun",
+          "translation": {
+            "en": "body",
+            "pl": "ciało"
+          }
+        },
+        {
+          "lemma": "corazón",
+          "pos": "noun",
+          "translation": {
+            "en": "heart",
+            "pl": "serce"
+          },
+          "image": true
+        },
+        {
+          "lemma": "poco",
+          "pos": "adv",
+          "translation": {
+            "en": "little",
+            "pl": "mało"
+          }
+        },
+        {
+          "lemma": "vaso",
+          "pos": "noun",
+          "translation": {
+            "en": "glass",
+            "pl": "szklanka"
+          },
+          "image": true
+        }
+      ]
+    }
+  ]
+}

@@ -248,5 +248,847 @@
     "pos": "noun",
     "query": "cat",
     "id": 8618301
+  },
+  {
+    "lemma": "dormir",
+    "pos": "verb",
+    "query": "sleeping in bed",
+    "id": 1151351,
+    "notWith": ["niña", "cama", "habitación", "cansado"]
+  },
+  {
+    "lemma": "leer",
+    "pos": "verb",
+    "query": "person reading book",
+    "id": 2178586,
+    "notWith": ["libro", "mujer", "parque", "jardín"]
+  },
+  {
+    "lemma": "escuela",
+    "pos": "noun",
+    "query": "pupils in class teacher",
+    "id": 4784917,
+    "notWith": ["profesor", "estudiante", "niña", "leer", "escribir"]
+  },
+  {
+    "lemma": "ciudad",
+    "pos": "noun",
+    "query": "city skyline",
+    "id": 1777986,
+    "notWith": ["calle", "plaza", "tienda", "hotel", "casa"]
+  },
+  {
+    "lemma": "calle",
+    "pos": "noun",
+    "query": "old town street",
+    "id": 6881040,
+    "notWith": ["plaza", "casa", "iglesia"]
+  },
+  {
+    "lemma": "plaza",
+    "pos": "noun",
+    "query": "town square",
+    "id": 6994803,
+    "notWith": ["casa", "iglesia", "hotel", "parque"]
+  },
+  {
+    "lemma": "tienda",
+    "pos": "noun",
+    "query": "store shelves",
+    "id": 1232944,
+    "notWith": ["comprar", "fruta", "verdura"]
+  },
+  {
+    "lemma": "farmacia",
+    "pos": "noun",
+    "query": "pharmacy shop sign",
+    "id": 254578,
+    "notWith": ["tienda"]
+  },
+  {
+    "lemma": "iglesia",
+    "pos": "noun",
+    "query": "church building",
+    "id": 4964183,
+    "notWith": ["casa"]
+  },
+  {
+    "lemma": "puente",
+    "pos": "noun",
+    "query": "bridge river",
+    "id": 8487906
+  },
+  {
+    "lemma": "mapa",
+    "pos": "noun",
+    "query": "city map paper",
+    "id": 4152197
+  },
+  {
+    "lemma": "hotel",
+    "pos": "noun",
+    "query": "hotel building",
+    "id": 66789,
+    "notWith": ["casa", "restaurante", "ventana", "puerta"]
+  },
+  {
+    "lemma": "museo",
+    "pos": "noun",
+    "query": "museum gallery",
+    "id": 2590655
+  },
+  {
+    "lemma": "parque",
+    "pos": "noun",
+    "query": "city park lawn trees people",
+    "id": 2606317,
+    "notWith": ["árbol", "jardín", "amigo", "bosque"]
+  },
+  {
+    "lemma": "hospital",
+    "pos": "noun",
+    "query": "hospital bed room",
+    "id": 1802680,
+    "notWith": ["cama", "habitación", "médico"]
+  },
+  {
+    "lemma": "abierto",
+    "pos": "adj",
+    "query": "open sign",
+    "id": 8032702
+  },
+  {
+    "lemma": "cerrado",
+    "pos": "adj",
+    "query": "closed sign",
+    "id": 4793176
+  },
+  {
+    "lemma": "dinero",
+    "pos": "noun",
+    "query": "euro banknotes",
+    "id": 1005464,
+    "notWith": ["euro"]
+  },
+  {
+    "lemma": "euro",
+    "pos": "noun",
+    "query": "euro coin",
+    "id": 400249
+  },
+  {
+    "lemma": "camiseta",
+    "pos": "noun",
+    "query": "t-shirt",
+    "id": 1278404,
+    "notWith": ["blanco", "hombre"]
+  },
+  {
+    "lemma": "pantalón",
+    "pos": "noun",
+    "query": "jeans hanging",
+    "id": 4014385
+  },
+  {
+    "lemma": "vestido",
+    "pos": "noun",
+    "query": "red dress woman",
+    "id": 1784755,
+    "notWith": [
+      "mujer",
+      "madre",
+      "amigo",
+      "feliz",
+      "estudiante",
+      "niña",
+      "parque",
+      "jardín"
+    ]
+  },
+  {
+    "lemma": "zapato",
+    "pos": "noun",
+    "query": "shoes",
+    "id": 4655403
+  },
+  {
+    "lemma": "abrigo",
+    "pos": "noun",
+    "query": "trench coat man",
+    "id": 3954232,
+    "notWith": ["mujer", "bolso", "caminar", "calle", "ciudad", "turista"]
+  },
+  {
+    "lemma": "gorra",
+    "pos": "noun",
+    "query": "baseball cap",
+    "id": 2525910,
+    "notWith": ["rojo"]
+  },
+  {
+    "lemma": "rojo",
+    "pos": "adj",
+    "query": "red wall texture",
+    "id": 1108405
+  },
+  {
+    "lemma": "azul",
+    "pos": "adj",
+    "query": "blue paint background",
+    "id": 2917553
+  },
+  {
+    "lemma": "verde",
+    "pos": "adj",
+    "query": "green background",
+    "id": 176722,
+    "notWith": ["árbol"]
+  },
+  {
+    "lemma": "amarillo",
+    "pos": "adj",
+    "query": "yellow wall texture",
+    "id": 1845394
+  },
+  {
+    "lemma": "negro",
+    "pos": "adj",
+    "query": "black background plain dark",
+    "id": 932213
+  },
+  {
+    "lemma": "blanco",
+    "pos": "adj",
+    "query": "white wall texture",
+    "id": 2068283
+  },
+  {
+    "lemma": "color",
+    "pos": "noun",
+    "query": "colored pencils",
+    "id": 179167,
+    "notWith": ["rojo", "azul", "verde", "amarillo", "dibujar"]
+  },
+  {
+    "lemma": "comprar",
+    "pos": "verb",
+    "query": "shopping woman bags",
+    "id": 2581913,
+    "notWith": ["bolso", "mujer"]
+  },
+  {
+    "lemma": "bolso",
+    "pos": "noun",
+    "query": "leather handbag women purse",
+    "id": 2472101,
+    "notWith": ["amarillo"]
+  },
+  {
+    "lemma": "profesor",
+    "pos": "noun",
+    "query": "teacher blackboard",
+    "id": 4444443,
+    "notWith": ["hombre", "estudiante", "padre"]
+  },
+  {
+    "lemma": "libro",
+    "pos": "noun",
+    "query": "book",
+    "id": 1868068
+  },
+  {
+    "lemma": "cuaderno",
+    "pos": "noun",
+    "query": "notebook blank",
+    "id": 2850091,
+    "notWith": ["libro", "escribir", "bolígrafo"]
+  },
+  {
+    "lemma": "bolígrafo",
+    "pos": "noun",
+    "query": "ballpoint pen",
+    "id": 1087126,
+    "notWith": ["escribir"]
+  },
+  {
+    "lemma": "médico",
+    "pos": "noun",
+    "query": "doctor stethoscope",
+    "id": 2141808,
+    "notWith": ["mujer", "madre", "amigo", "feliz", "estudiante", "niña"]
+  },
+  {
+    "lemma": "camarero",
+    "pos": "noun",
+    "query": "waiter",
+    "id": 939434,
+    "notWith": ["restaurante", "cena", "comer"]
+  },
+  {
+    "lemma": "cocinero",
+    "pos": "noun",
+    "query": "chef man cooking restaurant",
+    "id": 7636393,
+    "notWith": ["hombre", "pan", "restaurante", "cocina", "cena", "comer", "cocinar"]
+  },
+  {
+    "lemma": "conductor",
+    "pos": "noun",
+    "query": "driver steering wheel",
+    "id": 1876726,
+    "notWith": ["hombre", "feliz", "coche", "padre"]
+  },
+  {
+    "lemma": "oficina",
+    "pos": "noun",
+    "query": "office workspace interior",
+    "id": 730681,
+    "notWith": ["ordenador", "reunión", "habitación", "mesa"]
+  },
+  {
+    "lemma": "escribir",
+    "pos": "verb",
+    "query": "writing hand",
+    "id": 593333,
+    "notWith": ["hombre", "bolígrafo"]
+  },
+  {
+    "lemma": "escuchar",
+    "pos": "verb",
+    "query": "listening headphones",
+    "id": 977020,
+    "notWith": ["mujer", "madre", "amigo", "feliz", "estudiante", "niña", "música"]
+  },
+  {
+    "lemma": "ordenador",
+    "pos": "noun",
+    "query": "office desks",
+    "id": 1868496
+  },
+  {
+    "lemma": "teléfono",
+    "pos": "noun",
+    "query": "smartphone",
+    "id": 410324
+  },
+  {
+    "lemma": "reunión",
+    "pos": "noun",
+    "query": "business meeting",
+    "id": 1979261,
+    "notWith": ["hombre", "mujer", "amigo", "ordenador"]
+  },
+  {
+    "lemma": "música",
+    "pos": "noun",
+    "query": "sheet music",
+    "id": 8413277
+  },
+  {
+    "lemma": "juego",
+    "pos": "noun",
+    "query": "board game",
+    "id": 1744790
+  },
+  {
+    "lemma": "fútbol",
+    "pos": "noun",
+    "query": "soccer players",
+    "id": 7056003,
+    "notWith": ["pelota", "niño", "correr"]
+  },
+  {
+    "lemma": "pelota",
+    "pos": "noun",
+    "query": "beach ball colorful",
+    "id": 2469218
+  },
+  {
+    "lemma": "nadar",
+    "pos": "verb",
+    "query": "swimming pool swimmer",
+    "id": 78112,
+    "notWith": ["agua"]
+  },
+  {
+    "lemma": "correr",
+    "pos": "verb",
+    "query": "running jogging",
+    "id": 1822459,
+    "notWith": ["mujer", "caminar", "niña"]
+  },
+  {
+    "lemma": "bicicleta",
+    "pos": "noun",
+    "query": "bicycle",
+    "id": 1834265
+  },
+  {
+    "lemma": "cine",
+    "pos": "noun",
+    "query": "cinema",
+    "id": 8569119
+  },
+  {
+    "lemma": "fiesta",
+    "pos": "noun",
+    "query": "party people",
+    "id": 206740,
+    "notWith": ["bailar", "amigo", "cantar", "celebrar"]
+  },
+  {
+    "lemma": "regalo",
+    "pos": "noun",
+    "query": "gift box",
+    "id": 4663231
+  },
+  {
+    "lemma": "cumpleaños",
+    "pos": "noun",
+    "query": "birthday candles",
+    "id": 1114056,
+    "notWith": ["tarta", "fiesta", "celebrar"]
+  },
+  {
+    "lemma": "cantar",
+    "pos": "verb",
+    "query": "woman singing",
+    "id": 1047531,
+    "notWith": ["mujer", "madre", "amigo", "feliz", "estudiante", "niña", "música"]
+  },
+  {
+    "lemma": "bailar",
+    "pos": "verb",
+    "query": "dancers dancing tango",
+    "id": 4929734,
+    "notWith": ["hombre", "mujer", "vestido", "rojo"]
+  },
+  {
+    "lemma": "cocinar",
+    "pos": "verb",
+    "query": "woman cooking kitchen",
+    "id": 5509156,
+    "notWith": ["mujer", "cocina", "madre", "cena"]
+  },
+  {
+    "lemma": "dibujar",
+    "pos": "verb",
+    "query": "child drawing",
+    "id": 2009817,
+    "notWith": ["niño", "niña", "color", "escuela"]
+  },
+  {
+    "lemma": "foto",
+    "pos": "noun",
+    "query": "old photos",
+    "id": 2974646,
+    "notWith": ["postal"]
+  },
+  {
+    "lemma": "jardín",
+    "pos": "noun",
+    "query": "garden landscaping path",
+    "id": 2289978,
+    "notWith": ["flor", "primavera", "árbol"]
+  },
+  {
+    "lemma": "flor",
+    "pos": "noun",
+    "query": "flower",
+    "id": 1642461,
+    "notWith": ["primavera"]
+  },
+  {
+    "lemma": "sol",
+    "pos": "noun",
+    "query": "bright sun blue sky",
+    "id": 3588618,
+    "notWith": ["cielo", "azul", "verano"]
+  },
+  {
+    "lemma": "lluvia",
+    "pos": "noun",
+    "query": "rain",
+    "id": 84648,
+    "notWith": ["calle", "paraguas"]
+  },
+  {
+    "lemma": "nieve",
+    "pos": "noun",
+    "query": "snow covered field",
+    "id": 6860680,
+    "notWith": ["invierno"]
+  },
+  {
+    "lemma": "viento",
+    "pos": "noun",
+    "query": "wind trees",
+    "id": 4191369,
+    "notWith": ["árbol", "playa", "cielo"]
+  },
+  {
+    "lemma": "primavera",
+    "pos": "noun",
+    "query": "spring blossom",
+    "id": 1225186,
+    "notWith": ["árbol", "cielo"]
+  },
+  {
+    "lemma": "verano",
+    "pos": "noun",
+    "query": "summer vacation beach sunglasses",
+    "id": 1283872,
+    "notWith": ["sol", "playa", "mar"]
+  },
+  {
+    "lemma": "otoño",
+    "pos": "noun",
+    "query": "park bench path",
+    "id": 560435,
+    "notWith": ["parque", "árbol", "bosque"]
+  },
+  {
+    "lemma": "invierno",
+    "pos": "noun",
+    "query": "winter landscape",
+    "id": 9554107,
+    "notWith": ["bosque", "árbol"]
+  },
+  {
+    "lemma": "mar",
+    "pos": "noun",
+    "query": "sea waves",
+    "id": 3473335,
+    "notWith": ["playa", "isla", "agua"]
+  },
+  {
+    "lemma": "montaña",
+    "pos": "noun",
+    "query": "mountain peak",
+    "id": 8568913,
+    "notWith": ["nieve", "invierno", "cielo"]
+  },
+  {
+    "lemma": "río",
+    "pos": "noun",
+    "query": "river",
+    "id": 6918707,
+    "notWith": ["lago", "montaña"]
+  },
+  {
+    "lemma": "lago",
+    "pos": "noun",
+    "query": "lake",
+    "id": 5337646,
+    "notWith": ["montaña", "mar", "agua", "río"]
+  },
+  {
+    "lemma": "bosque",
+    "pos": "noun",
+    "query": "forest",
+    "id": 3410836,
+    "notWith": ["árbol"]
+  },
+  {
+    "lemma": "isla",
+    "pos": "noun",
+    "query": "island aerial",
+    "id": 5074304,
+    "notWith": ["mar", "playa", "lago"]
+  },
+  {
+    "lemma": "árbol",
+    "pos": "noun",
+    "query": "lonely tree",
+    "id": 10293271,
+    "notWith": ["cielo"]
+  },
+  {
+    "lemma": "paraguas",
+    "pos": "noun",
+    "query": "umbrella rain person",
+    "id": 3518956,
+    "notWith": ["hombre"]
+  },
+  {
+    "lemma": "cielo",
+    "pos": "noun",
+    "query": "blue sky clouds",
+    "id": 49520,
+    "notWith": ["azul"]
+  },
+  {
+    "lemma": "estrella",
+    "pos": "noun",
+    "query": "stars night sky milky way",
+    "id": 2695569
+  },
+  {
+    "lemma": "helado",
+    "pos": "noun",
+    "query": "ice cream cone",
+    "id": 926426
+  },
+  {
+    "lemma": "ojo",
+    "pos": "noun",
+    "query": "eye close up",
+    "id": 6186141
+  },
+  {
+    "lemma": "oreja",
+    "pos": "noun",
+    "query": "human ear",
+    "id": 3971050
+  },
+  {
+    "lemma": "nariz",
+    "pos": "noun",
+    "query": "woman face nose close",
+    "id": 454564,
+    "notWith": ["ojo", "boca", "feliz", "mujer"]
+  },
+  {
+    "lemma": "boca",
+    "pos": "noun",
+    "query": "lips mouth",
+    "id": 1690875,
+    "notWith": ["diente"]
+  },
+  {
+    "lemma": "mano",
+    "pos": "noun",
+    "query": "open hand fingers",
+    "id": 10476543
+  },
+  {
+    "lemma": "pierna",
+    "pos": "noun",
+    "query": "legs",
+    "id": 2343558,
+    "notWith": ["correr", "caminar"]
+  },
+  {
+    "lemma": "enfermo",
+    "pos": "adj",
+    "query": "sick woman tissue flu",
+    "id": 4923113,
+    "notWith": ["mujer", "cansado", "fiebre"]
+  },
+  {
+    "lemma": "fiebre",
+    "pos": "noun",
+    "query": "fever thermometer",
+    "id": 3656065,
+    "notWith": ["pastilla", "mano"]
+  },
+  {
+    "lemma": "estómago",
+    "pos": "noun",
+    "query": "belly abdomen",
+    "id": 5308379,
+    "notWith": ["mano", "mujer"]
+  },
+  {
+    "lemma": "diente",
+    "pos": "noun",
+    "query": "teeth",
+    "id": 1743981
+  },
+  {
+    "lemma": "pastilla",
+    "pos": "noun",
+    "query": "pills",
+    "id": 8287535
+  },
+  {
+    "lemma": "caminar",
+    "pos": "verb",
+    "query": "walking hiking",
+    "id": 455338,
+    "notWith": ["hombre", "turista", "montaña"]
+  },
+  {
+    "lemma": "verdura",
+    "pos": "noun",
+    "query": "vegetables",
+    "id": 1584999
+  },
+  {
+    "lemma": "azúcar",
+    "pos": "noun",
+    "query": "sugar cubes",
+    "id": 548647
+  },
+  {
+    "lemma": "corazón",
+    "pos": "noun",
+    "query": "red heart love symbol",
+    "id": 3085515
+  },
+  {
+    "lemma": "vaso",
+    "pos": "noun",
+    "query": "drinking glasses kitchen",
+    "id": 1230651,
+    "notWith": ["agua", "beber", "copa"]
+  },
+  {
+    "lemma": "tren",
+    "pos": "noun",
+    "query": "train",
+    "id": 797072,
+    "notWith": ["estación"]
+  },
+  {
+    "lemma": "autobús",
+    "pos": "noun",
+    "query": "city bus street",
+    "id": 435584,
+    "notWith": ["parada", "coche"]
+  },
+  {
+    "lemma": "coche",
+    "pos": "noun",
+    "query": "car",
+    "id": 5190050
+  },
+  {
+    "lemma": "avión",
+    "pos": "noun",
+    "query": "airplane",
+    "id": 8607152
+  },
+  {
+    "lemma": "barco",
+    "pos": "noun",
+    "query": "ship",
+    "id": 1578528
+  },
+  {
+    "lemma": "estación",
+    "pos": "noun",
+    "query": "train station platform",
+    "id": 5477042,
+    "notWith": ["tren"]
+  },
+  {
+    "lemma": "parada",
+    "pos": "noun",
+    "query": "bus stop",
+    "id": 72171,
+    "notWith": ["mujer"]
+  },
+  {
+    "lemma": "pasaporte",
+    "pos": "noun",
+    "query": "passport",
+    "id": 2642170,
+    "notWith": ["mapa"]
+  },
+  {
+    "lemma": "maleta",
+    "pos": "noun",
+    "query": "suitcase",
+    "id": 1149289,
+    "notWith": ["turista"]
+  },
+  {
+    "lemma": "llave",
+    "pos": "noun",
+    "query": "door key lock",
+    "id": 2148476
+  },
+  {
+    "lemma": "baño",
+    "pos": "noun",
+    "query": "bathroom",
+    "id": 6799917,
+    "notWith": ["habitación", "ducha"]
+  },
+  {
+    "lemma": "toalla",
+    "pos": "noun",
+    "query": "towels",
+    "id": 8688401,
+    "notWith": ["baño"]
+  },
+  {
+    "lemma": "ducha",
+    "pos": "noun",
+    "query": "shower bathroom water",
+    "id": 2192
+  },
+  {
+    "lemma": "ascensor",
+    "pos": "noun",
+    "query": "elevator doors",
+    "id": 939515
+  },
+  {
+    "lemma": "playa",
+    "pos": "noun",
+    "query": "beach sand",
+    "id": 6292382,
+    "notWith": ["cielo"]
+  },
+  {
+    "lemma": "turista",
+    "pos": "noun",
+    "query": "tourist backpack",
+    "id": 3222039,
+    "notWith": [
+      "mujer",
+      "madre",
+      "amigo",
+      "feliz",
+      "estudiante",
+      "niña",
+      "puente",
+      "parque",
+      "caminar"
+    ]
+  },
+  {
+    "lemma": "postal",
+    "pos": "noun",
+    "query": "postcard collection travel",
+    "id": 2851906,
+    "notWith": ["ciudad"]
+  },
+  {
+    "lemma": "tarta",
+    "pos": "noun",
+    "query": "cake",
+    "id": 8233676,
+    "notWith": ["fruta"]
+  },
+  {
+    "lemma": "vino",
+    "pos": "noun",
+    "query": "red wine",
+    "id": 3077869,
+    "notWith": ["copa", "beber", "vaso", "celebrar"]
+  },
+  {
+    "lemma": "cerveza",
+    "pos": "noun",
+    "query": "beer glass",
+    "id": 2439237,
+    "notWith": ["beber", "vaso"]
+  },
+  {
+    "lemma": "copa",
+    "pos": "noun",
+    "query": "empty wine glass",
+    "id": 262382,
+    "notWith": ["celebrar"]
+  },
+  {
+    "lemma": "celebrar",
+    "pos": "verb",
+    "query": "friends toasting glasses",
+    "id": 6002736,
+    "notWith": ["beber", "amigo"]
   }
 ]

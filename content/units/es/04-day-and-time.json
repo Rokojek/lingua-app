@@ -1,0 +1,278 @@
+{
+  "slug": "day-and-time",
+  "position": 4,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Day and time",
+    "pl": "Dzień i czas"
+  },
+  "grammarNote": {
+    "en": "## What time is it?\n\n*¿Qué hora es?* For one o'clock say **es la**, for all other hours **son las**:\n\n- *Es la una.* (It is one o'clock.)\n- *Son las ocho.* (It is eight o'clock.)\n\nTo say when something happens, use **a las**: *La cena es a las nueve* (Dinner is at nine).\n\n## On which day?\n\nUse **el** and the day, without a word for *on*: *El lunes trabajo* (On Monday I work). For every week use **los**: *Los lunes trabajo* (I work on Mondays).\n\n## To go\n\n| yo | tú | él, ella |\n|---|---|---|\n| voy | vas | va |\n\n**A** and **el** join into **al**: *Voy al trabajo* (I am going to work).",
+    "pl": "## Która godzina?\n\n*¿Qué hora es?* Przy pierwszej mówisz **es la**, przy pozostałych godzinach **son las**:\n\n- *Es la una.* (Jest pierwsza.)\n- *Son las ocho.* (Jest ósma.)\n\nGdy mówisz, o której coś jest, użyj **a las**: *La cena es a las nueve* (Kolacja jest o dziewiątej).\n\n## W jaki dzień?\n\nWystarczy **el** i dzień, bez słowa „w”: *El lunes trabajo* (W poniedziałek pracuję). Gdy coś dzieje się co tydzień, użyj **los**: *Los lunes trabajo* (Pracuję w poniedziałki).\n\n## Iść\n\n| yo | tú | él, ella |\n|---|---|---|\n| voy | vas | va |\n\n**A** i **el** łączą się w **al**: *Voy al trabajo* (Idę do pracy)."
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "What time is it?",
+        "pl": "Która godzina?"
+      },
+      "words": [
+        {
+          "lemma": "seis",
+          "pos": "num",
+          "translation": {
+            "en": "six",
+            "pl": "sześć"
+          }
+        },
+        {
+          "lemma": "siete",
+          "pos": "num",
+          "translation": {
+            "en": "seven",
+            "pl": "siedem"
+          }
+        },
+        {
+          "lemma": "ocho",
+          "pos": "num",
+          "translation": {
+            "en": "eight",
+            "pl": "osiem"
+          }
+        },
+        {
+          "lemma": "nueve",
+          "pos": "num",
+          "translation": {
+            "en": "nine",
+            "pl": "dziewięć"
+          }
+        },
+        {
+          "lemma": "diez",
+          "pos": "num",
+          "translation": {
+            "en": "ten",
+            "pl": "dziesięć"
+          }
+        },
+        {
+          "lemma": "hora",
+          "pos": "noun",
+          "translation": {
+            "en": "hour",
+            "pl": "godzina"
+          }
+        },
+        {
+          "lemma": "ahora",
+          "pos": "adv",
+          "translation": {
+            "en": "now",
+            "pl": "teraz"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "From morning to night",
+        "pl": "Od rana do nocy"
+      },
+      "words": [
+        {
+          "lemma": "mañana",
+          "pos": "noun",
+          "translation": {
+            "en": "morning",
+            "pl": "ranek"
+          }
+        },
+        {
+          "lemma": "tarde",
+          "pos": "noun",
+          "translation": {
+            "en": "afternoon",
+            "pl": "popołudnie"
+          }
+        },
+        {
+          "lemma": "noche",
+          "pos": "noun",
+          "translation": {
+            "en": "night, evening",
+            "pl": "noc, wieczór"
+          }
+        },
+        {
+          "lemma": "día",
+          "pos": "noun",
+          "translation": {
+            "en": "day",
+            "pl": "dzień"
+          },
+          "tip": {
+            "en": "Ends in -a, but it is masculine: el día.",
+            "pl": "Kończy się na -a, ale jest męski: el día."
+          }
+        },
+        {
+          "lemma": "hoy",
+          "pos": "adv",
+          "translation": {
+            "en": "today",
+            "pl": "dzisiaj"
+          }
+        },
+        {
+          "lemma": "temprano",
+          "pos": "adv",
+          "translation": {
+            "en": "early",
+            "pl": "wcześnie"
+          }
+        },
+        {
+          "lemma": "siempre",
+          "pos": "adv",
+          "translation": {
+            "en": "always",
+            "pl": "zawsze"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Days of the week",
+        "pl": "Dni tygodnia"
+      },
+      "words": [
+        {
+          "lemma": "lunes",
+          "pos": "noun",
+          "translation": {
+            "en": "Monday",
+            "pl": "poniedziałek"
+          }
+        },
+        {
+          "lemma": "martes",
+          "pos": "noun",
+          "translation": {
+            "en": "Tuesday",
+            "pl": "wtorek"
+          }
+        },
+        {
+          "lemma": "miércoles",
+          "pos": "noun",
+          "translation": {
+            "en": "Wednesday",
+            "pl": "środa"
+          }
+        },
+        {
+          "lemma": "jueves",
+          "pos": "noun",
+          "translation": {
+            "en": "Thursday",
+            "pl": "czwartek"
+          }
+        },
+        {
+          "lemma": "viernes",
+          "pos": "noun",
+          "translation": {
+            "en": "Friday",
+            "pl": "piątek"
+          }
+        },
+        {
+          "lemma": "sábado",
+          "pos": "noun",
+          "translation": {
+            "en": "Saturday",
+            "pl": "sobota"
+          }
+        },
+        {
+          "lemma": "domingo",
+          "pos": "noun",
+          "translation": {
+            "en": "Sunday",
+            "pl": "niedziela"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "My day",
+        "pl": "Mój dzień"
+      },
+      "words": [
+        {
+          "lemma": "trabajar",
+          "pos": "verb",
+          "translation": {
+            "en": "to work",
+            "pl": "pracować"
+          }
+        },
+        {
+          "lemma": "dormir",
+          "pos": "verb",
+          "translation": {
+            "en": "to sleep",
+            "pl": "spać"
+          },
+          "image": true
+        },
+        {
+          "lemma": "leer",
+          "pos": "verb",
+          "translation": {
+            "en": "to read",
+            "pl": "czytać"
+          },
+          "image": true
+        },
+        {
+          "lemma": "ir",
+          "pos": "verb",
+          "translation": {
+            "en": "to go",
+            "pl": "iść, jechać"
+          }
+        },
+        {
+          "lemma": "escuela",
+          "pos": "noun",
+          "translation": {
+            "en": "school",
+            "pl": "szkoła"
+          },
+          "image": true
+        },
+        {
+          "lemma": "trabajo",
+          "pos": "noun",
+          "translation": {
+            "en": "work, job",
+            "pl": "praca"
+          }
+        },
+        {
+          "lemma": "semana",
+          "pos": "noun",
+          "translation": {
+            "en": "week",
+            "pl": "tydzień"
+          }
+        }
+      ]
+    }
+  ]
+}

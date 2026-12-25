@@ -42,7 +42,7 @@ for await (const line of readLines(rawFile(target.dictionary))) {
     lemma: word.lemma,
     pos: entry.pos,
     ipa: entry.sounds?.find((sound) => sound.ipa)?.ipa ?? null,
-    gender: genderOf(entry),
+    gender: word.gender ?? genderOf(entry),
     frequencyRank: ranks.get(entry.word) ?? null,
     forms: beginnerForms(entry),
   });

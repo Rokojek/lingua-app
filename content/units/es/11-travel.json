@@ -1,0 +1,289 @@
+{
+  "slug": "travel",
+  "position": 11,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Travel",
+    "pl": "Podróże"
+  },
+  "grammarNote": {
+    "en": "## How do you travel?\n\n**En** and the means of transport, without *el* or *la*: *en tren* (by train), *en coche* (by car), *en avión* (by plane).\n\n## To and from\n\n- **a** means *to*: *Viajo a Madrid* (I am travelling to Madrid)\n- **de** means *from*: *Soy de Polonia* (I am from Poland)\n\n**A** and **el** become **al**, **de** and **el** become **del**: *al centro*, *cerca del hotel*.\n\n## It works, it does not work\n\n*La ducha no funciona* (The shower does not work).",
+    "pl": "## Czym?\n\n**En** i środek transportu, bez „el” i „la”: *en tren* (pociągiem), *en coche* (samochodem), *en avión* (samolotem).\n\n## Dokąd, skąd\n\n- **a** to „do”: *Viajo a Madrid* (Jadę do Madrytu)\n- **de** to „z”: *Soy de Polonia* (Jestem z Polski)\n\n**A** i **el** to **al**, **de** i **el** to **del**: *al centro*, *cerca del hotel*.\n\n## Działa, nie działa\n\n*La ducha no funciona* (Prysznic nie działa)."
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "How do we get there?",
+        "pl": "Czym jedziemy?"
+      },
+      "words": [
+        {
+          "lemma": "tren",
+          "pos": "noun",
+          "translation": {
+            "en": "train",
+            "pl": "pociąg"
+          },
+          "image": true
+        },
+        {
+          "lemma": "autobús",
+          "pos": "noun",
+          "translation": {
+            "en": "bus",
+            "pl": "autobus"
+          },
+          "image": true
+        },
+        {
+          "lemma": "coche",
+          "pos": "noun",
+          "translation": {
+            "en": "car",
+            "pl": "samochód"
+          },
+          "accept": ["carro"],
+          "image": true
+        },
+        {
+          "lemma": "avión",
+          "pos": "noun",
+          "translation": {
+            "en": "plane",
+            "pl": "samolot"
+          },
+          "image": true
+        },
+        {
+          "lemma": "barco",
+          "pos": "noun",
+          "translation": {
+            "en": "ship",
+            "pl": "statek"
+          },
+          "image": true
+        },
+        {
+          "lemma": "estación",
+          "pos": "noun",
+          "translation": {
+            "en": "station",
+            "pl": "dworzec"
+          },
+          "image": true
+        },
+        {
+          "lemma": "parada",
+          "pos": "noun",
+          "translation": {
+            "en": "stop",
+            "pl": "przystanek"
+          },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "On the road",
+        "pl": "W drogę!"
+      },
+      "words": [
+        {
+          "lemma": "viajar",
+          "pos": "verb",
+          "translation": {
+            "en": "to travel",
+            "pl": "podróżować"
+          }
+        },
+        {
+          "lemma": "pasaporte",
+          "pos": "noun",
+          "translation": {
+            "en": "passport",
+            "pl": "paszport"
+          },
+          "image": true
+        },
+        {
+          "lemma": "maleta",
+          "pos": "noun",
+          "translation": {
+            "en": "suitcase",
+            "pl": "walizka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "viaje",
+          "pos": "noun",
+          "translation": {
+            "en": "trip",
+            "pl": "podróż"
+          }
+        },
+        {
+          "lemma": "salida",
+          "pos": "noun",
+          "translation": {
+            "en": "departure, exit",
+            "pl": "odjazd, wyjście"
+          }
+        },
+        {
+          "lemma": "llegada",
+          "pos": "noun",
+          "translation": {
+            "en": "arrival",
+            "pl": "przyjazd"
+          }
+        },
+        {
+          "lemma": "billete",
+          "pos": "noun",
+          "translation": {
+            "en": "ticket",
+            "pl": "bilet"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "At the hotel",
+        "pl": "W hotelu"
+      },
+      "words": [
+        {
+          "lemma": "llave",
+          "pos": "noun",
+          "translation": {
+            "en": "key",
+            "pl": "klucz"
+          },
+          "image": true
+        },
+        {
+          "lemma": "baño",
+          "pos": "noun",
+          "translation": {
+            "en": "bathroom",
+            "pl": "łazienka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "reserva",
+          "pos": "noun",
+          "translation": {
+            "en": "reservation",
+            "pl": "rezerwacja"
+          }
+        },
+        {
+          "lemma": "toalla",
+          "pos": "noun",
+          "translation": {
+            "en": "towel",
+            "pl": "ręcznik"
+          },
+          "image": true
+        },
+        {
+          "lemma": "ducha",
+          "pos": "noun",
+          "translation": {
+            "en": "shower",
+            "pl": "prysznic"
+          },
+          "image": true
+        },
+        {
+          "lemma": "ascensor",
+          "pos": "noun",
+          "translation": {
+            "en": "lift",
+            "pl": "winda"
+          },
+          "image": true
+        },
+        {
+          "lemma": "funcionar",
+          "pos": "verb",
+          "translation": {
+            "en": "to work",
+            "pl": "działać"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "On holiday",
+        "pl": "Na wakacjach"
+      },
+      "words": [
+        {
+          "lemma": "playa",
+          "pos": "noun",
+          "translation": {
+            "en": "beach",
+            "pl": "plaża"
+          },
+          "image": true
+        },
+        {
+          "lemma": "turista",
+          "pos": "noun",
+          "translation": {
+            "en": "tourist",
+            "pl": "turysta"
+          },
+          "image": true
+        },
+        {
+          "lemma": "país",
+          "pos": "noun",
+          "translation": {
+            "en": "country",
+            "pl": "kraj"
+          }
+        },
+        {
+          "lemma": "postal",
+          "pos": "noun",
+          "translation": {
+            "en": "postcard",
+            "pl": "pocztówka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "recuerdo",
+          "pos": "noun",
+          "translation": {
+            "en": "souvenir, memory",
+            "pl": "pamiątka, wspomnienie"
+          }
+        },
+        {
+          "lemma": "visitar",
+          "pos": "verb",
+          "translation": {
+            "en": "to visit",
+            "pl": "zwiedzać, odwiedzać"
+          }
+        },
+        {
+          "lemma": "famoso",
+          "pos": "adj",
+          "translation": {
+            "en": "famous",
+            "pl": "znany, sławny"
+          }
+        }
+      ]
+    }
+  ]
+}

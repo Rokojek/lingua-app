@@ -1,0 +1,289 @@
+{
+  "slug": "body-and-health",
+  "position": 10,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Body and health",
+    "pl": "Ciało i zdrowie"
+  },
+  "grammarNote": {
+    "en": "## It hurts\n\n*Boli me glava* means *my head hurts me*. For many things: *Bole me noge* (My legs hurt).\n\n## I have to, I can\n\n|  | morati (must) | moći (can) |\n|---|---|---|\n| ja | moram | mogu |\n| ti | moraš | možeš |\n| on, ona | mora | može |\n\nThe second verb stays in its dictionary form: *Moram ići*, *Ne mogu spavati*.\n\n## To the doctor, at the doctor's\n\nBoth use **kod**: *Idem kod liječnika*, *Ja sam kod liječnika*.",
+    "pl": "## Boli mnie\n\n*Boli me glava* (Boli mnie głowa), *Bole me noge* (Bolą mnie nogi). *Boli li te zub?* (Czy boli cię ząb?).\n\n## Muszę, mogę\n\n|  | morati | moći |\n|---|---|---|\n| ja | moram | mogu |\n| ti | moraš | možeš |\n| on, ona | mora | može |\n\nDrugi czasownik w formie ze słownika: *Moram ići*, *Ne mogu spavati*.\n\n## Do lekarza, u lekarza\n\nObie rzeczy to **kod**: *Idem kod liječnika*, *Ja sam kod liječnika*."
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "The body",
+        "pl": "Ciało"
+      },
+      "words": [
+        {
+          "lemma": "glava",
+          "pos": "noun",
+          "translation": {
+            "en": "head",
+            "pl": "głowa"
+          }
+        },
+        {
+          "lemma": "oko",
+          "pos": "noun",
+          "translation": {
+            "en": "eye",
+            "pl": "oko"
+          },
+          "image": true
+        },
+        {
+          "lemma": "uho",
+          "pos": "noun",
+          "translation": {
+            "en": "ear",
+            "pl": "ucho"
+          },
+          "image": true
+        },
+        {
+          "lemma": "nos",
+          "pos": "noun",
+          "translation": {
+            "en": "nose",
+            "pl": "nos"
+          },
+          "image": true
+        },
+        {
+          "lemma": "usta",
+          "pos": "noun",
+          "translation": {
+            "en": "mouth",
+            "pl": "usta"
+          },
+          "image": true
+        },
+        {
+          "lemma": "ruka",
+          "pos": "noun",
+          "translation": {
+            "en": "hand, arm",
+            "pl": "ręka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "noga",
+          "pos": "noun",
+          "translation": {
+            "en": "leg",
+            "pl": "noga"
+          },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "What hurts?",
+        "pl": "Co cię boli?"
+      },
+      "words": [
+        {
+          "lemma": "boljeti",
+          "pos": "verb",
+          "translation": {
+            "en": "to hurt",
+            "pl": "boleć"
+          }
+        },
+        {
+          "lemma": "bolestan",
+          "pos": "adj",
+          "translation": {
+            "en": "ill",
+            "pl": "chory"
+          },
+          "image": true
+        },
+        {
+          "lemma": "zdrav",
+          "pos": "adj",
+          "translation": {
+            "en": "healthy",
+            "pl": "zdrowy"
+          }
+        },
+        {
+          "lemma": "temperatura",
+          "pos": "noun",
+          "translation": {
+            "en": "temperature, fever",
+            "pl": "temperatura, gorączka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "kašalj",
+          "pos": "noun",
+          "translation": {
+            "en": "cough",
+            "pl": "kaszel"
+          }
+        },
+        {
+          "lemma": "trbuh",
+          "pos": "noun",
+          "translation": {
+            "en": "stomach",
+            "pl": "brzuch"
+          },
+          "image": true
+        },
+        {
+          "lemma": "zub",
+          "pos": "noun",
+          "translation": {
+            "en": "tooth",
+            "pl": "ząb"
+          },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "At the doctor's",
+        "pl": "U lekarza"
+      },
+      "words": [
+        {
+          "lemma": "lijek",
+          "pos": "noun",
+          "translation": {
+            "en": "medicine",
+            "pl": "lekarstwo"
+          }
+        },
+        {
+          "lemma": "tableta",
+          "pos": "noun",
+          "translation": {
+            "en": "pill",
+            "pl": "tabletka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "ležati",
+          "pos": "verb",
+          "translation": {
+            "en": "to lie",
+            "pl": "leżeć"
+          }
+        },
+        {
+          "lemma": "morati",
+          "pos": "verb",
+          "translation": {
+            "en": "to have to",
+            "pl": "musieć"
+          }
+        },
+        {
+          "lemma": "moći",
+          "pos": "verb",
+          "translation": {
+            "en": "can, to be able to",
+            "pl": "móc"
+          }
+        },
+        {
+          "lemma": "opet",
+          "pos": "adv",
+          "translation": {
+            "en": "again",
+            "pl": "znowu"
+          }
+        },
+        {
+          "lemma": "kod",
+          "pos": "prep",
+          "translation": {
+            "en": "at someone's place",
+            "pl": "u, do (kogoś)"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Healthy every day",
+        "pl": "Zdrowo na co dzień"
+      },
+      "words": [
+        {
+          "lemma": "povrće",
+          "pos": "noun",
+          "translation": {
+            "en": "vegetables",
+            "pl": "warzywa"
+          },
+          "tip": {
+            "pl": "Po chorwacku w liczbie pojedynczej."
+          },
+          "image": true
+        },
+        {
+          "lemma": "zdravlje",
+          "pos": "noun",
+          "translation": {
+            "en": "health",
+            "pl": "zdrowie"
+          }
+        },
+        {
+          "lemma": "hodati",
+          "pos": "verb",
+          "translation": {
+            "en": "to walk",
+            "pl": "chodzić"
+          },
+          "image": true
+        },
+        {
+          "lemma": "šećer",
+          "pos": "noun",
+          "translation": {
+            "en": "sugar",
+            "pl": "cukier"
+          },
+          "image": true
+        },
+        {
+          "lemma": "tijelo",
+          "pos": "noun",
+          "translation": {
+            "en": "body",
+            "pl": "ciało"
+          }
+        },
+        {
+          "lemma": "srce",
+          "pos": "noun",
+          "translation": {
+            "en": "heart",
+            "pl": "serce"
+          },
+          "image": true
+        },
+        {
+          "lemma": "malo",
+          "pos": "adv",
+          "translation": {
+            "en": "a little",
+            "pl": "mało, trochę"
+          }
+        }
+      ]
+    }
+  ]
+}

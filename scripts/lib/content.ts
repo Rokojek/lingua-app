@@ -24,6 +24,8 @@ const unitSchema = z.object({
           accept: z.array(z.string()).optional(),
           /** Dictionary entry, when it differs from what we teach: "zvati" for "zvati se". */
           lookup: z.string().optional(),
+          /** Only for nouns whose gender is missing in the dictionary. */
+          gender: z.enum(["m", "f", "n"]).optional(),
           /** A short memory hint. It can exist in one language only. */
           tip: localized.partial().optional(),
           /** The word can be shown in a picture (see content/image-picks). */

@@ -340,5 +340,1131 @@
     "author": "jscreativelab",
     "authorUrl": "https://pixabay.com/users/5211440/",
     "notWith": []
+  },
+  {
+    "lemma": "dormir",
+    "pos": "verb",
+    "url": "/media/images/es/1151351.webp",
+    "pageUrl": "https://pixabay.com/photos/baby-girl-sleep-sleeping-asleep-1151351/",
+    "author": "ddimitrova",
+    "authorUrl": "https://pixabay.com/users/1155171/",
+    "notWith": ["niña", "cama", "habitación", "cansado"]
+  },
+  {
+    "lemma": "leer",
+    "pos": "verb",
+    "url": "/media/images/es/2178586.webp",
+    "pageUrl": "https://pixabay.com/photos/book-college-education-girl-2178586/",
+    "author": "Pexels",
+    "authorUrl": "https://pixabay.com/users/2286921/",
+    "notWith": ["libro", "mujer", "parque", "jardín"]
+  },
+  {
+    "lemma": "escuela",
+    "pos": "noun",
+    "url": "/media/images/es/4784917.webp",
+    "pageUrl": "https://pixabay.com/photos/teacher-learning-school-teaching-4784917/",
+    "author": "14995841",
+    "authorUrl": "https://pixabay.com/users/14995841/",
+    "notWith": ["profesor", "estudiante", "niña", "leer", "escribir"]
+  },
+  {
+    "lemma": "ciudad",
+    "pos": "noun",
+    "url": "/media/images/es/1777986.webp",
+    "pageUrl": "https://pixabay.com/photos/usa-manhattan-contrasts-new-york-1777986/",
+    "author": "wiggijo",
+    "authorUrl": "https://pixabay.com/users/3628174/",
+    "notWith": ["calle", "plaza", "tienda", "hotel", "casa"]
+  },
+  {
+    "lemma": "calle",
+    "pos": "noun",
+    "url": "/media/images/es/6881040.webp",
+    "pageUrl": "https://pixabay.com/photos/road-houses-city-village-old-town-6881040/",
+    "author": "Tama66",
+    "authorUrl": "https://pixabay.com/users/1032521/",
+    "notWith": ["plaza", "casa", "iglesia"]
+  },
+  {
+    "lemma": "plaza",
+    "pos": "noun",
+    "url": "/media/images/es/6994803.webp",
+    "pageUrl": "https://pixabay.com/photos/building-middle-ages-truss-germany-6994803/",
+    "author": "alfredhofmeister",
+    "authorUrl": "https://pixabay.com/users/25159555/",
+    "notWith": ["casa", "iglesia", "hotel", "parque"]
+  },
+  {
+    "lemma": "tienda",
+    "pos": "noun",
+    "url": "/media/images/es/1232944.webp",
+    "pageUrl": "https://pixabay.com/photos/grocery-shopping-supermarket-1232944/",
+    "author": "stevepb",
+    "authorUrl": "https://pixabay.com/users/282134/",
+    "notWith": ["comprar", "fruta", "verdura"]
+  },
+  {
+    "lemma": "farmacia",
+    "pos": "noun",
+    "url": "/media/images/es/254578.webp",
+    "pageUrl": "https://pixabay.com/photos/store-window-to-dye-pharmacy-254578/",
+    "author": "markus53",
+    "authorUrl": "https://pixabay.com/users/104801/",
+    "notWith": ["tienda"]
+  },
+  {
+    "lemma": "iglesia",
+    "pos": "noun",
+    "url": "/media/images/es/4964183.webp",
+    "pageUrl": "https://pixabay.com/photos/church-iceland-black-church-chapel-4964183/",
+    "author": "Ludo-Photos",
+    "authorUrl": "https://pixabay.com/users/1490547/",
+    "notWith": ["casa"]
+  },
+  {
+    "lemma": "puente",
+    "pos": "noun",
+    "url": "/media/images/es/8487906.webp",
+    "pageUrl": "https://pixabay.com/photos/landscape-roman-bridge-river-8487906/",
+    "author": "ELG21",
+    "authorUrl": "https://pixabay.com/users/3764790/",
+    "notWith": []
+  },
+  {
+    "lemma": "mapa",
+    "pos": "noun",
+    "url": "/media/images/es/4152197.webp",
+    "pageUrl": "https://pixabay.com/photos/map-tourism-lost-direction-guide-4152197/",
+    "author": "gregroose",
+    "authorUrl": "https://pixabay.com/users/2823595/",
+    "notWith": []
+  },
+  {
+    "lemma": "hotel",
+    "pos": "noun",
+    "url": "/media/images/es/66789.webp",
+    "pageUrl": "https://pixabay.com/photos/building-house-shops-hotel-street-66789/",
+    "author": "LoboStudioHamburg",
+    "authorUrl": "https://pixabay.com/users/13838/",
+    "notWith": ["casa", "restaurante", "ventana", "puerta"]
+  },
+  {
+    "lemma": "museo",
+    "pos": "noun",
+    "url": "/media/images/es/2590655.webp",
+    "pageUrl": "https://pixabay.com/photos/man-painting-paint-museum-artist-2590655/",
+    "author": "StockSnap",
+    "authorUrl": "https://pixabay.com/users/894430/",
+    "notWith": []
+  },
+  {
+    "lemma": "parque",
+    "pos": "noun",
+    "url": "/media/images/es/2606317.webp",
+    "pageUrl": "https://pixabay.com/photos/people-picnic-friends-family-grass-2606317/",
+    "author": "StockSnap",
+    "authorUrl": "https://pixabay.com/users/894430/",
+    "notWith": ["árbol", "jardín", "amigo", "bosque"]
+  },
+  {
+    "lemma": "hospital",
+    "pos": "noun",
+    "url": "/media/images/es/1802680.webp",
+    "pageUrl": "https://pixabay.com/photos/hospital-bed-doctor-surgery-1802680/",
+    "author": "1662222",
+    "authorUrl": "https://pixabay.com/users/1662222/",
+    "notWith": ["cama", "habitación", "médico"]
+  },
+  {
+    "lemma": "abierto",
+    "pos": "adj",
+    "url": "/media/images/es/8032702.webp",
+    "pageUrl": "https://pixabay.com/photos/sign-open-sign-signage-business-8032702/",
+    "author": "timmossholder",
+    "authorUrl": "https://pixabay.com/users/2282482/",
+    "notWith": []
+  },
+  {
+    "lemma": "cerrado",
+    "pos": "adj",
+    "url": "/media/images/es/4793176.webp",
+    "pageUrl": "https://pixabay.com/photos/donations-keeps-me-going-sign-closed-4793176/",
+    "author": "HOCKULUS",
+    "authorUrl": "https://pixabay.com/users/11009816/",
+    "notWith": []
+  },
+  {
+    "lemma": "dinero",
+    "pos": "noun",
+    "url": "/media/images/es/1005464.webp",
+    "pageUrl": "https://pixabay.com/photos/money-banknotes-euro-hand-banknote-1005464/",
+    "author": "moerschy",
+    "authorUrl": "https://pixabay.com/users/127417/",
+    "notWith": ["euro"]
+  },
+  {
+    "lemma": "euro",
+    "pos": "noun",
+    "url": "/media/images/es/400249.webp",
+    "pageUrl": "https://pixabay.com/photos/euro-coin-currency-europe-money-400249/",
+    "author": "stux",
+    "authorUrl": "https://pixabay.com/users/12364/",
+    "notWith": []
+  },
+  {
+    "lemma": "camiseta",
+    "pos": "noun",
+    "url": "/media/images/es/1278404.webp",
+    "pageUrl": "https://pixabay.com/photos/t-shirt-white-clothes-rags-empty-1278404/",
+    "author": "VersionFrancaise",
+    "authorUrl": "https://pixabay.com/users/2279857/",
+    "notWith": ["blanco", "hombre"]
+  },
+  {
+    "lemma": "pantalón",
+    "pos": "noun",
+    "url": "/media/images/es/4014385.webp",
+    "pageUrl": "https://pixabay.com/photos/pants-clothing-jeans-material-blue-4014385/",
+    "author": "11005208",
+    "authorUrl": "https://pixabay.com/users/11005208/",
+    "notWith": []
+  },
+  {
+    "lemma": "vestido",
+    "pos": "noun",
+    "url": "/media/images/es/1784755.webp",
+    "pageUrl": "https://pixabay.com/photos/woman-jetty-lake-rest-leisure-1784755/",
+    "author": "ZigmarsBerzins",
+    "authorUrl": "https://pixabay.com/users/601229/",
+    "notWith": [
+      "mujer",
+      "madre",
+      "amigo",
+      "feliz",
+      "estudiante",
+      "niña",
+      "parque",
+      "jardín"
+    ]
+  },
+  {
+    "lemma": "zapato",
+    "pos": "noun",
+    "url": "/media/images/es/4655403.webp",
+    "pageUrl": "https://pixabay.com/photos/shoes-mens-shoes-brown-4655403/",
+    "author": "e_stamm",
+    "authorUrl": "https://pixabay.com/users/5995572/",
+    "notWith": []
+  },
+  {
+    "lemma": "abrigo",
+    "pos": "noun",
+    "url": "/media/images/es/3954232.webp",
+    "pageUrl": "https://pixabay.com/photos/girl-woman-fashion-travel-rain-3954232/",
+    "author": "vydumka",
+    "authorUrl": "https://pixabay.com/users/11282389/",
+    "notWith": ["mujer", "bolso", "caminar", "calle", "ciudad", "turista"]
+  },
+  {
+    "lemma": "gorra",
+    "pos": "noun",
+    "url": "/media/images/es/2525910.webp",
+    "pageUrl": "https://pixabay.com/photos/hat-head-red-helmet-cap-2525910/",
+    "author": "studiopromomobile",
+    "authorUrl": "https://pixabay.com/users/5406542/",
+    "notWith": ["rojo"]
+  },
+  {
+    "lemma": "rojo",
+    "pos": "adj",
+    "url": "/media/images/es/1108405.webp",
+    "pageUrl": "https://pixabay.com/photos/brick-wall-wall-red-bricks-1108405/",
+    "author": "ha11ok",
+    "authorUrl": "https://pixabay.com/users/1785462/",
+    "notWith": []
+  },
+  {
+    "lemma": "azul",
+    "pos": "adj",
+    "url": "/media/images/es/2917553.webp",
+    "pageUrl": "https://pixabay.com/photos/texture-acrylic-abstract-background-2917553/",
+    "author": "Medienservice",
+    "authorUrl": "https://pixabay.com/users/1888061/",
+    "notWith": []
+  },
+  {
+    "lemma": "verde",
+    "pos": "adj",
+    "url": "/media/images/es/176722.webp",
+    "pageUrl": "https://pixabay.com/photos/leaf-texture-green-leaf-veins-176722/",
+    "author": "llmicro",
+    "authorUrl": "https://pixabay.com/users/50538/",
+    "notWith": ["árbol"]
+  },
+  {
+    "lemma": "amarillo",
+    "pos": "adj",
+    "url": "/media/images/es/1845394.webp",
+    "pageUrl": "https://pixabay.com/photos/yellow-wall-concrete-design-gold-1845394/",
+    "author": "Pexels",
+    "authorUrl": "https://pixabay.com/users/2286921/",
+    "notWith": []
+  },
+  {
+    "lemma": "negro",
+    "pos": "adj",
+    "url": "/media/images/es/932213.webp",
+    "pageUrl": "https://pixabay.com/photos/black-fabric-material-932213/",
+    "author": "tookapic",
+    "authorUrl": "https://pixabay.com/users/1386459/",
+    "notWith": []
+  },
+  {
+    "lemma": "blanco",
+    "pos": "adj",
+    "url": "/media/images/es/2068283.webp",
+    "pageUrl": "https://pixabay.com/photos/texture-brick-wall-white-paint-2068283/",
+    "author": "Daria-Yakovleva",
+    "authorUrl": "https://pixabay.com/users/3938704/",
+    "notWith": []
+  },
+  {
+    "lemma": "color",
+    "pos": "noun",
+    "url": "/media/images/es/179167.webp",
+    "pageUrl": "https://pixabay.com/photos/colored-pencils-colour-pencils-179167/",
+    "author": "stux",
+    "authorUrl": "https://pixabay.com/users/12364/",
+    "notWith": ["rojo", "azul", "verde", "amarillo", "dibujar"]
+  },
+  {
+    "lemma": "comprar",
+    "pos": "verb",
+    "url": "/media/images/es/2581913.webp",
+    "pageUrl": "https://pixabay.com/photos/girl-shopping-bags-standing-talking-2581913/",
+    "author": "StockSnap",
+    "authorUrl": "https://pixabay.com/users/894430/",
+    "notWith": ["bolso", "mujer"]
+  },
+  {
+    "lemma": "bolso",
+    "pos": "noun",
+    "url": "/media/images/es/2472101.webp",
+    "pageUrl": "https://pixabay.com/photos/bag-yellow-fashion-bag-shoulder-bag-2472101/",
+    "author": "catayhome",
+    "authorUrl": "https://pixabay.com/users/5812412/",
+    "notWith": ["amarillo"]
+  },
+  {
+    "lemma": "profesor",
+    "pos": "noun",
+    "url": "/media/images/es/4444443.webp",
+    "pageUrl": "https://pixabay.com/photos/board-school-university-research-4444443/",
+    "author": "geralt",
+    "authorUrl": "https://pixabay.com/users/9301/",
+    "notWith": ["hombre", "estudiante", "padre"]
+  },
+  {
+    "lemma": "libro",
+    "pos": "noun",
+    "url": "/media/images/es/1868068.webp",
+    "pageUrl": "https://pixabay.com/photos/book-pages-open-book-read-reading-1868068/",
+    "author": "Pexels",
+    "authorUrl": "https://pixabay.com/users/2286921/",
+    "notWith": []
+  },
+  {
+    "lemma": "cuaderno",
+    "pos": "noun",
+    "url": "/media/images/es/2850091.webp",
+    "pageUrl": "https://pixabay.com/photos/journal-write-blank-pages-notes-2850091/",
+    "author": "6689062",
+    "authorUrl": "https://pixabay.com/users/6689062/",
+    "notWith": ["libro", "escribir", "bolígrafo"]
+  },
+  {
+    "lemma": "bolígrafo",
+    "pos": "noun",
+    "url": "/media/images/es/1087126.webp",
+    "pageUrl": "https://pixabay.com/photos/ballpoint-pen-pencils-write-office-1087126/",
+    "author": "Didgeman",
+    "authorUrl": "https://pixabay.com/users/153208/",
+    "notWith": ["escribir"]
+  },
+  {
+    "lemma": "médico",
+    "pos": "noun",
+    "url": "/media/images/es/2141808.webp",
+    "pageUrl": "https://pixabay.com/photos/woman-doctor-surgeon-physician-2141808/",
+    "author": "voltamax",
+    "authorUrl": "https://pixabay.com/users/60363/",
+    "notWith": ["mujer", "madre", "amigo", "feliz", "estudiante", "niña"]
+  },
+  {
+    "lemma": "camarero",
+    "pos": "noun",
+    "url": "/media/images/es/939434.webp",
+    "pageUrl": "https://pixabay.com/photos/dinner-salad-restaurant-italians-939434/",
+    "author": "RestaurantAnticaRoma",
+    "authorUrl": "https://pixabay.com/users/1405821/",
+    "notWith": ["restaurante", "cena", "comer"]
+  },
+  {
+    "lemma": "cocinero",
+    "pos": "noun",
+    "url": "/media/images/es/7636393.webp",
+    "pageUrl": "https://pixabay.com/photos/chef-cook-baker-korea-food-7636393/",
+    "author": "3353635boss",
+    "authorUrl": "https://pixabay.com/users/22884385/",
+    "notWith": ["hombre", "pan", "restaurante", "cocina", "cena", "comer", "cocinar"]
+  },
+  {
+    "lemma": "conductor",
+    "pos": "noun",
+    "url": "/media/images/es/1876726.webp",
+    "pageUrl": "https://pixabay.com/photos/people-talking-father-mr-man-1876726/",
+    "author": "2704056",
+    "authorUrl": "https://pixabay.com/users/2704056/",
+    "notWith": ["hombre", "feliz", "coche", "padre"]
+  },
+  {
+    "lemma": "oficina",
+    "pos": "noun",
+    "url": "/media/images/es/730681.webp",
+    "pageUrl": "https://pixabay.com/photos/office-sitting-room-executive-730681/",
+    "author": "MagicDesk",
+    "authorUrl": "https://pixabay.com/users/930274/",
+    "notWith": ["ordenador", "reunión", "habitación", "mesa"]
+  },
+  {
+    "lemma": "escribir",
+    "pos": "verb",
+    "url": "/media/images/es/593333.webp",
+    "pageUrl": "https://pixabay.com/photos/man-write-plan-desk-notes-pen-593333/",
+    "author": "StartupStockPhotos",
+    "authorUrl": "https://pixabay.com/users/690514/",
+    "notWith": ["hombre", "bolígrafo"]
+  },
+  {
+    "lemma": "escuchar",
+    "pos": "verb",
+    "url": "/media/images/es/977020.webp",
+    "pageUrl": "https://pixabay.com/photos/woman-headphones-music-girl-smile-977020/",
+    "author": "PourquoiPas",
+    "authorUrl": "https://pixabay.com/users/257574/",
+    "notWith": ["mujer", "madre", "amigo", "feliz", "estudiante", "niña", "música"]
+  },
+  {
+    "lemma": "ordenador",
+    "pos": "noun",
+    "url": "/media/images/es/1868496.webp",
+    "pageUrl": "https://pixabay.com/photos/apple-computer-desk-workspace-1868496/",
+    "author": "Pexels",
+    "authorUrl": "https://pixabay.com/users/2286921/",
+    "notWith": []
+  },
+  {
+    "lemma": "teléfono",
+    "pos": "noun",
+    "url": "/media/images/es/410324.webp",
+    "pageUrl": "https://pixabay.com/photos/iphone-smartphone-apps-apple-inc-410324/",
+    "author": "JESHOOTS-com",
+    "authorUrl": "https://pixabay.com/users/264599/",
+    "notWith": []
+  },
+  {
+    "lemma": "reunión",
+    "pos": "noun",
+    "url": "/media/images/es/1979261.webp",
+    "pageUrl": "https://pixabay.com/photos/people-business-meeting-1979261/",
+    "author": "089photoshootings",
+    "authorUrl": "https://pixabay.com/users/4258482/",
+    "notWith": ["hombre", "mujer", "amigo", "ordenador"]
+  },
+  {
+    "lemma": "música",
+    "pos": "noun",
+    "url": "/media/images/es/8413277.webp",
+    "pageUrl": "https://pixabay.com/photos/piano-keyboard-music-keys-8413277/",
+    "author": "Ralf1403",
+    "authorUrl": "https://pixabay.com/users/21380246/",
+    "notWith": []
+  },
+  {
+    "lemma": "juego",
+    "pos": "noun",
+    "url": "/media/images/es/1744790.webp",
+    "pageUrl": "https://pixabay.com/photos/play-stone-multicoloured-smilies-1744790/",
+    "author": "Alexas_Fotos",
+    "authorUrl": "https://pixabay.com/users/686414/",
+    "notWith": []
+  },
+  {
+    "lemma": "fútbol",
+    "pos": "noun",
+    "url": "/media/images/es/7056003.webp",
+    "pageUrl": "https://pixabay.com/photos/boy-sport-football-soccer-7056003/",
+    "author": "dimitrisvetsikas1969",
+    "authorUrl": "https://pixabay.com/users/1857980/",
+    "notWith": ["pelota", "niño", "correr"]
+  },
+  {
+    "lemma": "pelota",
+    "pos": "noun",
+    "url": "/media/images/es/2469218.webp",
+    "pageUrl": "https://pixabay.com/photos/ball-beach-summer-beach-volley-2469218/",
+    "author": "dimitrisvetsikas1969",
+    "authorUrl": "https://pixabay.com/users/1857980/",
+    "notWith": []
+  },
+  {
+    "lemma": "nadar",
+    "pos": "verb",
+    "url": "/media/images/es/78112.webp",
+    "pageUrl": "https://pixabay.com/photos/swimming-swimmer-female-race-78112/",
+    "author": "12019",
+    "authorUrl": "https://pixabay.com/users/12019/",
+    "notWith": ["agua"]
+  },
+  {
+    "lemma": "correr",
+    "pos": "verb",
+    "url": "/media/images/es/1822459.webp",
+    "pageUrl": "https://pixabay.com/photos/woman-running-run-fitness-sports-1822459/",
+    "author": "sasint",
+    "authorUrl": "https://pixabay.com/users/3639875/",
+    "notWith": ["mujer", "caminar", "niña"]
+  },
+  {
+    "lemma": "bicicleta",
+    "pos": "noun",
+    "url": "/media/images/es/1834265.webp",
+    "pageUrl": "https://pixabay.com/photos/bicycle-bike-forest-path-sports-1834265/",
+    "author": "Pexels",
+    "authorUrl": "https://pixabay.com/users/2286921/",
+    "notWith": []
+  },
+  {
+    "lemma": "cine",
+    "pos": "noun",
+    "url": "/media/images/es/8569119.webp",
+    "pageUrl": "https://pixabay.com/photos/theater-noordwijk-cinema-8569119/",
+    "author": "wernerredlich",
+    "authorUrl": "https://pixabay.com/users/6172061/",
+    "notWith": []
+  },
+  {
+    "lemma": "fiesta",
+    "pos": "noun",
+    "url": "/media/images/es/206740.webp",
+    "pageUrl": "https://pixabay.com/photos/dancing-clubbing-dancers-nightclub-206740/",
+    "author": "ericbarns",
+    "authorUrl": "https://pixabay.com/users/84559/",
+    "notWith": ["bailar", "amigo", "cantar", "celebrar"]
+  },
+  {
+    "lemma": "regalo",
+    "pos": "noun",
+    "url": "/media/images/es/4663231.webp",
+    "pageUrl": "https://pixabay.com/photos/gift-christmas-birthday-4663231/",
+    "author": "Bellahu123",
+    "authorUrl": "https://pixabay.com/users/10783290/",
+    "notWith": []
+  },
+  {
+    "lemma": "cumpleaños",
+    "pos": "noun",
+    "url": "/media/images/es/1114056.webp",
+    "pageUrl": "https://pixabay.com/photos/birthday-cake-candles-1114056/",
+    "author": "diapicard",
+    "authorUrl": "https://pixabay.com/users/1729295/",
+    "notWith": ["tarta", "fiesta", "celebrar"]
+  },
+  {
+    "lemma": "cantar",
+    "pos": "verb",
+    "url": "/media/images/es/1047531.webp",
+    "pageUrl": "https://pixabay.com/photos/singer-bbface-to-sing-voice-micro-1047531/",
+    "author": "quimuns",
+    "authorUrl": "https://pixabay.com/users/985093/",
+    "notWith": ["mujer", "madre", "amigo", "feliz", "estudiante", "niña", "música"]
+  },
+  {
+    "lemma": "bailar",
+    "pos": "verb",
+    "url": "/media/images/es/4929734.webp",
+    "pageUrl": "https://pixabay.com/photos/tango-dance-sensual-couple-4929734/",
+    "author": "LeoEspina",
+    "authorUrl": "https://pixabay.com/users/5386389/",
+    "notWith": ["hombre", "mujer", "vestido", "rojo"]
+  },
+  {
+    "lemma": "cocinar",
+    "pos": "verb",
+    "url": "/media/images/es/5509156.webp",
+    "pageUrl": "https://pixabay.com/photos/housewife-cooking-stove-frying-5509156/",
+    "author": "Sunriseforever",
+    "authorUrl": "https://pixabay.com/users/6314823/",
+    "notWith": ["mujer", "cocina", "madre", "cena"]
+  },
+  {
+    "lemma": "dibujar",
+    "pos": "verb",
+    "url": "/media/images/es/2009817.webp",
+    "pageUrl": "https://pixabay.com/photos/drawing-child-graffiti-2009817/",
+    "author": "marimari1101",
+    "authorUrl": "https://pixabay.com/users/4367124/",
+    "notWith": ["niño", "niña", "color", "escuela"]
+  },
+  {
+    "lemma": "foto",
+    "pos": "noun",
+    "url": "/media/images/es/2974646.webp",
+    "pageUrl": "https://pixabay.com/photos/album-antique-arrangement-2974646/",
+    "author": "igorovsyannykov",
+    "authorUrl": "https://pixabay.com/users/6222956/",
+    "notWith": ["postal"]
+  },
+  {
+    "lemma": "jardín",
+    "pos": "noun",
+    "url": "/media/images/es/2289978.webp",
+    "pageUrl": "https://pixabay.com/photos/pathway-path-pink-tulips-tulips-2289978/",
+    "author": "JillWellington",
+    "authorUrl": "https://pixabay.com/users/334088/",
+    "notWith": ["flor", "primavera", "árbol"]
+  },
+  {
+    "lemma": "flor",
+    "pos": "noun",
+    "url": "/media/images/es/1642461.webp",
+    "pageUrl": "https://pixabay.com/photos/dahlia-flower-petals-pink-flower-1642461/",
+    "author": "Alexas_Fotos",
+    "authorUrl": "https://pixabay.com/users/686414/",
+    "notWith": ["primavera"]
+  },
+  {
+    "lemma": "sol",
+    "pos": "noun",
+    "url": "/media/images/es/3588618.webp",
+    "pageUrl": "https://pixabay.com/photos/sun-sky-blue-sunlight-sunbeam-3588618/",
+    "author": "jplenio",
+    "authorUrl": "https://pixabay.com/users/7645255/",
+    "notWith": ["cielo", "azul", "verano"]
+  },
+  {
+    "lemma": "lluvia",
+    "pos": "noun",
+    "url": "/media/images/es/84648.webp",
+    "pageUrl": "https://pixabay.com/photos/rain-raindrops-seasons-water-macro-84648/",
+    "author": "PublicDomainPictures",
+    "authorUrl": "https://pixabay.com/users/14/",
+    "notWith": ["calle", "paraguas"]
+  },
+  {
+    "lemma": "nieve",
+    "pos": "noun",
+    "url": "/media/images/es/6860680.webp",
+    "pageUrl": "https://pixabay.com/photos/winter-mountain-cabin-snow-6860680/",
+    "author": "Sonyuser",
+    "authorUrl": "https://pixabay.com/users/11407366/",
+    "notWith": ["invierno"]
+  },
+  {
+    "lemma": "viento",
+    "pos": "noun",
+    "url": "/media/images/es/4191369.webp",
+    "pageUrl": "https://pixabay.com/photos/nature-landscape-silhouette-scenic-4191369/",
+    "author": "12412158",
+    "authorUrl": "https://pixabay.com/users/12412158/",
+    "notWith": ["árbol", "playa", "cielo"]
+  },
+  {
+    "lemma": "primavera",
+    "pos": "noun",
+    "url": "/media/images/es/1225186.webp",
+    "pageUrl": "https://pixabay.com/photos/cherry-blossom-tree-pink-flowers-1225186/",
+    "author": "shell_ghostcage",
+    "authorUrl": "https://pixabay.com/users/2016503/",
+    "notWith": ["árbol", "cielo"]
+  },
+  {
+    "lemma": "verano",
+    "pos": "noun",
+    "url": "/media/images/es/1283872.webp",
+    "pageUrl": "https://pixabay.com/photos/sunset-beach-sunglasses-sand-1283872/",
+    "author": "Pexels",
+    "authorUrl": "https://pixabay.com/users/2286921/",
+    "notWith": ["sol", "playa", "mar"]
+  },
+  {
+    "lemma": "otoño",
+    "pos": "noun",
+    "url": "/media/images/es/560435.webp",
+    "pageUrl": "https://pixabay.com/photos/benches-autumn-park-rest-sit-560435/",
+    "author": "pepperminting",
+    "authorUrl": "https://pixabay.com/users/633504/",
+    "notWith": ["parque", "árbol", "bosque"]
+  },
+  {
+    "lemma": "invierno",
+    "pos": "noun",
+    "url": "/media/images/es/9554107.webp",
+    "pageUrl": "https://pixabay.com/photos/trees-road-winter-snow-forest-9554107/",
+    "author": "G_Lupan",
+    "authorUrl": "https://pixabay.com/users/49694949/",
+    "notWith": ["bosque", "árbol"]
+  },
+  {
+    "lemma": "mar",
+    "pos": "noun",
+    "url": "/media/images/es/3473335.webp",
+    "pageUrl": "https://pixabay.com/photos/waves-sea-ocean-beach-blue-water-3473335/",
+    "author": "dimitrisvetsikas1969",
+    "authorUrl": "https://pixabay.com/users/1857980/",
+    "notWith": ["playa", "isla", "agua"]
+  },
+  {
+    "lemma": "montaña",
+    "pos": "noun",
+    "url": "/media/images/es/8568913.webp",
+    "pageUrl": "https://pixabay.com/photos/siguniang-mountain-yaomeifeng-8568913/",
+    "author": "lin2015",
+    "authorUrl": "https://pixabay.com/users/1447903/",
+    "notWith": ["nieve", "invierno", "cielo"]
+  },
+  {
+    "lemma": "río",
+    "pos": "noun",
+    "url": "/media/images/es/6918707.webp",
+    "pageUrl": "https://pixabay.com/photos/katun-river-altai-mountains-6918707/",
+    "author": "stafichukanatoly",
+    "authorUrl": "https://pixabay.com/users/3558116/",
+    "notWith": ["lago", "montaña"]
+  },
+  {
+    "lemma": "lago",
+    "pos": "noun",
+    "url": "/media/images/es/5337646.webp",
+    "pageUrl": "https://pixabay.com/photos/tr%C3%BCebsee-titlis-switzerland-5337646/",
+    "author": "suju-foto",
+    "authorUrl": "https://pixabay.com/users/165106/",
+    "notWith": ["montaña", "mar", "agua", "río"]
+  },
+  {
+    "lemma": "bosque",
+    "pos": "noun",
+    "url": "/media/images/es/3410836.webp",
+    "pageUrl": "https://pixabay.com/photos/trees-forest-forest-path-sunlight-3410836/",
+    "author": "pixel2013",
+    "authorUrl": "https://pixabay.com/users/2364555/",
+    "notWith": ["árbol"]
+  },
+  {
+    "lemma": "isla",
+    "pos": "noun",
+    "url": "/media/images/es/5074304.webp",
+    "pageUrl": "https://pixabay.com/photos/tropical-island-blue-ocean-beach-5074304/",
+    "author": "d_alexander33",
+    "authorUrl": "https://pixabay.com/users/15274249/",
+    "notWith": ["mar", "playa", "lago"]
+  },
+  {
+    "lemma": "árbol",
+    "pos": "noun",
+    "url": "/media/images/es/10293271.webp",
+    "pageUrl": "https://pixabay.com/photos/lonely-tree-nature-summer-landscape-10293271/",
+    "author": "ArWeltAtty",
+    "authorUrl": "https://pixabay.com/users/36773206/",
+    "notWith": ["cielo"]
+  },
+  {
+    "lemma": "paraguas",
+    "pos": "noun",
+    "url": "/media/images/es/3518956.webp",
+    "pageUrl": "https://pixabay.com/photos/rain-umbrella-man-downpour-rainy-3518956/",
+    "author": "_Alicja_",
+    "authorUrl": "https://pixabay.com/users/5975425/",
+    "notWith": ["hombre"]
+  },
+  {
+    "lemma": "cielo",
+    "pos": "noun",
+    "url": "/media/images/es/49520.webp",
+    "pageUrl": "https://pixabay.com/photos/clouds-sky-atmosphere-blue-sky-49520/",
+    "author": "abogawat",
+    "authorUrl": "https://pixabay.com/users/4929/",
+    "notWith": ["azul"]
+  },
+  {
+    "lemma": "estrella",
+    "pos": "noun",
+    "url": "/media/images/es/2695569.webp",
+    "pageUrl": "https://pixabay.com/photos/milky-way-stars-night-sky-2695569/",
+    "author": "Felix-Mittermeier",
+    "authorUrl": "https://pixabay.com/users/4397258/",
+    "notWith": []
+  },
+  {
+    "lemma": "helado",
+    "pos": "noun",
+    "url": "/media/images/es/926426.webp",
+    "pageUrl": "https://pixabay.com/photos/ice-cream-cone-strawberry-ice-cream-926426/",
+    "author": "StockSnap",
+    "authorUrl": "https://pixabay.com/users/894430/",
+    "notWith": []
+  },
+  {
+    "lemma": "ojo",
+    "pos": "noun",
+    "url": "/media/images/es/6186141.webp",
+    "pageUrl": "https://pixabay.com/photos/eye-green-eyelashes-eyebrow-eyelid-6186141/",
+    "author": "tembel_tasarimci",
+    "authorUrl": "https://pixabay.com/users/20965272/",
+    "notWith": []
+  },
+  {
+    "lemma": "oreja",
+    "pos": "noun",
+    "url": "/media/images/es/3971050.webp",
+    "pageUrl": "https://pixabay.com/photos/ear-mouth-nose-face-head-voices-3971050/",
+    "author": "ThomasWolter",
+    "authorUrl": "https://pixabay.com/users/92511/",
+    "notWith": []
+  },
+  {
+    "lemma": "nariz",
+    "pos": "noun",
+    "url": "/media/images/es/454564.webp",
+    "pageUrl": "https://pixabay.com/photos/girl-woman-female-smile-happy-eye-454564/",
+    "author": "339731",
+    "authorUrl": "https://pixabay.com/users/339731/",
+    "notWith": ["ojo", "boca", "feliz", "mujer"]
+  },
+  {
+    "lemma": "boca",
+    "pos": "noun",
+    "url": "/media/images/es/1690875.webp",
+    "pageUrl": "https://pixabay.com/photos/lips-red-woman-girl-makeup-1690875/",
+    "author": "Bessi",
+    "authorUrl": "https://pixabay.com/users/909086/",
+    "notWith": ["diente"]
+  },
+  {
+    "lemma": "mano",
+    "pos": "noun",
+    "url": "/media/images/es/10476543.webp",
+    "pageUrl": "https://pixabay.com/photos/reaching-hand-hope-gesture-10476543/",
+    "author": "Picsbix",
+    "authorUrl": "https://pixabay.com/users/49284130/",
+    "notWith": []
+  },
+  {
+    "lemma": "pierna",
+    "pos": "noun",
+    "url": "/media/images/es/2343558.webp",
+    "pageUrl": "https://pixabay.com/photos/jogging-run-sport-jog-sporty-race-2343558/",
+    "author": "kinkate",
+    "authorUrl": "https://pixabay.com/users/4384506/",
+    "notWith": ["correr", "caminar"]
+  },
+  {
+    "lemma": "enfermo",
+    "pos": "adj",
+    "url": "/media/images/es/4923113.webp",
+    "pageUrl": "https://pixabay.com/photos/sniff-flu-cold-handkerchief-4923113/",
+    "author": "renateko",
+    "authorUrl": "https://pixabay.com/users/15186262/",
+    "notWith": ["mujer", "cansado", "fiebre"]
+  },
+  {
+    "lemma": "fiebre",
+    "pos": "noun",
+    "url": "/media/images/es/3656065.webp",
+    "pageUrl": "https://pixabay.com/photos/thermometer-fever-number-hand-3656065/",
+    "author": "guvo59",
+    "authorUrl": "https://pixabay.com/users/9285194/",
+    "notWith": ["pastilla", "mano"]
+  },
+  {
+    "lemma": "estómago",
+    "pos": "noun",
+    "url": "/media/images/es/5308379.webp",
+    "pageUrl": "https://pixabay.com/photos/ibs-probiotic-gut-stomach-colon-5308379/",
+    "author": "Alicia_Harper",
+    "authorUrl": "https://pixabay.com/users/16897639/",
+    "notWith": ["mano", "mujer"]
+  },
+  {
+    "lemma": "diente",
+    "pos": "noun",
+    "url": "/media/images/es/1743981.webp",
+    "pageUrl": "https://pixabay.com/photos/teeth-child-smile-child-dental-1743981/",
+    "author": "woodypino",
+    "authorUrl": "https://pixabay.com/users/3423923/",
+    "notWith": []
+  },
+  {
+    "lemma": "pastilla",
+    "pos": "noun",
+    "url": "/media/images/es/8287535.webp",
+    "pageUrl": "https://pixabay.com/photos/medicine-pills-medication-bottle-8287535/",
+    "author": "kravaivan11",
+    "authorUrl": "https://pixabay.com/users/25149883/",
+    "notWith": []
+  },
+  {
+    "lemma": "caminar",
+    "pos": "verb",
+    "url": "/media/images/es/455338.webp",
+    "pageUrl": "https://pixabay.com/photos/mountaineering-man-trail-path-455338/",
+    "author": "Hermann",
+    "authorUrl": "https://pixabay.com/users/130146/",
+    "notWith": ["hombre", "turista", "montaña"]
+  },
+  {
+    "lemma": "verdura",
+    "pos": "noun",
+    "url": "/media/images/es/1584999.webp",
+    "pageUrl": "https://pixabay.com/photos/vegetables-water-droplets-fresh-1584999/",
+    "author": "JerzyGórecki",
+    "authorUrl": "https://pixabay.com/users/2233926/",
+    "notWith": []
+  },
+  {
+    "lemma": "azúcar",
+    "pos": "noun",
+    "url": "/media/images/es/548647.webp",
+    "pageUrl": "https://pixabay.com/photos/lump-sugar-sugar-cubes-sweet-food-548647/",
+    "author": "Humusak",
+    "authorUrl": "https://pixabay.com/users/137455/",
+    "notWith": []
+  },
+  {
+    "lemma": "corazón",
+    "pos": "noun",
+    "url": "/media/images/es/3085515.webp",
+    "pageUrl": "https://pixabay.com/photos/heart-valentines-day-background-red-3085515/",
+    "author": "congerdesign",
+    "authorUrl": "https://pixabay.com/users/509903/",
+    "notWith": []
+  },
+  {
+    "lemma": "vaso",
+    "pos": "noun",
+    "url": "/media/images/es/1230651.webp",
+    "pageUrl": "https://pixabay.com/photos/cup-mug-water-glass-1230651/",
+    "author": "patrykdzido",
+    "authorUrl": "https://pixabay.com/users/217504/",
+    "notWith": ["agua", "beber", "copa"]
+  },
+  {
+    "lemma": "tren",
+    "pos": "noun",
+    "url": "/media/images/es/797072.webp",
+    "pageUrl": "https://pixabay.com/photos/train-railroad-transport-rails-797072/",
+    "author": "Didgeman",
+    "authorUrl": "https://pixabay.com/users/153208/",
+    "notWith": ["estación"]
+  },
+  {
+    "lemma": "autobús",
+    "pos": "noun",
+    "url": "/media/images/es/435584.webp",
+    "pageUrl": "https://pixabay.com/photos/collective-bus-urban-city-435584/",
+    "author": "Mampu",
+    "authorUrl": "https://pixabay.com/users/404380/",
+    "notWith": ["parada", "coche"]
+  },
+  {
+    "lemma": "coche",
+    "pos": "noun",
+    "url": "/media/images/es/5190050.webp",
+    "pageUrl": "https://pixabay.com/photos/opel-gt-antique-car-youngtimer-5190050/",
+    "author": "Rohwedder",
+    "authorUrl": "https://pixabay.com/users/3191782/",
+    "notWith": []
+  },
+  {
+    "lemma": "avión",
+    "pos": "noun",
+    "url": "/media/images/es/8607152.webp",
+    "pageUrl": "https://pixabay.com/photos/airbus-plane-departure-lufthansa-8607152/",
+    "author": "rolandmey",
+    "authorUrl": "https://pixabay.com/users/3495227/",
+    "notWith": []
+  },
+  {
+    "lemma": "barco",
+    "pos": "noun",
+    "url": "/media/images/es/1578528.webp",
+    "pageUrl": "https://pixabay.com/photos/cruise-ship-ocean-cruise-ship-1578528/",
+    "author": "susannp4",
+    "authorUrl": "https://pixabay.com/users/1777190/",
+    "notWith": []
+  },
+  {
+    "lemma": "estación",
+    "pos": "noun",
+    "url": "/media/images/es/5477042.webp",
+    "pageUrl": "https://pixabay.com/photos/woman-platform-waiting-train-5477042/",
+    "author": "Fang_Y_M",
+    "authorUrl": "https://pixabay.com/users/16190112/",
+    "notWith": ["tren"]
+  },
+  {
+    "lemma": "parada",
+    "pos": "noun",
+    "url": "/media/images/es/72171.webp",
+    "pageUrl": "https://pixabay.com/photos/bus-stop-waiting-bus-72171/",
+    "author": "PublicDomainPictures",
+    "authorUrl": "https://pixabay.com/users/14/",
+    "notWith": ["mujer"]
+  },
+  {
+    "lemma": "pasaporte",
+    "pos": "noun",
+    "url": "/media/images/es/2642170.webp",
+    "pageUrl": "https://pixabay.com/photos/passport-flag-travel-visa-2642170/",
+    "author": "cytis",
+    "authorUrl": "https://pixabay.com/users/1661754/",
+    "notWith": ["mapa"]
+  },
+  {
+    "lemma": "maleta",
+    "pos": "noun",
+    "url": "/media/images/es/1149289.webp",
+    "pageUrl": "https://pixabay.com/photos/luggage-travel-sunlight-vacations-1149289/",
+    "author": "stux",
+    "authorUrl": "https://pixabay.com/users/12364/",
+    "notWith": ["turista"]
+  },
+  {
+    "lemma": "llave",
+    "pos": "noun",
+    "url": "/media/images/es/2148476.webp",
+    "pageUrl": "https://pixabay.com/photos/key-keychain-door-key-house-keys-2148476/",
+    "author": "Ralphs_Fotos",
+    "authorUrl": "https://pixabay.com/users/1767157/",
+    "notWith": []
+  },
+  {
+    "lemma": "baño",
+    "pos": "noun",
+    "url": "/media/images/es/6799917.webp",
+    "pageUrl": "https://pixabay.com/photos/interior-design-bathroom-home-house-6799917/",
+    "author": "GetLostMIke",
+    "authorUrl": "https://pixabay.com/users/19690818/",
+    "notWith": ["habitación", "ducha"]
+  },
+  {
+    "lemma": "toalla",
+    "pos": "noun",
+    "url": "/media/images/es/8688401.webp",
+    "pageUrl": "https://pixabay.com/photos/towel-fold-laundry-households-pile-8688401/",
+    "author": "FotoRieth",
+    "authorUrl": "https://pixabay.com/users/837884/",
+    "notWith": ["baño"]
+  },
+  {
+    "lemma": "ducha",
+    "pos": "noun",
+    "url": "/media/images/es/2192.webp",
+    "pageUrl": "https://pixabay.com/photos/bath-bathroom-bright-chrome-clean-2192/",
+    "author": "PublicDomainPictures",
+    "authorUrl": "https://pixabay.com/users/14/",
+    "notWith": []
+  },
+  {
+    "lemma": "ascensor",
+    "pos": "noun",
+    "url": "/media/images/es/939515.webp",
+    "pageUrl": "https://pixabay.com/photos/elevator-nice-view-building-door-939515/",
+    "author": "nakataza02",
+    "authorUrl": "https://pixabay.com/users/1406119/",
+    "notWith": []
+  },
+  {
+    "lemma": "playa",
+    "pos": "noun",
+    "url": "/media/images/es/6292382.webp",
+    "pageUrl": "https://pixabay.com/photos/beach-sea-footprints-sand-6292382/",
+    "author": "Kanenori",
+    "authorUrl": "https://pixabay.com/users/4749850/",
+    "notWith": ["cielo"]
+  },
+  {
+    "lemma": "turista",
+    "pos": "noun",
+    "url": "/media/images/es/3222039.webp",
+    "pageUrl": "https://pixabay.com/photos/woman-tourist-tourism-backpack-bag-3222039/",
+    "author": "Engin_Akyurt",
+    "authorUrl": "https://pixabay.com/users/3656355/",
+    "notWith": [
+      "mujer",
+      "madre",
+      "amigo",
+      "feliz",
+      "estudiante",
+      "niña",
+      "puente",
+      "parque",
+      "caminar"
+    ]
+  },
+  {
+    "lemma": "postal",
+    "pos": "noun",
+    "url": "/media/images/es/2851906.webp",
+    "pageUrl": "https://pixabay.com/photos/postcard-collage-travel-tourism-2851906/",
+    "author": "AnonymousTraveller",
+    "authorUrl": "https://pixabay.com/users/6190396/",
+    "notWith": ["ciudad"]
+  },
+  {
+    "lemma": "tarta",
+    "pos": "noun",
+    "url": "/media/images/es/8233676.webp",
+    "pageUrl": "https://pixabay.com/photos/cake-berries-dessert-sweet-8233676/",
+    "author": "PixelPerfectMom",
+    "authorUrl": "https://pixabay.com/users/39067011/",
+    "notWith": ["fruta"]
+  },
+  {
+    "lemma": "vino",
+    "pos": "noun",
+    "url": "/media/images/es/3077869.webp",
+    "pageUrl": "https://pixabay.com/photos/glass-wine-drops-red-wine-drink-3077869/",
+    "author": "Sponchia",
+    "authorUrl": "https://pixabay.com/users/443272/",
+    "notWith": ["copa", "beber", "vaso", "celebrar"]
+  },
+  {
+    "lemma": "cerveza",
+    "pos": "noun",
+    "url": "/media/images/es/2439237.webp",
+    "pageUrl": "https://pixabay.com/photos/beer-mug-refreshment-beer-mug-2439237/",
+    "author": "Alexas_Fotos",
+    "authorUrl": "https://pixabay.com/users/686414/",
+    "notWith": ["beber", "vaso"]
+  },
+  {
+    "lemma": "copa",
+    "pos": "noun",
+    "url": "/media/images/es/262382.webp",
+    "pageUrl": "https://pixabay.com/photos/glasses-wine-glasses-meal-262382/",
+    "author": "PixelAnarchy",
+    "authorUrl": "https://pixabay.com/users/555/",
+    "notWith": ["celebrar"]
+  },
+  {
+    "lemma": "celebrar",
+    "pos": "verb",
+    "url": "/media/images/es/6002736.webp",
+    "pageUrl": "https://pixabay.com/photos/wine-toast-friends-glasses-cheers-6002736/",
+    "author": "robyrad",
+    "authorUrl": "https://pixabay.com/users/13512338/",
+    "notWith": ["beber", "amigo"]
   }
 ]

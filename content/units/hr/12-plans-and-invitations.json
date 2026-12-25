@@ -1,0 +1,282 @@
+{
+  "slug": "plans-and-invitations",
+  "position": 12,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Plans and invitations",
+    "pl": "Plany i zaproszenia"
+  },
+  "grammarNote": {
+    "en": "## The future\n\nUse the short words **ću, ćeš, će** and the dictionary form of the verb:\n\n| ja | ti | on, ona | mi |\n|---|---|---|---|\n| ću | ćeš | će | ćemo |\n\n*Sutra **ću raditi*** (I will work tomorrow). **Ću** always comes second in the sentence.\n\nWhen the verb comes first, it loses its last -i: *Radit ću sutra*, *Donijet ću tortu* (I will bring a cake).\n\n## Waiting for someone\n\nThere is no word for *for*: *Čekam te* (I am waiting for you).",
+    "pl": "## Będę robić\n\nPrzyszłość to krótkie **ću, ćeš, će** i czasownik ze słownika:\n\n| ja | ti | on, ona | mi |\n|---|---|---|---|\n| ću | ćeš | će | ćemo |\n\n*Sutra **ću raditi*** (Jutro będę pracować). Słówko **ću** stoi na drugim miejscu w zdaniu.\n\nGdy czasownik jest pierwszy, traci końcowe -i: *Radit ću sutra*, *Donijet ću tortu*.\n\n## Czekam na ciebie\n\nPo chorwacku bez „na”: *Čekam te*.\n\n## Uwaga na słowa, które mylą\n\n- **mjesto** to miejsce, a miasto to **grad**"
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "What are we going to do?",
+        "pl": "Co będziemy robić?"
+      },
+      "words": [
+        {
+          "lemma": "plan",
+          "pos": "noun",
+          "translation": {
+            "en": "plan",
+            "pl": "plan"
+          }
+        },
+        {
+          "lemma": "tjedan",
+          "pos": "noun",
+          "translation": {
+            "en": "week",
+            "pl": "tydzień"
+          }
+        },
+        {
+          "lemma": "vikend",
+          "pos": "noun",
+          "translation": {
+            "en": "weekend",
+            "pl": "weekend"
+          }
+        },
+        {
+          "lemma": "sljedeći",
+          "pos": "adj",
+          "translation": {
+            "en": "next",
+            "pl": "następny"
+          }
+        },
+        {
+          "lemma": "doći",
+          "pos": "verb",
+          "translation": {
+            "en": "to come",
+            "pl": "przyjść"
+          }
+        },
+        {
+          "lemma": "htjeti",
+          "pos": "verb",
+          "translation": {
+            "en": "to want",
+            "pl": "chcieć"
+          },
+          "tip": {
+            "pl": "Krótkie formy tworzą przyszłość: ja ću, ti ćeš."
+          }
+        },
+        {
+          "lemma": "poslije",
+          "pos": "adv",
+          "translation": {
+            "en": "afterwards",
+            "pl": "potem"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Come with us!",
+        "pl": "Chodź z nami!"
+      },
+      "words": [
+        {
+          "lemma": "zajedno",
+          "pos": "adv",
+          "translation": {
+            "en": "together",
+            "pl": "razem"
+          }
+        },
+        {
+          "lemma": "rado",
+          "pos": "adv",
+          "translation": {
+            "en": "gladly",
+            "pl": "chętnie"
+          }
+        },
+        {
+          "lemma": "naravno",
+          "pos": "adv",
+          "translation": {
+            "en": "of course",
+            "pl": "oczywiście"
+          }
+        },
+        {
+          "lemma": "možda",
+          "pos": "adv",
+          "translation": {
+            "en": "maybe",
+            "pl": "może"
+          }
+        },
+        {
+          "lemma": "nažalost",
+          "pos": "adv",
+          "translation": {
+            "en": "unfortunately",
+            "pl": "niestety"
+          }
+        },
+        {
+          "lemma": "poziv",
+          "pos": "noun",
+          "translation": {
+            "en": "invitation, call",
+            "pl": "zaproszenie, wezwanie"
+          }
+        },
+        {
+          "lemma": "ideja",
+          "pos": "noun",
+          "translation": {
+            "en": "idea",
+            "pl": "pomysł"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Meeting up",
+        "pl": "Umawiamy się"
+      },
+      "words": [
+        {
+          "lemma": "čekati",
+          "pos": "verb",
+          "translation": {
+            "en": "to wait",
+            "pl": "czekać"
+          }
+        },
+        {
+          "lemma": "vidjeti",
+          "pos": "verb",
+          "translation": {
+            "en": "to see",
+            "pl": "widzieć"
+          }
+        },
+        {
+          "lemma": "kasnije",
+          "pos": "adv",
+          "translation": {
+            "en": "later",
+            "pl": "później"
+          }
+        },
+        {
+          "lemma": "uskoro",
+          "pos": "adv",
+          "translation": {
+            "en": "soon",
+            "pl": "wkrótce"
+          }
+        },
+        {
+          "lemma": "minuta",
+          "pos": "noun",
+          "translation": {
+            "en": "minute",
+            "pl": "minuta"
+          }
+        },
+        {
+          "lemma": "gotov",
+          "pos": "adj",
+          "translation": {
+            "en": "ready",
+            "pl": "gotowy"
+          }
+        },
+        {
+          "lemma": "mjesto",
+          "pos": "noun",
+          "translation": {
+            "en": "place",
+            "pl": "miejsce"
+          },
+          "tip": {
+            "pl": "Nie miasto! Miasto to grad."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Celebrating",
+        "pl": "Świętujemy"
+      },
+      "words": [
+        {
+          "lemma": "torta",
+          "pos": "noun",
+          "translation": {
+            "en": "cake",
+            "pl": "tort"
+          },
+          "image": true
+        },
+        {
+          "lemma": "vino",
+          "pos": "noun",
+          "translation": {
+            "en": "wine",
+            "pl": "wino"
+          },
+          "image": true
+        },
+        {
+          "lemma": "pivo",
+          "pos": "noun",
+          "translation": {
+            "en": "beer",
+            "pl": "piwo"
+          },
+          "image": true
+        },
+        {
+          "lemma": "čaša",
+          "pos": "noun",
+          "translation": {
+            "en": "glass",
+            "pl": "szklanka, kieliszek"
+          },
+          "image": true
+        },
+        {
+          "lemma": "slaviti",
+          "pos": "verb",
+          "translation": {
+            "en": "to celebrate",
+            "pl": "świętować"
+          },
+          "image": true
+        },
+        {
+          "lemma": "donijeti",
+          "pos": "verb",
+          "translation": {
+            "en": "to bring",
+            "pl": "przynieść"
+          }
+        },
+        {
+          "lemma": "susjed",
+          "pos": "noun",
+          "translation": {
+            "en": "neighbour",
+            "pl": "sąsiad"
+          }
+        }
+      ]
+    }
+  ]
+}

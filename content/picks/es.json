@@ -12,7 +12,12 @@
     "pl": "Do widzenia i dziękuję.",
     "accept": ["Hasta luego y gracias."]
   },
-  { "id": "1604984", "unit": "meeting-people", "lesson": 1, "pl": "Tak i nie." },
+  {
+    "id": "1604984",
+    "unit": "meeting-people",
+    "lesson": 1,
+    "pl": "Tak i nie."
+  },
   {
     "id": "1594263",
     "unit": "meeting-people",
@@ -39,7 +44,12 @@
     ],
     "acceptEn": ["Soy una estudiante. ¿Y tú?", "Yo soy una estudiante. ¿Y tú?"]
   },
-  { "id": "537805", "unit": "meeting-people", "lesson": 2, "pl": "„Kto to?” „To ja.”" },
+  {
+    "id": "537805",
+    "unit": "meeting-people",
+    "lesson": 2,
+    "pl": "„Kto to?” „To ja.”"
+  },
   {
     "id": "9285957",
     "unit": "meeting-people",
@@ -118,7 +128,12 @@
     "pl": "Jesteśmy ludźmi.",
     "accept": ["Nosotros somos personas.", "Somos gente."]
   },
-  { "id": "6600062", "unit": "meeting-people", "lesson": 3, "pl": "To ona." },
+  {
+    "id": "6600062",
+    "unit": "meeting-people",
+    "lesson": 3,
+    "pl": "To ona."
+  },
   {
     "id": "535237",
     "unit": "meeting-people",
@@ -162,7 +177,12 @@
     "pl": "Ona jest bardzo szczęśliwa.",
     "accept": ["Es muy feliz.", "Ella está muy feliz.", "Está muy feliz."]
   },
-  { "id": "1322722", "unit": "meeting-people", "lesson": 4, "pl": "Nie jest źle." },
+  {
+    "id": "1322722",
+    "unit": "meeting-people",
+    "lesson": 4,
+    "pl": "Nie jest źle."
+  },
   {
     "id": "2709175",
     "unit": "food-and-drink",
@@ -263,7 +283,12 @@
       "Sí, un jugo de naranja, por favor."
     ]
   },
-  { "id": "4439009", "unit": "food-and-drink", "lesson": 2, "pl": "To są jajka." },
+  {
+    "id": "4439009",
+    "unit": "food-and-drink",
+    "lesson": 2,
+    "pl": "To są jajka."
+  },
   {
     "id": "2888184",
     "unit": "food-and-drink",
@@ -324,7 +349,12 @@
     "pl": "Poproszę rachunek.",
     "enId": "462578"
   },
-  { "id": "9017922", "unit": "food-and-drink", "lesson": 4, "pl": "Kawa jest gorąca." },
+  {
+    "id": "9017922",
+    "unit": "food-and-drink",
+    "lesson": 4,
+    "pl": "Kawa jest gorąca."
+  },
   {
     "id": "1901467",
     "unit": "food-and-drink",
@@ -571,5 +601,1897 @@
     "lesson": 4,
     "pl": "Pies jest w domu.",
     "accept": ["El perro está en casa."]
+  },
+  {
+    "id": "es-4-1-1",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "text": "¿Qué hora es?",
+    "pl": "Która jest godzina?",
+    "en": "What time is it?"
+  },
+  {
+    "id": "es-4-1-2",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "text": "Son las seis.",
+    "pl": "Jest szósta.",
+    "en": "It is six o'clock."
+  },
+  {
+    "id": "es-4-1-3",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "text": "Ahora son las siete.",
+    "pl": "Teraz jest siódma.",
+    "en": "It is seven o'clock now.",
+    "accept": ["Son las siete ahora."]
+  },
+  {
+    "id": "es-4-1-4",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "text": "El desayuno es a las ocho.",
+    "pl": "Śniadanie jest o ósmej.",
+    "en": "Breakfast is at eight o'clock."
+  },
+  {
+    "id": "es-4-1-5",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "text": "La cena es a las nueve.",
+    "pl": "Kolacja jest o dziewiątej.",
+    "en": "Dinner is at nine o'clock."
+  },
+  {
+    "id": "es-4-1-6",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "text": "Tengo diez manzanas.",
+    "pl": "Mam dziesięć jabłek.",
+    "en": "I have ten apples."
+  },
+  {
+    "id": "es-4-2-1",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "text": "Hoy es un buen día.",
+    "pl": "Dzisiaj jest dobry dzień.",
+    "en": "Today is a good day."
+  },
+  {
+    "id": "es-4-2-2",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "text": "Siempre bebo café.",
+    "pl": "Zawsze piję kawę.",
+    "en": "I always drink coffee.",
+    "accept": ["Yo siempre bebo café.", "Siempre tomo café."]
+  },
+  {
+    "id": "es-4-2-3",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "text": "Son las seis de la mañana.",
+    "pl": "Jest szósta rano.",
+    "en": "It is six in the morning."
+  },
+  {
+    "id": "es-4-2-4",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "text": "Es temprano y no tengo hambre.",
+    "pl": "Jest wcześnie i nie jestem głodny.",
+    "en": "It is early and I am not hungry."
+  },
+  {
+    "id": "es-4-2-5",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "text": "Hoy no bebo café por la tarde.",
+    "pl": "Dzisiaj nie piję kawy po południu.",
+    "en": "Today I am not drinking coffee in the afternoon."
+  },
+  {
+    "id": "es-4-2-6",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "text": "El gato come por la noche.",
+    "pl": "Kot je w nocy.",
+    "en": "The cat eats at night."
+  },
+  {
+    "id": "es-4-3-1",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "text": "Hoy es lunes.",
+    "pl": "Dzisiaj jest poniedziałek.",
+    "en": "Today is Monday."
+  },
+  {
+    "id": "es-4-3-2",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "text": "¿Hoy es martes?",
+    "pl": "Czy dzisiaj jest wtorek?",
+    "en": "Is it Tuesday today?",
+    "accept": ["¿Es martes hoy?"]
+  },
+  {
+    "id": "es-4-3-3",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "text": "No es miércoles, es jueves.",
+    "pl": "Nie jest środa, jest czwartek.",
+    "en": "It is not Wednesday, it is Thursday."
+  },
+  {
+    "id": "es-4-3-4",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "text": "El viernes como pescado.",
+    "pl": "W piątek jem rybę.",
+    "en": "On Friday I eat fish."
+  },
+  {
+    "id": "es-4-3-5",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "text": "El sábado estoy en casa.",
+    "pl": "W sobotę jestem w domu.",
+    "en": "On Saturday I am at home."
+  },
+  {
+    "id": "es-4-3-6",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "text": "Los domingos comemos en un restaurante.",
+    "pl": "W niedziele jemy w restauracji.",
+    "en": "On Sundays we eat at a restaurant."
+  },
+  {
+    "id": "es-4-4-1",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "text": "Voy a la escuela.",
+    "pl": "Idę do szkoły.",
+    "en": "I am going to school."
+  },
+  {
+    "id": "es-4-4-2",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "text": "Mi padre va al trabajo.",
+    "pl": "Mój tata idzie do pracy.",
+    "en": "My father is going to work."
+  },
+  {
+    "id": "es-4-4-3",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "text": "¿Trabajas esta semana?",
+    "pl": "Czy pracujesz w tym tygodniu?",
+    "en": "Are you working this week?"
+  },
+  {
+    "id": "es-4-4-4",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "text": "Hoy no trabajo.",
+    "pl": "Dzisiaj nie pracuję.",
+    "en": "I am not working today.",
+    "accept": ["No trabajo hoy."]
+  },
+  {
+    "id": "es-4-4-5",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "text": "La niña lee en la cama.",
+    "pl": "Dziewczynka czyta w łóżku.",
+    "en": "The girl is reading in bed."
+  },
+  {
+    "id": "es-4-4-6",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "text": "El gato siempre duerme.",
+    "pl": "Kot zawsze śpi.",
+    "en": "The cat is always sleeping."
+  },
+  {
+    "id": "es-5-1-1",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "text": "Madrid es una ciudad grande.",
+    "pl": "Madryt to duże miasto.",
+    "en": "Madrid is a big city."
+  },
+  {
+    "id": "es-5-1-2",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "text": "Mi calle es pequeña.",
+    "pl": "Moja ulica jest mała.",
+    "en": "My street is small."
+  },
+  {
+    "id": "es-5-1-3",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "text": "La farmacia está en la plaza.",
+    "pl": "Apteka jest na placu.",
+    "en": "The pharmacy is on the square."
+  },
+  {
+    "id": "es-5-1-4",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "text": "¿Dónde está el puente?",
+    "pl": "Gdzie jest most?",
+    "en": "Where is the bridge?"
+  },
+  {
+    "id": "es-5-1-5",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "text": "Voy a la tienda.",
+    "pl": "Idę do sklepu.",
+    "en": "I am going to the shop.",
+    "accept": ["Yo voy a la tienda."]
+  },
+  {
+    "id": "es-5-1-6",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "text": "La iglesia es muy grande.",
+    "pl": "Kościół jest bardzo duży.",
+    "en": "The church is very big."
+  },
+  {
+    "id": "es-5-2-1",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "text": "El centro está cerca.",
+    "pl": "Centrum jest blisko.",
+    "en": "The centre is near."
+  },
+  {
+    "id": "es-5-2-2",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "text": "¿Está lejos?",
+    "pl": "Czy to daleko?",
+    "en": "Is it far?"
+  },
+  {
+    "id": "es-5-2-3",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "text": "El perro está delante de la casa.",
+    "pl": "Pies jest przed domem.",
+    "en": "The dog is in front of the house."
+  },
+  {
+    "id": "es-5-2-4",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "text": "La tienda está al lado de la iglesia.",
+    "pl": "Sklep jest obok kościoła.",
+    "en": "The shop is next to the church."
+  },
+  {
+    "id": "es-5-2-5",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "text": "El gato está detrás de la puerta.",
+    "pl": "Kot jest za drzwiami.",
+    "en": "The cat is behind the door."
+  },
+  {
+    "id": "es-5-2-6",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "text": "Allí está mi escuela.",
+    "pl": "Tam jest moja szkoła.",
+    "en": "My school is over there.",
+    "accept": ["Mi escuela está allí."]
+  },
+  {
+    "id": "es-5-3-1",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "text": "La farmacia está a la izquierda.",
+    "pl": "Apteka jest po lewej.",
+    "en": "The pharmacy is on the left."
+  },
+  {
+    "id": "es-5-3-2",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "text": "La plaza está a la derecha.",
+    "pl": "Plac jest po prawej.",
+    "en": "The square is on the right."
+  },
+  {
+    "id": "es-5-3-3",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "text": "Vas recto y allí está el puente.",
+    "pl": "Idziesz prosto i tam jest most.",
+    "en": "You go straight ahead and the bridge is there."
+  },
+  {
+    "id": "es-5-3-4",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "text": "Busco una farmacia.",
+    "pl": "Szukam apteki.",
+    "en": "I am looking for a pharmacy."
+  },
+  {
+    "id": "es-5-3-5",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "text": "No sé el camino.",
+    "pl": "Nie znam drogi.",
+    "en": "I do not know the way."
+  },
+  {
+    "id": "es-5-3-6",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "text": "¿Tienes un mapa?",
+    "pl": "Czy masz mapę?",
+    "en": "Do you have a map?"
+  },
+  {
+    "id": "es-5-3-7",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "text": "¿Sabes dónde está el puente?",
+    "pl": "Czy wiesz, gdzie jest most?",
+    "en": "Do you know where the bridge is?"
+  },
+  {
+    "id": "es-5-4-1",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "text": "El museo está abierto.",
+    "pl": "Muzeum jest otwarte.",
+    "en": "The museum is open."
+  },
+  {
+    "id": "es-5-4-2",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "text": "El banco está cerrado.",
+    "pl": "Bank jest zamknięty.",
+    "en": "The bank is closed."
+  },
+  {
+    "id": "es-5-4-3",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "text": "¿Está abierta la tienda?",
+    "pl": "Czy sklep jest otwarty?",
+    "en": "Is the shop open?",
+    "accept": ["¿La tienda está abierta?"]
+  },
+  {
+    "id": "es-5-4-4",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "text": "El museo está cerrado los lunes.",
+    "pl": "Muzeum jest zamknięte w poniedziałki.",
+    "en": "The museum is closed on Mondays.",
+    "accept": ["Los lunes el museo está cerrado."]
+  },
+  {
+    "id": "es-5-4-5",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "text": "Busco un hotel en el centro.",
+    "pl": "Szukam hotelu w centrum.",
+    "en": "I am looking for a hotel in the centre."
+  },
+  {
+    "id": "es-5-4-6",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "text": "El perro está en el parque.",
+    "pl": "Pies jest w parku.",
+    "en": "The dog is in the park."
+  },
+  {
+    "id": "es-6-1-1",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "text": "¿Cuánto cuesta el café?",
+    "pl": "Ile kosztuje kawa?",
+    "en": "How much does the coffee cost?"
+  },
+  {
+    "id": "es-6-1-2",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "text": "El café cuesta dos euros.",
+    "pl": "Kawa kosztuje dwa euro.",
+    "en": "The coffee costs two euros."
+  },
+  {
+    "id": "es-6-1-3",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "text": "El pescado es caro.",
+    "pl": "Ryba jest droga.",
+    "en": "The fish is expensive."
+  },
+  {
+    "id": "es-6-1-4",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "text": "El hotel es barato.",
+    "pl": "Hotel jest tani.",
+    "en": "The hotel is cheap."
+  },
+  {
+    "id": "es-6-1-5",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "text": "No tengo dinero.",
+    "pl": "Nie mam pieniędzy.",
+    "en": "I do not have money.",
+    "accept": ["Yo no tengo dinero."]
+  },
+  {
+    "id": "es-6-1-6",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "text": "Necesito un mapa.",
+    "pl": "Potrzebuję mapy.",
+    "en": "I need a map."
+  },
+  {
+    "id": "es-6-2-1",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "text": "Llevo una camiseta y un pantalón.",
+    "pl": "Noszę koszulkę i spodnie.",
+    "en": "I am wearing a T-shirt and trousers."
+  },
+  {
+    "id": "es-6-2-2",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "text": "El vestido es caro.",
+    "pl": "Sukienka jest droga.",
+    "en": "The dress is expensive."
+  },
+  {
+    "id": "es-6-2-3",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "text": "Busco unos zapatos.",
+    "pl": "Szukam butów.",
+    "en": "I am looking for some shoes.",
+    "accept": ["Busco zapatos."]
+  },
+  {
+    "id": "es-6-2-4",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "text": "Mi abrigo es grande.",
+    "pl": "Mój płaszcz jest duży.",
+    "en": "My coat is big."
+  },
+  {
+    "id": "es-6-2-5",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "text": "El niño lleva una gorra.",
+    "pl": "Chłopiec nosi czapkę.",
+    "en": "The boy is wearing a cap."
+  },
+  {
+    "id": "es-6-2-6",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "text": "¿Dónde están mis zapatos?",
+    "pl": "Gdzie są moje buty?",
+    "en": "Where are my shoes?"
+  },
+  {
+    "id": "es-6-3-1",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "text": "Mi gorra es roja.",
+    "pl": "Moja czapka jest czerwona.",
+    "en": "My cap is red."
+  },
+  {
+    "id": "es-6-3-2",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "text": "El abrigo es azul.",
+    "pl": "Płaszcz jest niebieski.",
+    "en": "The coat is blue."
+  },
+  {
+    "id": "es-6-3-3",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "text": "La manzana es verde.",
+    "pl": "Jabłko jest zielone.",
+    "en": "The apple is green."
+  },
+  {
+    "id": "es-6-3-4",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "text": "El queso es amarillo.",
+    "pl": "Ser jest żółty.",
+    "en": "The cheese is yellow."
+  },
+  {
+    "id": "es-6-3-5",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "text": "El gato es negro.",
+    "pl": "Kot jest czarny.",
+    "en": "The cat is black."
+  },
+  {
+    "id": "es-6-3-6",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "text": "Llevo una camiseta blanca.",
+    "pl": "Noszę białą koszulkę.",
+    "en": "I am wearing a white T-shirt."
+  },
+  {
+    "id": "es-6-3-7",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "text": "¿De qué color es tu casa?",
+    "pl": "Jakiego koloru jest twój dom?",
+    "en": "What colour is your house?"
+  },
+  {
+    "id": "es-6-4-1",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "text": "Compro un bolso nuevo.",
+    "pl": "Kupuję nową torebkę.",
+    "en": "I am buying a new handbag.",
+    "accept": ["Compro un nuevo bolso."]
+  },
+  {
+    "id": "es-6-4-2",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "text": "El vestido es muy bonito.",
+    "pl": "Sukienka jest bardzo ładna.",
+    "en": "The dress is very pretty."
+  },
+  {
+    "id": "es-6-4-3",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "text": "Mis zapatos son viejos.",
+    "pl": "Moje buty są stare.",
+    "en": "My shoes are old."
+  },
+  {
+    "id": "es-6-4-4",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "text": "Solo tengo cinco euros.",
+    "pl": "Mam tylko pięć euro.",
+    "en": "I only have five euros.",
+    "accept": ["Tengo solo cinco euros."]
+  },
+  {
+    "id": "es-6-4-5",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "text": "Es mi talla.",
+    "pl": "To mój rozmiar.",
+    "en": "It is my size."
+  },
+  {
+    "id": "es-6-4-6",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "text": "El sábado compro zapatos.",
+    "pl": "W sobotę kupuję buty.",
+    "en": "On Saturday I am buying shoes."
+  },
+  {
+    "id": "es-7-1-1",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "text": "Aprendo un idioma nuevo.",
+    "pl": "Uczę się nowego języka.",
+    "en": "I am learning a new language.",
+    "accept": ["Aprendo un nuevo idioma."]
+  },
+  {
+    "id": "es-7-1-2",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "text": "¿Entiendes?",
+    "pl": "Czy rozumiesz?",
+    "en": "Do you understand?"
+  },
+  {
+    "id": "es-7-1-3",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "text": "No entiendo.",
+    "pl": "Nie rozumiem.",
+    "en": "I do not understand.",
+    "accept": ["Yo no entiendo."]
+  },
+  {
+    "id": "es-7-1-4",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "text": "El libro está en la mesa.",
+    "pl": "Książka jest na stole.",
+    "en": "The book is on the table."
+  },
+  {
+    "id": "es-7-1-5",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "text": "Mi profesor es bueno.",
+    "pl": "Mój nauczyciel jest dobry.",
+    "en": "My teacher is good."
+  },
+  {
+    "id": "es-7-1-6",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "text": "¿Tienes un bolígrafo?",
+    "pl": "Czy masz długopis?",
+    "en": "Do you have a pen?"
+  },
+  {
+    "id": "es-7-1-7",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "text": "El cuaderno es azul.",
+    "pl": "Zeszyt jest niebieski.",
+    "en": "The notebook is blue."
+  },
+  {
+    "id": "es-7-2-1",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "text": "Mi hermano es cocinero.",
+    "pl": "Mój brat jest kucharzem.",
+    "en": "My brother is a cook."
+  },
+  {
+    "id": "es-7-2-2",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "text": "El camarero trabaja en un restaurante.",
+    "pl": "Kelner pracuje w restauracji.",
+    "en": "The waiter works in a restaurant."
+  },
+  {
+    "id": "es-7-2-3",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "text": "El médico trabaja en el hospital.",
+    "pl": "Lekarz pracuje w szpitalu.",
+    "en": "The doctor works in the hospital."
+  },
+  {
+    "id": "es-7-2-4",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "text": "El vendedor está en la tienda.",
+    "pl": "Sprzedawca jest w sklepie.",
+    "en": "The shop assistant is in the shop."
+  },
+  {
+    "id": "es-7-2-5",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "text": "Trabajo en una oficina.",
+    "pl": "Pracuję w biurze.",
+    "en": "I work in an office.",
+    "accept": ["Yo trabajo en una oficina."]
+  },
+  {
+    "id": "es-7-2-6",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "text": "No soy conductor.",
+    "pl": "Nie jestem kierowcą.",
+    "en": "I am not a driver.",
+    "accept": ["Yo no soy conductor."]
+  },
+  {
+    "id": "es-7-2-7",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "text": "La empresa es muy grande.",
+    "pl": "Firma jest bardzo duża.",
+    "en": "The company is very big."
+  },
+  {
+    "id": "es-7-3-1",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "text": "Habla despacio, por favor.",
+    "pl": "Mów powoli, proszę.",
+    "en": "Speak slowly, please.",
+    "accept": ["Hable despacio, por favor.", "Por favor, habla despacio."]
+  },
+  {
+    "id": "es-7-3-2",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "text": "Tengo una pregunta.",
+    "pl": "Mam pytanie.",
+    "en": "I have a question.",
+    "accept": ["Yo tengo una pregunta."]
+  },
+  {
+    "id": "es-7-3-3",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "text": "No sé la respuesta.",
+    "pl": "Nie znam odpowiedzi.",
+    "en": "I do not know the answer."
+  },
+  {
+    "id": "es-7-3-4",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "text": "¿Cómo se escribe la palabra?",
+    "pl": "Jak się pisze to słowo?",
+    "en": "How do you write the word?",
+    "accept": ["¿Cómo se escribe esta palabra?"]
+  },
+  {
+    "id": "es-7-3-5",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "text": "El profesor habla y el estudiante escucha.",
+    "pl": "Nauczyciel mówi, a student słucha.",
+    "en": "The teacher is speaking and the student is listening."
+  },
+  {
+    "id": "es-7-3-6",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "text": "Escribo en el cuaderno.",
+    "pl": "Piszę w zeszycie.",
+    "en": "I am writing in the notebook."
+  },
+  {
+    "id": "es-7-4-1",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "text": "Mi ordenador es viejo.",
+    "pl": "Mój komputer jest stary.",
+    "en": "My computer is old."
+  },
+  {
+    "id": "es-7-4-2",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "text": "¿Dónde está mi teléfono?",
+    "pl": "Gdzie jest mój telefon?",
+    "en": "Where is my phone?"
+  },
+  {
+    "id": "es-7-4-3",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "text": "La reunión es a las diez.",
+    "pl": "Spotkanie jest o dziesiątej.",
+    "en": "The meeting is at ten o'clock."
+  },
+  {
+    "id": "es-7-4-4",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "text": "Escribo un mensaje.",
+    "pl": "Piszę wiadomość.",
+    "en": "I am writing a message."
+  },
+  {
+    "id": "es-7-4-5",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "text": "¿Sabes mi número?",
+    "pl": "Czy znasz mój numer?",
+    "en": "Do you know my number?"
+  },
+  {
+    "id": "es-7-4-6",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "text": "Necesito ayuda.",
+    "pl": "Potrzebuję pomocy.",
+    "en": "I need help."
+  },
+  {
+    "id": "es-7-4-7",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "text": "No tengo la dirección.",
+    "pl": "Nie mam adresu.",
+    "en": "I do not have the address."
+  },
+  {
+    "id": "es-8-1-1",
+    "unit": "free-time",
+    "lesson": 1,
+    "text": "Escucho música.",
+    "pl": "Słucham muzyki.",
+    "en": "I am listening to music.",
+    "accept": ["Yo escucho música."]
+  },
+  {
+    "id": "es-8-1-2",
+    "unit": "free-time",
+    "lesson": 1,
+    "text": "Vemos una buena película.",
+    "pl": "Oglądamy dobry film.",
+    "en": "We are watching a good film.",
+    "accept": ["Vemos una película buena."]
+  },
+  {
+    "id": "es-8-1-3",
+    "unit": "free-time",
+    "lesson": 1,
+    "text": "La canción es bonita.",
+    "pl": "Piosenka jest ładna.",
+    "en": "The song is pretty."
+  },
+  {
+    "id": "es-8-1-4",
+    "unit": "free-time",
+    "lesson": 1,
+    "text": "La película es muy interesante.",
+    "pl": "Film jest bardzo ciekawy.",
+    "en": "The film is very interesting."
+  },
+  {
+    "id": "es-8-1-5",
+    "unit": "free-time",
+    "lesson": 1,
+    "text": "¿Ves la película?",
+    "pl": "Czy oglądasz ten film?",
+    "en": "Are you watching the film?"
+  },
+  {
+    "id": "es-8-1-6",
+    "unit": "free-time",
+    "lesson": 1,
+    "text": "El juego es interesante.",
+    "pl": "Gra jest ciekawa.",
+    "en": "The game is interesting."
+  },
+  {
+    "id": "es-8-2-1",
+    "unit": "free-time",
+    "lesson": 2,
+    "text": "Me gusta el fútbol.",
+    "pl": "Lubię piłkę nożną.",
+    "en": "I like football."
+  },
+  {
+    "id": "es-8-2-2",
+    "unit": "free-time",
+    "lesson": 2,
+    "text": "Jugamos al fútbol los domingos.",
+    "pl": "W niedziele gramy w piłkę nożną.",
+    "en": "We play football on Sundays.",
+    "accept": ["Los domingos jugamos al fútbol."]
+  },
+  {
+    "id": "es-8-2-3",
+    "unit": "free-time",
+    "lesson": 2,
+    "text": "Corro en el parque.",
+    "pl": "Biegam w parku.",
+    "en": "I am running in the park."
+  },
+  {
+    "id": "es-8-2-4",
+    "unit": "free-time",
+    "lesson": 2,
+    "text": "Monto en bicicleta.",
+    "pl": "Jeżdżę na rowerze.",
+    "en": "I am riding a bicycle."
+  },
+  {
+    "id": "es-8-2-5",
+    "unit": "free-time",
+    "lesson": 2,
+    "text": "¿Nadas bien?",
+    "pl": "Czy dobrze pływasz?",
+    "en": "Do you swim well?"
+  },
+  {
+    "id": "es-8-2-6",
+    "unit": "free-time",
+    "lesson": 2,
+    "text": "¿Dónde está la pelota?",
+    "pl": "Gdzie jest piłka?",
+    "en": "Where is the ball?"
+  },
+  {
+    "id": "es-8-2-7",
+    "unit": "free-time",
+    "lesson": 2,
+    "text": "¿Te gusta el deporte?",
+    "pl": "Czy lubisz sport?",
+    "en": "Do you like sport?"
+  },
+  {
+    "id": "es-8-3-1",
+    "unit": "free-time",
+    "lesson": 3,
+    "text": "Vamos al cine.",
+    "pl": "Idziemy do kina.",
+    "en": "We are going to the cinema."
+  },
+  {
+    "id": "es-8-3-2",
+    "unit": "free-time",
+    "lesson": 3,
+    "text": "La fiesta es el sábado.",
+    "pl": "Impreza jest w sobotę.",
+    "en": "The party is on Saturday."
+  },
+  {
+    "id": "es-8-3-3",
+    "unit": "free-time",
+    "lesson": 3,
+    "text": "Hoy es mi cumpleaños.",
+    "pl": "Dzisiaj są moje urodziny.",
+    "en": "Today is my birthday."
+  },
+  {
+    "id": "es-8-3-4",
+    "unit": "free-time",
+    "lesson": 3,
+    "text": "Tengo un regalo.",
+    "pl": "Mam prezent.",
+    "en": "I have a present."
+  },
+  {
+    "id": "es-8-3-5",
+    "unit": "free-time",
+    "lesson": 3,
+    "text": "Mi madre canta mucho.",
+    "pl": "Moja mama dużo śpiewa.",
+    "en": "My mother sings a lot."
+  },
+  {
+    "id": "es-8-3-6",
+    "unit": "free-time",
+    "lesson": 3,
+    "text": "Me gusta bailar.",
+    "pl": "Lubię tańczyć.",
+    "en": "I like dancing."
+  },
+  {
+    "id": "es-8-4-1",
+    "unit": "free-time",
+    "lesson": 4,
+    "text": "Me gusta cocinar.",
+    "pl": "Lubię gotować.",
+    "en": "I like cooking."
+  },
+  {
+    "id": "es-8-4-2",
+    "unit": "free-time",
+    "lesson": 4,
+    "text": "La niña dibuja un perro.",
+    "pl": "Dziewczynka rysuje psa.",
+    "en": "The girl is drawing a dog."
+  },
+  {
+    "id": "es-8-4-3",
+    "unit": "free-time",
+    "lesson": 4,
+    "text": "La foto es muy bonita.",
+    "pl": "Zdjęcie jest bardzo ładne.",
+    "en": "The photo is very pretty."
+  },
+  {
+    "id": "es-8-4-4",
+    "unit": "free-time",
+    "lesson": 4,
+    "text": "Mi padre está en el jardín.",
+    "pl": "Mój tata jest w ogrodzie.",
+    "en": "My father is in the garden."
+  },
+  {
+    "id": "es-8-4-5",
+    "unit": "free-time",
+    "lesson": 4,
+    "text": "La flor es amarilla.",
+    "pl": "Kwiat jest żółty.",
+    "en": "The flower is yellow."
+  },
+  {
+    "id": "es-8-4-6",
+    "unit": "free-time",
+    "lesson": 4,
+    "text": "No tengo tiempo.",
+    "pl": "Nie mam czasu.",
+    "en": "I do not have time."
+  },
+  {
+    "id": "es-8-4-7",
+    "unit": "free-time",
+    "lesson": 4,
+    "text": "¿Estás libre el viernes?",
+    "pl": "Czy jesteś wolny w piątek?",
+    "en": "Are you free on Friday?"
+  },
+  {
+    "id": "es-9-1-1",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "text": "Hoy hace frío.",
+    "pl": "Dzisiaj jest zimno.",
+    "en": "It is cold today.",
+    "accept": ["Hace frío hoy."]
+  },
+  {
+    "id": "es-9-1-2",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "text": "Hace sol.",
+    "pl": "Świeci słońce.",
+    "en": "It is sunny."
+  },
+  {
+    "id": "es-9-1-3",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "text": "Hace mucho viento.",
+    "pl": "Bardzo wieje.",
+    "en": "It is very windy."
+  },
+  {
+    "id": "es-9-1-4",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "text": "No hace calor.",
+    "pl": "Nie jest gorąco.",
+    "en": "It is not hot."
+  },
+  {
+    "id": "es-9-1-5",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "text": "Me gusta la nieve.",
+    "pl": "Lubię śnieg.",
+    "en": "I like snow."
+  },
+  {
+    "id": "es-9-1-6",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "text": "¿Te gusta la lluvia?",
+    "pl": "Czy lubisz deszcz?",
+    "en": "Do you like rain?"
+  },
+  {
+    "id": "es-9-2-1",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "text": "En verano hace calor.",
+    "pl": "Latem jest gorąco.",
+    "en": "In summer it is hot."
+  },
+  {
+    "id": "es-9-2-2",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "text": "En invierno hace frío.",
+    "pl": "Zimą jest zimno.",
+    "en": "In winter it is cold."
+  },
+  {
+    "id": "es-9-2-3",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "text": "Me gusta la primavera.",
+    "pl": "Lubię wiosnę.",
+    "en": "I like spring."
+  },
+  {
+    "id": "es-9-2-4",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "text": "En otoño hace viento.",
+    "pl": "Jesienią wieje wiatr.",
+    "en": "In autumn it is windy."
+  },
+  {
+    "id": "es-9-2-5",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "text": "¿Cuándo es tu cumpleaños?",
+    "pl": "Kiedy są twoje urodziny?",
+    "en": "When is your birthday?"
+  },
+  {
+    "id": "es-9-2-6",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "text": "Este mes trabajo mucho.",
+    "pl": "W tym miesiącu dużo pracuję.",
+    "en": "This month I am working a lot."
+  },
+  {
+    "id": "es-9-2-7",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "text": "Este año aprendo un idioma.",
+    "pl": "W tym roku uczę się języka.",
+    "en": "This year I am learning a language."
+  },
+  {
+    "id": "es-9-3-1",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "text": "El mar es azul.",
+    "pl": "Morze jest niebieskie.",
+    "en": "The sea is blue."
+  },
+  {
+    "id": "es-9-3-2",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "text": "La isla es muy bonita.",
+    "pl": "Wyspa jest bardzo ładna.",
+    "en": "The island is very pretty."
+  },
+  {
+    "id": "es-9-3-3",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "text": "Nado en el mar.",
+    "pl": "Pływam w morzu.",
+    "en": "I am swimming in the sea."
+  },
+  {
+    "id": "es-9-3-4",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "text": "La montaña es grande.",
+    "pl": "Góra jest duża.",
+    "en": "The mountain is big."
+  },
+  {
+    "id": "es-9-3-5",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "text": "Vamos al lago.",
+    "pl": "Jedziemy nad jezioro.",
+    "en": "We are going to the lake."
+  },
+  {
+    "id": "es-9-3-6",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "text": "El perro corre en el bosque.",
+    "pl": "Pies biega w lesie.",
+    "en": "The dog is running in the forest."
+  },
+  {
+    "id": "es-9-3-7",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "text": "Hay un árbol en el jardín.",
+    "pl": "W ogrodzie jest drzewo.",
+    "en": "There is a tree in the garden.",
+    "accept": ["En el jardín hay un árbol."]
+  },
+  {
+    "id": "es-9-4-1",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "text": "Necesito un paraguas.",
+    "pl": "Potrzebuję parasola.",
+    "en": "I need an umbrella."
+  },
+  {
+    "id": "es-9-4-2",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "text": "El cielo es azul.",
+    "pl": "Niebo jest niebieskie.",
+    "en": "The sky is blue."
+  },
+  {
+    "id": "es-9-4-3",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "text": "Fuera hace frío.",
+    "pl": "Na dworze jest zimno.",
+    "en": "It is cold outside.",
+    "accept": ["Hace frío fuera."]
+  },
+  {
+    "id": "es-9-4-4",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "text": "El viento es fuerte.",
+    "pl": "Wiatr jest silny.",
+    "en": "The wind is strong."
+  },
+  {
+    "id": "es-9-4-5",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "text": "Como un helado.",
+    "pl": "Jem lody.",
+    "en": "I am eating an ice cream."
+  },
+  {
+    "id": "es-9-4-6",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "text": "El perro está mojado.",
+    "pl": "Pies jest mokry.",
+    "en": "The dog is wet."
+  },
+  {
+    "id": "es-10-1-1",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "text": "Ella tiene los ojos azules.",
+    "pl": "Ona ma niebieskie oczy.",
+    "en": "She has blue eyes.",
+    "accept": ["Tiene los ojos azules."]
+  },
+  {
+    "id": "es-10-1-2",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "text": "Mi nariz es pequeña.",
+    "pl": "Mój nos jest mały.",
+    "en": "My nose is small."
+  },
+  {
+    "id": "es-10-1-3",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "text": "Tengo dos manos.",
+    "pl": "Mam dwie ręce.",
+    "en": "I have two hands."
+  },
+  {
+    "id": "es-10-1-4",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "text": "El gato tiene las orejas pequeñas.",
+    "pl": "Kot ma małe uszy.",
+    "en": "The cat has small ears."
+  },
+  {
+    "id": "es-10-1-5",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "text": "El niño tiene la boca grande.",
+    "pl": "Chłopiec ma duże usta.",
+    "en": "The boy has a big mouth."
+  },
+  {
+    "id": "es-10-1-6",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "text": "Mi cabeza es grande.",
+    "pl": "Moja głowa jest duża.",
+    "en": "My head is big."
+  },
+  {
+    "id": "es-10-2-1",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "text": "Me duele la cabeza.",
+    "pl": "Boli mnie głowa.",
+    "en": "I have a headache."
+  },
+  {
+    "id": "es-10-2-2",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "text": "Me duele el estómago.",
+    "pl": "Boli mnie brzuch.",
+    "en": "I have a stomach ache."
+  },
+  {
+    "id": "es-10-2-3",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "text": "¿Te duele el diente?",
+    "pl": "Czy boli cię ząb?",
+    "en": "Does your tooth hurt?"
+  },
+  {
+    "id": "es-10-2-4",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "text": "Estoy enfermo.",
+    "pl": "Jestem chory.",
+    "en": "I am ill.",
+    "accept": ["Estoy enferma."]
+  },
+  {
+    "id": "es-10-2-5",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "text": "Tengo fiebre.",
+    "pl": "Mam gorączkę.",
+    "en": "I have a fever."
+  },
+  {
+    "id": "es-10-2-6",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "text": "Tengo tos.",
+    "pl": "Mam kaszel.",
+    "en": "I have a cough."
+  },
+  {
+    "id": "es-10-2-7",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "text": "La niña está sana.",
+    "pl": "Dziewczynka jest zdrowa.",
+    "en": "The girl is healthy."
+  },
+  {
+    "id": "es-10-3-1",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "text": "Necesito una medicina.",
+    "pl": "Potrzebuję lekarstwa.",
+    "en": "I need a medicine."
+  },
+  {
+    "id": "es-10-3-2",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "text": "Tengo que descansar.",
+    "pl": "Muszę odpocząć.",
+    "en": "I have to rest."
+  },
+  {
+    "id": "es-10-3-3",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "text": "No puedo dormir.",
+    "pl": "Nie mogę spać.",
+    "en": "I cannot sleep."
+  },
+  {
+    "id": "es-10-3-4",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "text": "¿Puedes caminar?",
+    "pl": "Czy możesz chodzić?",
+    "en": "Can you walk?"
+  },
+  {
+    "id": "es-10-3-5",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "text": "Todavía me duele la cabeza.",
+    "pl": "Wciąż boli mnie głowa.",
+    "en": "I still have a headache.",
+    "accept": ["Me duele todavía la cabeza."]
+  },
+  {
+    "id": "es-10-3-6",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "text": "La pastilla es pequeña.",
+    "pl": "Tabletka jest mała.",
+    "en": "The pill is small."
+  },
+  {
+    "id": "es-10-3-7",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "text": "¡Cuidado!",
+    "pl": "Uwaga!",
+    "en": "Be careful!"
+  },
+  {
+    "id": "es-10-4-1",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "text": "Como fruta y verdura.",
+    "pl": "Jem owoce i warzywa.",
+    "en": "I eat fruit and vegetables.",
+    "accept": ["Como verdura y fruta."]
+  },
+  {
+    "id": "es-10-4-2",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "text": "El deporte es bueno para la salud.",
+    "pl": "Sport jest dobry dla zdrowia.",
+    "en": "Sport is good for your health."
+  },
+  {
+    "id": "es-10-4-3",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "text": "Un vaso de agua, por favor.",
+    "pl": "Szklankę wody, poproszę.",
+    "en": "A glass of water, please.",
+    "accept": ["Por favor, un vaso de agua."]
+  },
+  {
+    "id": "es-10-4-4",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "text": "Bebo café con azúcar.",
+    "pl": "Piję kawę z cukrem.",
+    "en": "I drink coffee with sugar."
+  },
+  {
+    "id": "es-10-4-5",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "text": "Duermo poco.",
+    "pl": "Mało śpię.",
+    "en": "I sleep little."
+  },
+  {
+    "id": "es-10-4-6",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "text": "Mi corazón está sano.",
+    "pl": "Moje serce jest zdrowe.",
+    "en": "My heart is healthy."
+  },
+  {
+    "id": "es-11-1-1",
+    "unit": "travel",
+    "lesson": 1,
+    "text": "El tren está en la estación.",
+    "pl": "Pociąg jest na dworcu.",
+    "en": "The train is at the station."
+  },
+  {
+    "id": "es-11-1-2",
+    "unit": "travel",
+    "lesson": 1,
+    "text": "Voy en autobús.",
+    "pl": "Jadę autobusem.",
+    "en": "I am going by bus."
+  },
+  {
+    "id": "es-11-1-3",
+    "unit": "travel",
+    "lesson": 1,
+    "text": "El coche es viejo.",
+    "pl": "Samochód jest stary.",
+    "en": "The car is old."
+  },
+  {
+    "id": "es-11-1-4",
+    "unit": "travel",
+    "lesson": 1,
+    "text": "¿Dónde está la parada?",
+    "pl": "Gdzie jest przystanek?",
+    "en": "Where is the stop?"
+  },
+  {
+    "id": "es-11-1-5",
+    "unit": "travel",
+    "lesson": 1,
+    "text": "El barco va a la isla.",
+    "pl": "Statek płynie na wyspę.",
+    "en": "The ship is going to the island."
+  },
+  {
+    "id": "es-11-1-6",
+    "unit": "travel",
+    "lesson": 1,
+    "text": "El avión es grande.",
+    "pl": "Samolot jest duży.",
+    "en": "The plane is big."
+  },
+  {
+    "id": "es-11-1-7",
+    "unit": "travel",
+    "lesson": 1,
+    "text": "El autobús va al centro.",
+    "pl": "Autobus jedzie do centrum.",
+    "en": "The bus is going to the centre."
+  },
+  {
+    "id": "es-11-2-1",
+    "unit": "travel",
+    "lesson": 2,
+    "text": "Viajo a Madrid.",
+    "pl": "Podróżuję do Madrytu.",
+    "en": "I am travelling to Madrid."
+  },
+  {
+    "id": "es-11-2-2",
+    "unit": "travel",
+    "lesson": 2,
+    "text": "¿Dónde está mi pasaporte?",
+    "pl": "Gdzie jest mój paszport?",
+    "en": "Where is my passport?"
+  },
+  {
+    "id": "es-11-2-3",
+    "unit": "travel",
+    "lesson": 2,
+    "text": "La maleta es muy grande.",
+    "pl": "Walizka jest bardzo duża.",
+    "en": "The suitcase is very big."
+  },
+  {
+    "id": "es-11-2-4",
+    "unit": "travel",
+    "lesson": 2,
+    "text": "¡Buen viaje!",
+    "pl": "Szczęśliwej podróży!",
+    "en": "Have a good trip!"
+  },
+  {
+    "id": "es-11-2-5",
+    "unit": "travel",
+    "lesson": 2,
+    "text": "La salida es a las siete.",
+    "pl": "Odjazd jest o siódmej.",
+    "en": "The departure is at seven o'clock."
+  },
+  {
+    "id": "es-11-2-6",
+    "unit": "travel",
+    "lesson": 2,
+    "text": "Necesito un billete.",
+    "pl": "Potrzebuję biletu.",
+    "en": "I need a ticket."
+  },
+  {
+    "id": "es-11-3-1",
+    "unit": "travel",
+    "lesson": 3,
+    "text": "Tengo una reserva.",
+    "pl": "Mam rezerwację.",
+    "en": "I have a reservation."
+  },
+  {
+    "id": "es-11-3-2",
+    "unit": "travel",
+    "lesson": 3,
+    "text": "La llave, por favor.",
+    "pl": "Poproszę klucz.",
+    "en": "The key, please.",
+    "accept": ["Por favor, la llave."]
+  },
+  {
+    "id": "es-11-3-3",
+    "unit": "travel",
+    "lesson": 3,
+    "text": "La habitación tiene baño.",
+    "pl": "Pokój ma łazienkę.",
+    "en": "The room has a bathroom."
+  },
+  {
+    "id": "es-11-3-4",
+    "unit": "travel",
+    "lesson": 3,
+    "text": "No tengo toalla.",
+    "pl": "Nie mam ręcznika.",
+    "en": "I do not have a towel."
+  },
+  {
+    "id": "es-11-3-5",
+    "unit": "travel",
+    "lesson": 3,
+    "text": "La ducha no funciona.",
+    "pl": "Prysznic nie działa.",
+    "en": "The shower does not work."
+  },
+  {
+    "id": "es-11-3-6",
+    "unit": "travel",
+    "lesson": 3,
+    "text": "El ascensor está a la izquierda.",
+    "pl": "Winda jest po lewej.",
+    "en": "The lift is on the left."
+  },
+  {
+    "id": "es-11-4-1",
+    "unit": "travel",
+    "lesson": 4,
+    "text": "La playa está cerca del hotel.",
+    "pl": "Plaża jest blisko hotelu.",
+    "en": "The beach is near the hotel."
+  },
+  {
+    "id": "es-11-4-2",
+    "unit": "travel",
+    "lesson": 4,
+    "text": "¿De dónde eres?",
+    "pl": "Skąd jesteś?",
+    "en": "Where are you from?"
+  },
+  {
+    "id": "es-11-4-3",
+    "unit": "travel",
+    "lesson": 4,
+    "text": "Soy de Polonia.",
+    "pl": "Jestem z Polski.",
+    "en": "I am from Poland."
+  },
+  {
+    "id": "es-11-4-4",
+    "unit": "travel",
+    "lesson": 4,
+    "text": "Escribo una postal.",
+    "pl": "Piszę pocztówkę.",
+    "en": "I am writing a postcard."
+  },
+  {
+    "id": "es-11-4-5",
+    "unit": "travel",
+    "lesson": 4,
+    "text": "El turista busca un hotel.",
+    "pl": "Turysta szuka hotelu.",
+    "en": "The tourist is looking for a hotel."
+  },
+  {
+    "id": "es-11-4-6",
+    "unit": "travel",
+    "lesson": 4,
+    "text": "Es un país muy bonito.",
+    "pl": "To bardzo ładny kraj.",
+    "en": "It is a very pretty country."
+  },
+  {
+    "id": "es-11-4-7",
+    "unit": "travel",
+    "lesson": 4,
+    "text": "Visitamos un museo famoso.",
+    "pl": "Zwiedzamy znane muzeum.",
+    "en": "We are visiting a famous museum."
+  },
+  {
+    "id": "es-12-1-1",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "text": "¿Tienes un plan?",
+    "pl": "Czy masz plan?",
+    "en": "Do you have a plan?"
+  },
+  {
+    "id": "es-12-1-2",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "text": "Voy a trabajar hoy.",
+    "pl": "Będę dzisiaj pracować.",
+    "en": "I am going to work today.",
+    "accept": ["Hoy voy a trabajar."]
+  },
+  {
+    "id": "es-12-1-3",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "text": "¿Quieres venir?",
+    "pl": "Czy chcesz przyjść?",
+    "en": "Do you want to come?"
+  },
+  {
+    "id": "es-12-1-4",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "text": "Después vamos al cine.",
+    "pl": "Potem idziemy do kina.",
+    "en": "Afterwards we are going to the cinema.",
+    "accept": ["Luego vamos al cine.", "Vamos al cine después."]
+  },
+  {
+    "id": "es-12-1-5",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "text": "La próxima semana viajo a Madrid.",
+    "pl": "W przyszłym tygodniu jadę do Madrytu.",
+    "en": "Next week I am travelling to Madrid."
+  },
+  {
+    "id": "es-12-1-6",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "text": "El fin de semana estoy libre.",
+    "pl": "W weekend jestem wolny.",
+    "en": "At the weekend I am free."
+  },
+  {
+    "id": "es-12-1-7",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "text": "Es una buena idea.",
+    "pl": "To dobry pomysł.",
+    "en": "It is a good idea."
+  },
+  {
+    "id": "es-12-2-1",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "text": "Vamos juntos al cine.",
+    "pl": "Idziemy razem do kina.",
+    "en": "We are going to the cinema together."
+  },
+  {
+    "id": "es-12-2-2",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "text": "¡Claro que sí!",
+    "pl": "Oczywiście, że tak!",
+    "en": "Of course!"
+  },
+  {
+    "id": "es-12-2-3",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "text": "Quizás el domingo.",
+    "pl": "Może w niedzielę.",
+    "en": "Maybe on Sunday.",
+    "accept": ["Quizá el domingo."]
+  },
+  {
+    "id": "es-12-2-4",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "text": "¡Qué pena, no puedo!",
+    "pl": "Szkoda, nie mogę!",
+    "en": "What a pity, I cannot!"
+  },
+  {
+    "id": "es-12-2-5",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "text": "Gracias por la invitación.",
+    "pl": "Dziękuję za zaproszenie.",
+    "en": "Thank you for the invitation."
+  },
+  {
+    "id": "es-12-2-6",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "text": "De acuerdo, gracias.",
+    "pl": "Zgoda, dziękuję.",
+    "en": "Agreed, thank you."
+  },
+  {
+    "id": "es-12-2-7",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "text": "Vale, hasta el lunes.",
+    "pl": "Dobra, do poniedziałku.",
+    "en": "Okay, see you on Monday."
+  },
+  {
+    "id": "es-12-3-1",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "text": "Te espero delante del cine.",
+    "pl": "Czekam na ciebie przed kinem.",
+    "en": "I am waiting for you in front of the cinema."
+  },
+  {
+    "id": "es-12-3-2",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "text": "¡Hasta luego!",
+    "pl": "Do zobaczenia!",
+    "en": "See you later!"
+  },
+  {
+    "id": "es-12-3-3",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "text": "¡Hasta pronto!",
+    "pl": "Do zobaczenia wkrótce!",
+    "en": "See you soon!"
+  },
+  {
+    "id": "es-12-3-4",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "text": "Llego en diez minutos.",
+    "pl": "Będę za dziesięć minut.",
+    "en": "I will be there in ten minutes."
+  },
+  {
+    "id": "es-12-3-5",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "text": "¿Estás listo?",
+    "pl": "Czy jesteś gotowy?",
+    "en": "Are you ready?",
+    "accept": ["¿Estás lista?"]
+  },
+  {
+    "id": "es-12-3-6",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "text": "El sitio está libre.",
+    "pl": "Miejsce jest wolne.",
+    "en": "The seat is free."
+  },
+  {
+    "id": "es-12-4-1",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "text": "Hoy celebramos mi cumpleaños.",
+    "pl": "Dzisiaj świętujemy moje urodziny.",
+    "en": "Today we are celebrating my birthday."
+  },
+  {
+    "id": "es-12-4-2",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "text": "¡Feliz cumpleaños!",
+    "pl": "Wszystkiego najlepszego z okazji urodzin!",
+    "en": "Happy birthday!"
+  },
+  {
+    "id": "es-12-4-3",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "text": "Voy a traer una tarta.",
+    "pl": "Przyniosę tort.",
+    "en": "I am going to bring a cake."
+  },
+  {
+    "id": "es-12-4-4",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "text": "Una copa de vino, por favor.",
+    "pl": "Poproszę kieliszek wina.",
+    "en": "A glass of wine, please.",
+    "accept": ["Por favor, una copa de vino."]
+  },
+  {
+    "id": "es-12-4-5",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "text": "¿Quieres una cerveza?",
+    "pl": "Czy chcesz piwo?",
+    "en": "Do you want a beer?"
+  },
+  {
+    "id": "es-12-4-6",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "text": "Mi vecino tiene un perro.",
+    "pl": "Mój sąsiad ma psa.",
+    "en": "My neighbour has a dog."
+  },
+  {
+    "id": "es-12-4-7",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "text": "La tarta está muy buena.",
+    "pl": "Tort jest bardzo dobry.",
+    "en": "The cake is very good."
   }
 ]

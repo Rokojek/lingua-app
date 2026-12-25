@@ -931,5 +931,2889 @@
     "author": "LinguaApp",
     "en": { "id": "hr-3-4-6-en", "text": "My dog is small.", "author": "LinguaApp" },
     "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-1-1",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "pl": "Która jest godzina?",
+    "text": "Koliko je sati?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-4-1-1-en", "text": "What time is it?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-1-2",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "pl": "Jest szósta.",
+    "accept": ["Sada je šest sati."],
+    "text": "Šest je sati.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-4-1-2-en", "text": "It is six o'clock.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-1-3",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "pl": "Mam siedem jabłek.",
+    "text": "Imam sedam jabuka.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-4-1-3-en", "text": "I have seven apples.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-1-4",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "pl": "Kolacja jest o ósmej.",
+    "accept": ["Večera je u osam."],
+    "text": "Večera je u osam sati.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-4-1-4-en",
+      "text": "Dinner is at eight o'clock.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-1-5",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "pl": "Śniadanie jest o dziewiątej.",
+    "accept": ["Doručak je u devet."],
+    "text": "Doručak je u devet sati.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-4-1-5-en",
+      "text": "Breakfast is at nine o'clock.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-1-6",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "pl": "Ile masz kotów?",
+    "accept": ["Koliko imaš mačaka?"],
+    "text": "Koliko mačaka imaš?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-4-1-6-en",
+      "text": "How many cats do you have?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-2-1",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "pl": "Dzień dobry! (rano)",
+    "text": "Dobro jutro!",
+    "author": "LinguaApp",
+    "en": { "id": "hr-4-2-1-en", "text": "Good morning!", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-2-2",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "pl": "Dobry wieczór!",
+    "accept": ["Dobar večer!"],
+    "text": "Dobra večer!",
+    "author": "LinguaApp",
+    "en": { "id": "hr-4-2-2-en", "text": "Good evening!", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-2-3",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "pl": "Dzień jest gorący.",
+    "text": "Dan je vruć.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-4-2-3-en", "text": "The day is hot.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-2-4",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "pl": "Jest późno.",
+    "text": "Kasno je.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-4-2-4-en", "text": "It is late.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-2-5",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "pl": "Jest wcześnie, nie jestem głodny.",
+    "accept": ["Rano je, nisam gladna."],
+    "text": "Rano je, nisam gladan.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-4-2-5-en",
+      "text": "It is early, I am not hungry.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-2-6",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "pl": "Zawsze piję kawę.",
+    "accept": ["Ja uvijek pijem kavu."],
+    "text": "Uvijek pijem kavu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-4-2-6-en",
+      "text": "I always drink coffee.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-2-7",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "pl": "Jest noc, a kot jest w domu.",
+    "text": "Noć je, a mačka je u kući.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-4-2-7-en",
+      "text": "It is night and the cat is in the house.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-3-1",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "pl": "Dzisiaj jest poniedziałek.",
+    "text": "Danas je ponedjeljak.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-4-3-1-en", "text": "Today is Monday.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-3-2",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "pl": "Czy dzisiaj jest wtorek?",
+    "accept": ["Da li je danas utorak?"],
+    "text": "Je li danas utorak?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-4-3-2-en", "text": "Is it Tuesday today?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-3-3",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "pl": "W środę jestem zmęczony.",
+    "accept": ["U srijedu sam umorna."],
+    "text": "U srijedu sam umoran.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-4-3-3-en",
+      "text": "On Wednesday I am tired.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-3-4",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "pl": "Dzisiaj nie jest czwartek.",
+    "text": "Danas nije četvrtak.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-4-3-4-en",
+      "text": "Today is not Thursday.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-3-5",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "pl": "W piątek jem rybę.",
+    "accept": ["Petkom jedem ribu."],
+    "text": "U petak jedem ribu.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-4-3-5-en", "text": "On Friday I eat fish.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-3-6",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "pl": "W sobotę jestem w Zagrzebiu.",
+    "text": "U subotu sam u Zagrebu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-4-3-6-en",
+      "text": "On Saturday I am in Zagreb.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-3-7",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "pl": "W niedzielę mamy dobre śniadanie.",
+    "text": "U nedjelju imamo dobar doručak.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-4-3-7-en",
+      "text": "On Sunday we have a good breakfast.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-4-1",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "pl": "Idę do szkoły.",
+    "accept": ["Ja idem u školu."],
+    "text": "Idem u školu.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-4-4-1-en", "text": "I am going to school.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-4-2",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "pl": "Czy dzisiaj pracujesz?",
+    "accept": ["Da li danas radiš?"],
+    "text": "Radiš li danas?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-4-4-2-en",
+      "text": "Are you working today?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-4-3",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "pl": "Jutro nie pracuję.",
+    "accept": ["Ne radim sutra."],
+    "text": "Sutra ne radim.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-4-4-3-en",
+      "text": "I am not working tomorrow.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-4-4",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "pl": "Mój tata idzie do pracy.",
+    "text": "Moj otac ide na posao.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-4-4-4-en",
+      "text": "My father is going to work.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-4-5",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "pl": "Dziewczynka czyta w łóżku.",
+    "text": "Djevojčica čita u krevetu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-4-4-5-en",
+      "text": "The girl is reading in bed.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-4-4-6",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "pl": "Kot zawsze śpi.",
+    "text": "Mačka uvijek spava.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-4-4-6-en",
+      "text": "The cat is always sleeping.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-1-1",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "pl": "Zagrzeb to duże miasto.",
+    "accept": ["Zagreb je veliki grad."],
+    "text": "Zagreb je velik grad.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-5-1-1-en", "text": "Zagreb is a big city.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-1-2",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "pl": "Moja ulica jest mała.",
+    "text": "Moja ulica je mala.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-5-1-2-en", "text": "My street is small.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-1-3",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "pl": "Apteka jest na placu.",
+    "text": "Ljekarna je na trgu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-5-1-3-en",
+      "text": "The pharmacy is on the square.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-1-4",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "pl": "Gdzie jest most?",
+    "text": "Gdje je most?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-5-1-4-en", "text": "Where is the bridge?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-1-5",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "pl": "Idę do sklepu.",
+    "accept": ["Ja idem u trgovinu.", "Idem u dućan."],
+    "text": "Idem u trgovinu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-5-1-5-en",
+      "text": "I am going to the shop.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-1-6",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "pl": "Kościół jest bardzo duży.",
+    "accept": ["Crkva je jako velika."],
+    "text": "Crkva je vrlo velika.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-5-1-6-en",
+      "text": "The church is very big.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-2-1",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "pl": "Centrum jest blisko.",
+    "text": "Centar je blizu.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-5-2-1-en", "text": "The centre is near.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-2-2",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "pl": "Czy to daleko?",
+    "accept": ["Da li je daleko?"],
+    "text": "Je li daleko?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-5-2-2-en", "text": "Is it far?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-2-3",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "pl": "Pies jest przed domem.",
+    "text": "Pas je ispred kuće.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-5-2-3-en",
+      "text": "The dog is in front of the house.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-2-4",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "pl": "Sklep jest obok kościoła.",
+    "text": "Trgovina je pored crkve.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-5-2-4-en",
+      "text": "The shop is next to the church.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-2-5",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "pl": "Kot jest za drzwiami.",
+    "text": "Mačka je iza vrata.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-5-2-5-en",
+      "text": "The cat is behind the door.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-2-6",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "pl": "Tam jest moja szkoła.",
+    "accept": ["Moja škola je tamo."],
+    "text": "Tamo je moja škola.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-5-2-6-en",
+      "text": "My school is over there.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-3-1",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "pl": "Idź prosto.",
+    "accept": ["Idite ravno."],
+    "text": "Idi ravno.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-5-3-1-en", "text": "Go straight ahead.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-3-2",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "pl": "Apteka jest po lewej.",
+    "text": "Ljekarna je lijevo.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-5-3-2-en",
+      "text": "The pharmacy is on the left.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-3-3",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "pl": "Plac jest po prawej, obok kościoła.",
+    "text": "Trg je desno, pored crkve.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-5-3-3-en",
+      "text": "The square is on the right, next to the church.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-3-4",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "pl": "Szukam apteki.",
+    "text": "Tražim ljekarnu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-5-3-4-en",
+      "text": "I am looking for a pharmacy.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-3-5",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "pl": "Nie znam drogi.",
+    "text": "Ne znam put.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-5-3-5-en",
+      "text": "I do not know the way.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-3-6",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "pl": "Czy masz mapę?",
+    "accept": ["Da li imaš kartu?"],
+    "text": "Imaš li kartu?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-5-3-6-en", "text": "Do you have a map?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-3-7",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "pl": "Czy wiesz, gdzie jest most?",
+    "accept": ["Da li znaš gdje je most?"],
+    "text": "Znaš li gdje je most?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-5-3-7-en",
+      "text": "Do you know where the bridge is?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-4-1",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "pl": "Muzeum jest otwarte.",
+    "text": "Muzej je otvoren.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-5-4-1-en", "text": "The museum is open.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-4-2",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "pl": "Bank jest zamknięty.",
+    "text": "Banka je zatvorena.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-5-4-2-en", "text": "The bank is closed.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-4-3",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "pl": "Czy sklep jest otwarty?",
+    "accept": ["Da li je trgovina otvorena?"],
+    "text": "Je li trgovina otvorena?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-5-4-3-en", "text": "Is the shop open?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-4-4",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "pl": "Poczta jest zamknięta w niedzielę.",
+    "text": "Pošta je zatvorena u nedjelju.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-5-4-4-en",
+      "text": "The post office is closed on Sunday.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-4-5",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "pl": "Szukam hotelu w centrum.",
+    "text": "Tražim hotel u centru.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-5-4-5-en",
+      "text": "I am looking for a hotel in the centre.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-5-4-6",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "pl": "Pies jest w parku.",
+    "text": "Pas je u parku.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-5-4-6-en",
+      "text": "The dog is in the park.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-1-1",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "pl": "Ile kosztuje kawa?",
+    "text": "Koliko košta kava?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-6-1-1-en",
+      "text": "How much does the coffee cost?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-1-2",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "pl": "Kawa kosztuje dwa euro.",
+    "text": "Kava košta dva eura.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-6-1-2-en",
+      "text": "The coffee costs two euros.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-1-3",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "pl": "Ryba jest droga.",
+    "text": "Riba je skupa.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-6-1-3-en",
+      "text": "The fish is expensive.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-1-4",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "pl": "Hotel jest tani.",
+    "text": "Hotel je jeftin.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-6-1-4-en", "text": "The hotel is cheap.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-1-5",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "pl": "Nie mam pieniędzy.",
+    "accept": ["Ja nemam novca.", "Nemam novac."],
+    "text": "Nemam novca.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-6-1-5-en", "text": "I do not have money.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-1-6",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "pl": "Potrzebuję mapy.",
+    "accept": ["Treba mi karta."],
+    "text": "Trebam kartu.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-6-1-6-en", "text": "I need a map.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-1-7",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "pl": "Cena jest dobra.",
+    "text": "Cijena je dobra.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-6-1-7-en", "text": "The price is good.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-2-1",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "pl": "Noszę koszulkę i spodnie.",
+    "text": "Nosim majicu i hlače.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-6-2-1-en",
+      "text": "I am wearing a T-shirt and trousers.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-2-2",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "pl": "Sukienka jest droga.",
+    "text": "Haljina je skupa.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-6-2-2-en",
+      "text": "The dress is expensive.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-2-3",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "pl": "Szukam butów.",
+    "text": "Tražim cipele.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-6-2-3-en",
+      "text": "I am looking for shoes.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-2-4",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "pl": "Mój płaszcz jest duży.",
+    "accept": ["Moj kaput je veliki."],
+    "text": "Moj kaput je velik.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-6-2-4-en", "text": "My coat is big.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-2-5",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "pl": "Chłopiec nosi czapkę.",
+    "text": "Dječak nosi kapu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-6-2-5-en",
+      "text": "The boy is wearing a cap.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-2-6",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "pl": "Gdzie są moje buty?",
+    "text": "Gdje su moje cipele?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-6-2-6-en", "text": "Where are my shoes?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-3-1",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "pl": "Moja czapka jest czerwona.",
+    "text": "Moja kapa je crvena.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-6-3-1-en", "text": "My cap is red.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-3-2",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "pl": "Płaszcz jest niebieski.",
+    "text": "Kaput je plav.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-6-3-2-en", "text": "The coat is blue.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-3-3",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "pl": "Jabłko jest zielone.",
+    "text": "Jabuka je zelena.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-6-3-3-en", "text": "The apple is green.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-3-4",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "pl": "Ser jest żółty.",
+    "text": "Sir je žut.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-6-3-4-en", "text": "The cheese is yellow.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-3-5",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "pl": "Kot jest czarny.",
+    "text": "Mačka je crna.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-6-3-5-en", "text": "The cat is black.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-3-6",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "pl": "Noszę białą koszulkę.",
+    "text": "Nosim bijelu majicu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-6-3-6-en",
+      "text": "I am wearing a white T-shirt.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-3-7",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "pl": "Lubię zielony kolor.",
+    "text": "Volim zelenu boju.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-6-3-7-en",
+      "text": "I like the colour green.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-4-1",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "pl": "Kupuję nową torbę.",
+    "text": "Kupujem novu torbu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-6-4-1-en",
+      "text": "I am buying a new bag.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-4-2",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "pl": "Sukienka jest bardzo ładna.",
+    "accept": ["Haljina je jako lijepa."],
+    "text": "Haljina je vrlo lijepa.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-6-4-2-en",
+      "text": "The dress is very pretty.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-4-3",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "pl": "Moje buty są stare.",
+    "text": "Moje cipele su stare.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-6-4-3-en", "text": "My shoes are old.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-4-4",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "pl": "Mam tylko pięć euro.",
+    "text": "Imam samo pet eura.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-6-4-4-en",
+      "text": "I only have five euros.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-4-5",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "pl": "Rozmiar jest dobry.",
+    "text": "Veličina je dobra.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-6-4-5-en", "text": "The size is good.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-6-4-6",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "pl": "W sobotę kupuję buty.",
+    "text": "U subotu kupujem cipele.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-6-4-6-en",
+      "text": "On Saturday I am buying shoes.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-1-1",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "pl": "Uczę się nowego języka.",
+    "text": "Učim novi jezik.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-7-1-1-en",
+      "text": "I am learning a new language.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-1-2",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "pl": "Czy rozumiesz?",
+    "accept": ["Da li razumiješ?"],
+    "text": "Razumiješ li?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-7-1-2-en", "text": "Do you understand?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-1-3",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "pl": "Nie rozumiem.",
+    "accept": ["Ja ne razumijem."],
+    "text": "Ne razumijem.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-7-1-3-en", "text": "I do not understand.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-1-4",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "pl": "Książka jest na stole.",
+    "text": "Knjiga je na stolu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-7-1-4-en",
+      "text": "The book is on the table.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-1-5",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "pl": "Mój nauczyciel jest dobry.",
+    "text": "Moj učitelj je dobar.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-7-1-5-en", "text": "My teacher is good.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-1-6",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "pl": "Czy masz ołówek?",
+    "accept": ["Da li imaš olovku?"],
+    "text": "Imaš li olovku?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-7-1-6-en", "text": "Do you have a pencil?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-1-7",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "pl": "Zeszyt jest niebieski.",
+    "text": "Bilježnica je plava.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-7-1-7-en", "text": "The notebook is blue.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-2-1",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "pl": "Mój brat jest kucharzem.",
+    "text": "Moj brat je kuhar.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-7-2-1-en", "text": "My brother is a cook.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-2-2",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "pl": "Kelner pracuje w restauracji.",
+    "text": "Konobar radi u restoranu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-7-2-2-en",
+      "text": "The waiter works in a restaurant.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-2-3",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "pl": "Lekarz pracuje w szpitalu.",
+    "text": "Liječnik radi u bolnici.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-7-2-3-en",
+      "text": "The doctor works in a hospital.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-2-4",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "pl": "Sprzedawca jest w sklepie.",
+    "text": "Prodavač je u trgovini.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-7-2-4-en",
+      "text": "The shop assistant is in the shop.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-2-5",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "pl": "Pracuję w biurze.",
+    "accept": ["Ja radim u uredu."],
+    "text": "Radim u uredu.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-7-2-5-en", "text": "I work in an office.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-2-6",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "pl": "Nie jestem kierowcą.",
+    "accept": ["Ja nisam vozač."],
+    "text": "Nisam vozač.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-7-2-6-en", "text": "I am not a driver.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-3-1",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "pl": "Mów powoli, proszę.",
+    "accept": ["Govorite polako, molim.", "Molim, govori polako."],
+    "text": "Govori polako, molim.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-7-3-1-en", "text": "Speak slowly, please.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-3-2",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "pl": "Mam pytanie.",
+    "accept": ["Ja imam pitanje."],
+    "text": "Imam pitanje.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-7-3-2-en", "text": "I have a question.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-3-3",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "pl": "Nie znam odpowiedzi.",
+    "text": "Ne znam odgovor.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-7-3-3-en",
+      "text": "I do not know the answer.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-3-4",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "pl": "Jak się pisze to słowo?",
+    "text": "Kako se piše ta riječ?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-7-3-4-en",
+      "text": "How do you write that word?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-3-5",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "pl": "Nauczyciel mówi, a student słucha.",
+    "text": "Učitelj govori, a student sluša.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-7-3-5-en",
+      "text": "The teacher is speaking and the student is listening.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-3-6",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "pl": "Piszę w zeszycie.",
+    "text": "Pišem u bilježnicu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-7-3-6-en",
+      "text": "I am writing in the notebook.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-4-1",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "pl": "Mój komputer jest stary.",
+    "text": "Moje računalo je staro.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-7-4-1-en", "text": "My computer is old.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-4-2",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "pl": "Gdzie jest mój telefon?",
+    "text": "Gdje je moj telefon?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-7-4-2-en", "text": "Where is my phone?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-4-3",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "pl": "Spotkanie jest o dziesiątej.",
+    "accept": ["Sastanak je u deset."],
+    "text": "Sastanak je u deset sati.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-7-4-3-en",
+      "text": "The meeting is at ten o'clock.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-4-4",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "pl": "Piszę wiadomość.",
+    "text": "Pišem poruku.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-7-4-4-en",
+      "text": "I am writing a message.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-4-5",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "pl": "Czy znasz mój numer?",
+    "accept": ["Da li znaš moj broj?"],
+    "text": "Znaš li moj broj?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-7-4-5-en",
+      "text": "Do you know my number?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-4-6",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "pl": "Potrzebuję pomocy.",
+    "accept": ["Treba mi pomoć."],
+    "text": "Trebam pomoć.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-7-4-6-en", "text": "I need help.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-7-4-7",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "pl": "Nie mam adresu.",
+    "accept": ["Ja nemam adresu."],
+    "text": "Nemam adresu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-7-4-7-en",
+      "text": "I do not have the address.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-1-1",
+    "unit": "free-time",
+    "lesson": 1,
+    "pl": "Słucham muzyki.",
+    "accept": ["Ja slušam glazbu."],
+    "text": "Slušam glazbu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-8-1-1-en",
+      "text": "I am listening to music.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-1-2",
+    "unit": "free-time",
+    "lesson": 1,
+    "pl": "Oglądamy dobry film.",
+    "text": "Gledamo dobar film.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-8-1-2-en",
+      "text": "We are watching a good film.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-1-3",
+    "unit": "free-time",
+    "lesson": 1,
+    "pl": "Piosenka jest ładna.",
+    "text": "Pjesma je lijepa.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-8-1-3-en",
+      "text": "The song is beautiful.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-1-4",
+    "unit": "free-time",
+    "lesson": 1,
+    "pl": "Film jest bardzo ciekawy.",
+    "accept": ["Film je jako zanimljiv."],
+    "text": "Film je vrlo zanimljiv.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-8-1-4-en",
+      "text": "The film is very interesting.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-1-5",
+    "unit": "free-time",
+    "lesson": 1,
+    "pl": "Czy oglądasz film?",
+    "accept": ["Da li gledaš film?"],
+    "text": "Gledaš li film?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-8-1-5-en",
+      "text": "Are you watching a film?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-1-6",
+    "unit": "free-time",
+    "lesson": 1,
+    "pl": "Gra jest ciekawa.",
+    "text": "Igra je zanimljiva.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-8-1-6-en",
+      "text": "The game is interesting.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-2-1",
+    "unit": "free-time",
+    "lesson": 2,
+    "pl": "Lubię piłkę nożną.",
+    "accept": ["Ja volim nogomet."],
+    "text": "Volim nogomet.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-8-2-1-en", "text": "I like football.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-2-2",
+    "unit": "free-time",
+    "lesson": 2,
+    "pl": "W niedzielę gramy w piłkę nożną.",
+    "accept": ["U nedjelju igramo nogomet."],
+    "text": "Igramo nogomet u nedjelju.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-8-2-2-en",
+      "text": "We play football on Sunday.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-2-3",
+    "unit": "free-time",
+    "lesson": 2,
+    "pl": "Biegam w parku.",
+    "text": "Trčim u parku.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-8-2-3-en",
+      "text": "I am running in the park.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-2-4",
+    "unit": "free-time",
+    "lesson": 2,
+    "pl": "Jeżdżę na rowerze.",
+    "text": "Vozim bicikl.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-8-2-4-en",
+      "text": "I am riding a bicycle.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-2-5",
+    "unit": "free-time",
+    "lesson": 2,
+    "pl": "Czy dobrze pływasz?",
+    "accept": ["Da li dobro plivaš?"],
+    "text": "Plivaš li dobro?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-8-2-5-en", "text": "Do you swim well?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-2-6",
+    "unit": "free-time",
+    "lesson": 2,
+    "pl": "Gdzie jest piłka?",
+    "text": "Gdje je lopta?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-8-2-6-en", "text": "Where is the ball?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-2-7",
+    "unit": "free-time",
+    "lesson": 2,
+    "pl": "Czy lubisz sport?",
+    "accept": ["Da li voliš sport?"],
+    "text": "Voliš li sport?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-8-2-7-en", "text": "Do you like sport?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-3-1",
+    "unit": "free-time",
+    "lesson": 3,
+    "pl": "Często chodzimy do kina.",
+    "text": "Često idemo u kino.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-8-3-1-en",
+      "text": "We often go to the cinema.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-3-2",
+    "unit": "free-time",
+    "lesson": 3,
+    "pl": "Impreza jest w sobotę.",
+    "text": "Zabava je u subotu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-8-3-2-en",
+      "text": "The party is on Saturday.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-3-3",
+    "unit": "free-time",
+    "lesson": 3,
+    "pl": "Dzisiaj są moje urodziny.",
+    "text": "Danas je moj rođendan.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-8-3-3-en", "text": "Today is my birthday.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-3-4",
+    "unit": "free-time",
+    "lesson": 3,
+    "pl": "Mam prezent.",
+    "text": "Imam poklon.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-8-3-4-en", "text": "I have a present.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-3-5",
+    "unit": "free-time",
+    "lesson": 3,
+    "pl": "Moja mama często śpiewa.",
+    "text": "Moja majka često pjeva.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-8-3-5-en",
+      "text": "My mother often sings.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-3-6",
+    "unit": "free-time",
+    "lesson": 3,
+    "pl": "Lubię tańczyć.",
+    "accept": ["Ja volim plesati."],
+    "text": "Volim plesati.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-8-3-6-en", "text": "I like dancing.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-4-1",
+    "unit": "free-time",
+    "lesson": 4,
+    "pl": "Lubię gotować.",
+    "accept": ["Ja volim kuhati."],
+    "text": "Volim kuhati.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-8-4-1-en", "text": "I like cooking.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-4-2",
+    "unit": "free-time",
+    "lesson": 4,
+    "pl": "Dziewczynka rysuje psa.",
+    "text": "Djevojčica crta psa.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-8-4-2-en",
+      "text": "The girl is drawing a dog.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-4-3",
+    "unit": "free-time",
+    "lesson": 4,
+    "pl": "Obraz jest bardzo ładny.",
+    "accept": ["Slika je jako lijepa."],
+    "text": "Slika je vrlo lijepa.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-8-4-3-en",
+      "text": "The picture is very beautiful.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-4-4",
+    "unit": "free-time",
+    "lesson": 4,
+    "pl": "Tata jest w ogrodzie.",
+    "text": "Otac je u vrtu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-8-4-4-en",
+      "text": "Father is in the garden.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-4-5",
+    "unit": "free-time",
+    "lesson": 4,
+    "pl": "Kwiat jest żółty.",
+    "text": "Cvijet je žut.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-8-4-5-en", "text": "The flower is yellow.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-4-6",
+    "unit": "free-time",
+    "lesson": 4,
+    "pl": "Nie mam czasu.",
+    "accept": ["Ja nemam vremena."],
+    "text": "Nemam vremena.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-8-4-6-en", "text": "I do not have time.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-8-4-7",
+    "unit": "free-time",
+    "lesson": 4,
+    "pl": "Czy jesteś wolny w piątek?",
+    "accept": ["Jesi li slobodna u petak?"],
+    "text": "Jesi li slobodan u petak?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-8-4-7-en",
+      "text": "Are you free on Friday?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-1-1",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "pl": "Dzisiaj jest zimno.",
+    "text": "Danas je hladno.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-1-1-en", "text": "It is cold today.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-1-2",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "pl": "Pada deszcz.",
+    "accept": ["Kiša pada."],
+    "text": "Pada kiša.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-1-2-en", "text": "It is raining.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-1-3",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "pl": "Pada śnieg.",
+    "accept": ["Snijeg pada."],
+    "text": "Pada snijeg.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-1-3-en", "text": "It is snowing.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-1-4",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "pl": "Wiatr jest zimny.",
+    "text": "Vjetar je hladan.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-1-4-en", "text": "The wind is cold.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-1-5",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "pl": "Woda jest ciepła.",
+    "text": "Voda je topla.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-1-5-en", "text": "The water is warm.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-1-6",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "pl": "Lubię słońce.",
+    "accept": ["Ja volim sunce."],
+    "text": "Volim sunce.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-1-6-en", "text": "I like the sun.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-2-1",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "pl": "Zima jest zimna.",
+    "text": "Zima je hladna.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-2-1-en", "text": "Winter is cold.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-2-2",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "pl": "Lato jest ciepłe.",
+    "text": "Ljeto je toplo.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-2-2-en", "text": "Summer is warm.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-2-3",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "pl": "Lubię wiosnę.",
+    "accept": ["Ja volim proljeće."],
+    "text": "Volim proljeće.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-2-3-en", "text": "I like spring.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-2-4",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "pl": "Jesienią często pada deszcz.",
+    "text": "U jesen često pada kiša.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-9-2-4-en",
+      "text": "In autumn it often rains.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-2-5",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "pl": "Kiedy są twoje urodziny?",
+    "accept": ["Kad je tvoj rođendan?"],
+    "text": "Kada je tvoj rođendan?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-9-2-5-en",
+      "text": "When is your birthday?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-2-6",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "pl": "Księżyc jest duży.",
+    "text": "Mjesec je velik.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-2-6-en", "text": "The moon is big.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-3-1",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "pl": "Morze jest niebieskie.",
+    "text": "More je plavo.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-3-1-en", "text": "The sea is blue.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-3-2",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "pl": "Wyspa jest bardzo ładna.",
+    "accept": ["Otok je jako lijep."],
+    "text": "Otok je vrlo lijep.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-9-3-2-en",
+      "text": "The island is very beautiful.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-3-3",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "pl": "Pływam w morzu.",
+    "text": "Plivam u moru.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-9-3-3-en",
+      "text": "I am swimming in the sea.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-3-4",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "pl": "Góra jest duża.",
+    "text": "Planina je velika.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-3-4-en", "text": "The mountain is big.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-3-5",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "pl": "Jedziemy nad jezioro.",
+    "text": "Idemo na jezero.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-9-3-5-en",
+      "text": "We are going to the lake.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-3-6",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "pl": "Pies biega w lesie.",
+    "text": "Pas trči u šumi.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-9-3-6-en",
+      "text": "The dog is running in the forest.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-3-7",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "pl": "Rzeka jest zimna.",
+    "text": "Rijeka je hladna.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-3-7-en", "text": "The river is cold.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-4-1",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "pl": "Potrzebuję parasola.",
+    "accept": ["Treba mi kišobran."],
+    "text": "Trebam kišobran.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-4-1-en", "text": "I need an umbrella.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-4-2",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "pl": "Niebo jest niebieskie.",
+    "text": "Nebo je plavo.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-4-2-en", "text": "The sky is blue.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-4-3",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "pl": "Na dworze jest zimno.",
+    "accept": ["Hladno je vani."],
+    "text": "Vani je hladno.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-4-3-en", "text": "It is cold outside.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-4-4",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "pl": "Wiatr jest silny.",
+    "text": "Vjetar je jak.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-4-4-en", "text": "The wind is strong.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-4-5",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "pl": "Jem lody.",
+    "text": "Jedem sladoled.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-9-4-5-en",
+      "text": "I am eating ice cream.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-9-4-6",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "pl": "Pies jest mokry.",
+    "text": "Pas je mokar.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-9-4-6-en", "text": "The dog is wet.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-1-1",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "pl": "Ona ma niebieskie oczy.",
+    "accept": ["Ima plave oči."],
+    "text": "Ona ima plave oči.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-10-1-1-en", "text": "She has blue eyes.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-1-2",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "pl": "Mój nos jest czerwony.",
+    "text": "Moj nos je crven.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-10-1-2-en", "text": "My nose is red.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-1-3",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "pl": "Moja ręka jest zimna.",
+    "text": "Moja ruka je hladna.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-10-1-3-en", "text": "My hand is cold.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-1-4",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "pl": "Kot ma małe uszy.",
+    "text": "Mačka ima male uši.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-10-1-4-en",
+      "text": "The cat has small ears.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-1-5",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "pl": "Pies ma cztery nogi.",
+    "text": "Pas ima četiri noge.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-10-1-5-en",
+      "text": "The dog has four legs.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-1-6",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "pl": "Moja głowa jest duża.",
+    "text": "Moja glava je velika.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-10-1-6-en", "text": "My head is big.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-2-1",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "pl": "Boli mnie głowa.",
+    "accept": ["Glava me boli."],
+    "text": "Boli me glava.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-10-2-1-en", "text": "I have a headache.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-2-2",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "pl": "Boli mnie brzuch.",
+    "accept": ["Trbuh me boli."],
+    "text": "Boli me trbuh.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-10-2-2-en",
+      "text": "I have a stomach ache.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-2-3",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "pl": "Czy boli cię ząb?",
+    "accept": ["Da li te boli zub?"],
+    "text": "Boli li te zub?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-10-2-3-en",
+      "text": "Do you have toothache?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-2-4",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "pl": "Dzisiaj jestem chory.",
+    "accept": ["Danas sam bolesna.", "Bolestan sam danas."],
+    "text": "Danas sam bolestan.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-10-2-4-en", "text": "I am ill today.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-2-5",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "pl": "Mam gorączkę.",
+    "accept": ["Ja imam temperaturu."],
+    "text": "Imam temperaturu.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-10-2-5-en", "text": "I have a fever.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-2-6",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "pl": "Mam kaszel.",
+    "accept": ["Ja imam kašalj."],
+    "text": "Imam kašalj.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-10-2-6-en", "text": "I have a cough.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-2-7",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "pl": "Dziewczynka jest zdrowa.",
+    "text": "Djevojčica je zdrava.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-10-2-7-en", "text": "The girl is healthy.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-3-1",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "pl": "Muszę iść do lekarza.",
+    "text": "Moram ići kod liječnika.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-10-3-1-en",
+      "text": "I have to go to the doctor.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-3-2",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "pl": "Potrzebuję lekarstwa.",
+    "accept": ["Treba mi lijek."],
+    "text": "Trebam lijek.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-10-3-2-en", "text": "I need medicine.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-3-3",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "pl": "Leżę w łóżku.",
+    "text": "Ležim u krevetu.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-10-3-3-en", "text": "I am lying in bed.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-3-4",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "pl": "Nie mogę spać.",
+    "accept": ["Ja ne mogu spavati."],
+    "text": "Ne mogu spavati.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-10-3-4-en", "text": "I cannot sleep.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-3-5",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "pl": "Czy możesz iść?",
+    "accept": ["Da li možeš ići?"],
+    "text": "Možeš li ići?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-10-3-5-en", "text": "Can you go?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-3-6",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "pl": "Znowu boli mnie głowa.",
+    "text": "Opet me boli glava.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-10-3-6-en",
+      "text": "I have a headache again.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-4-1",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "pl": "Jem owoce i warzywa.",
+    "accept": ["Jedem povrće i voće."],
+    "text": "Jedem voće i povrće.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-10-4-1-en",
+      "text": "I eat fruit and vegetables.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-4-2",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "pl": "Często chodzę po parku.",
+    "text": "Često hodam u parku.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-10-4-2-en",
+      "text": "I often walk in the park.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-4-3",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "pl": "Chcę trochę cukru.",
+    "accept": ["Ja želim malo šećera."],
+    "text": "Želim malo šećera.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-10-4-3-en",
+      "text": "I want a little sugar.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-4-4",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "pl": "Moje serce jest zdrowe.",
+    "text": "Moje srce je zdravo.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-10-4-4-en", "text": "My heart is healthy.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-4-5",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "pl": "Jestem trochę zmęczony.",
+    "accept": ["Malo sam umorna."],
+    "text": "Malo sam umoran.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-10-4-5-en", "text": "I am a little tired.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-10-4-6",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "pl": "Ciało jest zdrowe.",
+    "text": "Tijelo je zdravo.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-10-4-6-en", "text": "The body is healthy.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-1-1",
+    "unit": "travel",
+    "lesson": 1,
+    "pl": "Pociąg jest na dworcu.",
+    "text": "Vlak je na kolodvoru.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-1-1-en",
+      "text": "The train is at the station.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-1-2",
+    "unit": "travel",
+    "lesson": 1,
+    "pl": "Jadę autobusem.",
+    "accept": ["Ja idem autobusom."],
+    "text": "Idem autobusom.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-11-1-2-en", "text": "I am going by bus.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-1-3",
+    "unit": "travel",
+    "lesson": 1,
+    "pl": "Samochód jest stary.",
+    "text": "Auto je star.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-11-1-3-en", "text": "The car is old.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-1-4",
+    "unit": "travel",
+    "lesson": 1,
+    "pl": "Gdzie jest przystanek?",
+    "text": "Gdje je stanica?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-11-1-4-en", "text": "Where is the stop?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-1-5",
+    "unit": "travel",
+    "lesson": 1,
+    "pl": "Statek płynie na wyspę.",
+    "text": "Brod ide na otok.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-1-5-en",
+      "text": "The ship is going to the island.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-1-6",
+    "unit": "travel",
+    "lesson": 1,
+    "pl": "Samolot jest duży.",
+    "text": "Avion je velik.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-11-1-6-en", "text": "The plane is big.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-1-7",
+    "unit": "travel",
+    "lesson": 1,
+    "pl": "Autobus jedzie do centrum.",
+    "text": "Autobus ide u centar.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-1-7-en",
+      "text": "The bus is going to the centre.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-2-1",
+    "unit": "travel",
+    "lesson": 2,
+    "pl": "Podróżuję do Zagrzebia.",
+    "accept": ["Ja putujem u Zagreb."],
+    "text": "Putujem u Zagreb.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-2-1-en",
+      "text": "I am travelling to Zagreb.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-2-2",
+    "unit": "travel",
+    "lesson": 2,
+    "pl": "Gdzie jest mój paszport?",
+    "text": "Gdje je moja putovnica?",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-2-2-en",
+      "text": "Where is my passport?",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-2-3",
+    "unit": "travel",
+    "lesson": 2,
+    "pl": "Walizka jest bardzo duża.",
+    "text": "Kofer je vrlo velik.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-2-3-en",
+      "text": "The suitcase is very big.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-2-4",
+    "unit": "travel",
+    "lesson": 2,
+    "pl": "Jedziemy na urlop.",
+    "text": "Idemo na odmor.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-2-4-en",
+      "text": "We are going on holiday.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-2-5",
+    "unit": "travel",
+    "lesson": 2,
+    "pl": "Odjazd jest o siódmej.",
+    "accept": ["Polazak je u sedam."],
+    "text": "Polazak je u sedam sati.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-2-5-en",
+      "text": "The departure is at seven o'clock.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-2-6",
+    "unit": "travel",
+    "lesson": 2,
+    "pl": "Pociąg się spóźnia.",
+    "text": "Vlak kasni.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-11-2-6-en", "text": "The train is late.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-3-1",
+    "unit": "travel",
+    "lesson": 3,
+    "pl": "Mam rezerwację.",
+    "accept": ["Ja imam rezervaciju."],
+    "text": "Imam rezervaciju.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-3-1-en",
+      "text": "I have a reservation.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-3-2",
+    "unit": "travel",
+    "lesson": 3,
+    "pl": "Poproszę klucz.",
+    "accept": ["Ključ, molim."],
+    "text": "Molim ključ.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-11-3-2-en", "text": "The key, please.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-3-3",
+    "unit": "travel",
+    "lesson": 3,
+    "pl": "Pokój ma łazienkę.",
+    "text": "Soba ima kupaonicu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-3-3-en",
+      "text": "The room has a bathroom.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-3-4",
+    "unit": "travel",
+    "lesson": 3,
+    "pl": "Nie mam ręcznika.",
+    "accept": ["Ja nemam ručnik."],
+    "text": "Nemam ručnik.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-3-4-en",
+      "text": "I do not have a towel.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-3-5",
+    "unit": "travel",
+    "lesson": 3,
+    "pl": "Prysznic nie działa.",
+    "text": "Tuš ne radi.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-3-5-en",
+      "text": "The shower does not work.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-3-6",
+    "unit": "travel",
+    "lesson": 3,
+    "pl": "Winda jest po lewej.",
+    "text": "Dizalo je lijevo.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-3-6-en",
+      "text": "The lift is on the left.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-3-7",
+    "unit": "travel",
+    "lesson": 3,
+    "pl": "Gość jest w pokoju.",
+    "text": "Gost je u sobi.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-3-7-en",
+      "text": "The guest is in the room.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-4-1",
+    "unit": "travel",
+    "lesson": 4,
+    "pl": "Plaża jest blisko hotelu.",
+    "text": "Plaža je blizu hotela.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-4-1-en",
+      "text": "The beach is near the hotel.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-4-2",
+    "unit": "travel",
+    "lesson": 4,
+    "pl": "Skąd jesteś?",
+    "text": "Odakle si?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-11-4-2-en", "text": "Where are you from?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-4-3",
+    "unit": "travel",
+    "lesson": 4,
+    "pl": "Jestem z Polski.",
+    "text": "Ja sam iz Poljske.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-11-4-3-en", "text": "I am from Poland.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-4-4",
+    "unit": "travel",
+    "lesson": 4,
+    "pl": "Piszę pocztówkę.",
+    "text": "Pišem razglednicu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-4-4-en",
+      "text": "I am writing a postcard.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-4-5",
+    "unit": "travel",
+    "lesson": 4,
+    "pl": "Turysta szuka hotelu.",
+    "text": "Turist traži hotel.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-4-5-en",
+      "text": "The tourist is looking for a hotel.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-4-6",
+    "unit": "travel",
+    "lesson": 4,
+    "pl": "Fotografuję morze.",
+    "text": "Fotografiram more.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-4-6-en",
+      "text": "I am taking photos of the sea.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-11-4-7",
+    "unit": "travel",
+    "lesson": 4,
+    "pl": "Kraj jest mały.",
+    "text": "Država je mala.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-11-4-7-en",
+      "text": "The country is small.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-1-1",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "pl": "Czy masz plan?",
+    "accept": ["Da li imaš plan?"],
+    "text": "Imaš li plan?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-12-1-1-en", "text": "Do you have a plan?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-1-2",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "pl": "Jutro będę pracować.",
+    "text": "Sutra ću raditi.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-12-1-2-en",
+      "text": "I will work tomorrow.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-1-3",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "pl": "Weekend jest wolny.",
+    "text": "Vikend je slobodan.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-12-1-3-en", "text": "The weekend is free.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-1-4",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "pl": "Czy przyjdziesz?",
+    "accept": ["Da li ćeš doći?"],
+    "text": "Hoćeš li doći?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-12-1-4-en", "text": "Will you come?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-1-5",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "pl": "W przyszłym tygodniu wyjeżdżam.",
+    "text": "Sljedeći tjedan putujem.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-12-1-5-en",
+      "text": "I am travelling next week.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-1-6",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "pl": "Potem idziemy do kina.",
+    "accept": ["Idemo poslije u kino."],
+    "text": "Poslije idemo u kino.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-12-1-6-en",
+      "text": "Afterwards we are going to the cinema.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-2-1",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "pl": "Idziemy razem do kina.",
+    "text": "Idemo zajedno u kino.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-12-2-1-en",
+      "text": "We are going to the cinema together.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-2-2",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "pl": "Oczywiście, chętnie!",
+    "text": "Naravno, rado!",
+    "author": "LinguaApp",
+    "en": { "id": "hr-12-2-2-en", "text": "Of course, gladly!", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-2-3",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "pl": "Może jutro.",
+    "text": "Možda sutra.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-12-2-3-en", "text": "Maybe tomorrow.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-2-4",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "pl": "Niestety nie mogę.",
+    "text": "Nažalost, ne mogu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-12-2-4-en",
+      "text": "Unfortunately, I cannot.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-2-5",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "pl": "Dziękuję za zaproszenie.",
+    "text": "Hvala na pozivu.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-12-2-5-en",
+      "text": "Thank you for the invitation.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-2-6",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "pl": "To dobry pomysł.",
+    "text": "To je dobra ideja.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-12-2-6-en", "text": "That is a good idea.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-3-1",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "pl": "Czekam na ciebie przed kinem.",
+    "text": "Čekam te ispred kina.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-12-3-1-en",
+      "text": "I am waiting for you in front of the cinema.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-3-2",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "pl": "Do zobaczenia jutro!",
+    "text": "Vidimo se sutra!",
+    "author": "LinguaApp",
+    "en": { "id": "hr-12-3-2-en", "text": "See you tomorrow!", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-3-3",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "pl": "Do zobaczenia później!",
+    "text": "Vidimo se kasnije!",
+    "author": "LinguaApp",
+    "en": { "id": "hr-12-3-3-en", "text": "See you later!", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-3-4",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "pl": "Spóźniam się dziesięć minut.",
+    "text": "Kasnim deset minuta.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-12-3-4-en",
+      "text": "I am ten minutes late.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-3-5",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "pl": "Czy jesteś gotowy?",
+    "accept": ["Jesi li gotova?"],
+    "text": "Jesi li gotov?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-12-3-5-en", "text": "Are you ready?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-3-6",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "pl": "Zaraz tam będę.",
+    "text": "Uskoro sam tamo.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-12-3-6-en",
+      "text": "I will be there soon.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-3-7",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "pl": "Miejsce jest wolne.",
+    "text": "Mjesto je slobodno.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-12-3-7-en", "text": "The seat is free.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-4-1",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "pl": "Dzisiaj świętujemy urodziny.",
+    "text": "Danas slavimo rođendan.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-12-4-1-en",
+      "text": "Today we are celebrating a birthday.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-4-2",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "pl": "Wszystkiego najlepszego z okazji urodzin!",
+    "text": "Sretan rođendan!",
+    "author": "LinguaApp",
+    "en": { "id": "hr-12-4-2-en", "text": "Happy birthday!", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-4-3",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "pl": "Przyniosę tort.",
+    "accept": ["Ja ću donijeti tortu."],
+    "text": "Donijet ću tortu.",
+    "author": "LinguaApp",
+    "en": { "id": "hr-12-4-3-en", "text": "I will bring a cake.", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-4-4",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "pl": "Poproszę kieliszek wina.",
+    "accept": ["Čašu vina, molim."],
+    "text": "Molim čašu vina.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-12-4-4-en",
+      "text": "A glass of wine, please.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-4-5",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "pl": "Czy chcesz piwo?",
+    "accept": ["Da li želiš pivo?"],
+    "text": "Želiš li pivo?",
+    "author": "LinguaApp",
+    "en": { "id": "hr-12-4-5-en", "text": "Do you want a beer?", "author": "LinguaApp" },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-4-6",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "pl": "Mój sąsiad ma psa.",
+    "text": "Moj susjed ima psa.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-12-4-6-en",
+      "text": "My neighbour has a dog.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
+  },
+  {
+    "id": "hr-12-4-7",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "pl": "Tort jest bardzo dobry.",
+    "accept": ["Torta je jako dobra."],
+    "text": "Torta je vrlo dobra.",
+    "author": "LinguaApp",
+    "en": {
+      "id": "hr-12-4-7-en",
+      "text": "The cake is very good.",
+      "author": "LinguaApp"
+    },
+    "source": "linguaapp"
   }
 ]

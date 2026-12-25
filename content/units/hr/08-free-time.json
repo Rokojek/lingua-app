@@ -1,0 +1,294 @@
+{
+  "slug": "free-time",
+  "position": 8,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Free time",
+    "pl": "Wolny czas"
+  },
+  "grammarNote": {
+    "en": "## I like doing it\n\nAfter **voljeti** use the dictionary form of the verb: *Volim plesati* (I like dancing), *Voliš li kuhati?* (Do you like cooking?).\n\n## We do it\n\nFor *we* the ending is **-mo**: *gledamo* (we watch), *igramo* (we play), *idemo* (we go).\n\n## Drawing a dog, drawing a bridge\n\nMasculine people and animals add -a: *crtam psa* (I am drawing a dog). Things stay the same: *crtam most* (I am drawing a bridge).",
+    "pl": "## Lubię to robić\n\nPo **voljeti** wstaw czasownik ze słownika: *Volim plesati* (Lubię tańczyć), *Voliš li kuhati?* (Czy lubisz gotować?).\n\n## My robimy\n\nDla „my” końcówka to **-mo**: *gledamo* (oglądamy), *igramo* (gramy), *idemo* (idziemy).\n\n## Rysuję psa, ale rysuję most\n\nMęskie osoby i zwierzęta dostają -a: *crtam psa*. Rzeczy zostają bez zmian: *crtam most*. Tak samo jak po polsku.\n\n## Uwaga na słowa, które mylą\n\n- **poklon** to prezent\n- **zabava** to impreza\n- **vrijeme** to czas i pogoda"
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "Music and films",
+        "pl": "Muzyka i filmy"
+      },
+      "words": [
+        {
+          "lemma": "glazba",
+          "pos": "noun",
+          "translation": {
+            "en": "music",
+            "pl": "muzyka"
+          },
+          "accept": ["muzika"],
+          "image": true
+        },
+        {
+          "lemma": "film",
+          "pos": "noun",
+          "translation": {
+            "en": "film",
+            "pl": "film"
+          }
+        },
+        {
+          "lemma": "pjesma",
+          "pos": "noun",
+          "translation": {
+            "en": "song, poem",
+            "pl": "piosenka, wiersz"
+          }
+        },
+        {
+          "lemma": "igra",
+          "pos": "noun",
+          "translation": {
+            "en": "game",
+            "pl": "gra, zabawa"
+          },
+          "image": true
+        },
+        {
+          "lemma": "gledati",
+          "pos": "verb",
+          "translation": {
+            "en": "to watch",
+            "pl": "patrzeć, oglądać"
+          }
+        },
+        {
+          "lemma": "igrati",
+          "pos": "verb",
+          "translation": {
+            "en": "to play",
+            "pl": "grać"
+          }
+        },
+        {
+          "lemma": "zanimljiv",
+          "pos": "adj",
+          "translation": {
+            "en": "interesting",
+            "pl": "ciekawy"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Sport",
+        "pl": "Sport"
+      },
+      "words": [
+        {
+          "lemma": "nogomet",
+          "pos": "noun",
+          "translation": {
+            "en": "football",
+            "pl": "piłka nożna"
+          },
+          "image": true
+        },
+        {
+          "lemma": "lopta",
+          "pos": "noun",
+          "translation": {
+            "en": "ball",
+            "pl": "piłka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "plivati",
+          "pos": "verb",
+          "translation": {
+            "en": "to swim",
+            "pl": "pływać"
+          },
+          "image": true
+        },
+        {
+          "lemma": "trčati",
+          "pos": "verb",
+          "translation": {
+            "en": "to run",
+            "pl": "biegać"
+          },
+          "image": true
+        },
+        {
+          "lemma": "bicikl",
+          "pos": "noun",
+          "translation": {
+            "en": "bicycle",
+            "pl": "rower"
+          },
+          "image": true
+        },
+        {
+          "lemma": "voziti",
+          "pos": "verb",
+          "translation": {
+            "en": "to drive, to ride",
+            "pl": "prowadzić, jeździć"
+          }
+        },
+        {
+          "lemma": "sport",
+          "pos": "noun",
+          "translation": {
+            "en": "sport",
+            "pl": "sport"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "With friends",
+        "pl": "Ze znajomymi"
+      },
+      "words": [
+        {
+          "lemma": "kino",
+          "pos": "noun",
+          "translation": {
+            "en": "cinema",
+            "pl": "kino"
+          },
+          "image": true
+        },
+        {
+          "lemma": "zabava",
+          "pos": "noun",
+          "translation": {
+            "en": "party",
+            "pl": "impreza"
+          },
+          "image": true
+        },
+        {
+          "lemma": "poklon",
+          "pos": "noun",
+          "translation": {
+            "en": "present, gift",
+            "pl": "prezent"
+          },
+          "tip": {
+            "pl": "Nie pokłon! Poklon to prezent."
+          },
+          "gender": "m",
+          "image": true
+        },
+        {
+          "lemma": "rođendan",
+          "pos": "noun",
+          "translation": {
+            "en": "birthday",
+            "pl": "urodziny"
+          },
+          "image": true
+        },
+        {
+          "lemma": "pjevati",
+          "pos": "verb",
+          "translation": {
+            "en": "to sing",
+            "pl": "śpiewać"
+          },
+          "image": true
+        },
+        {
+          "lemma": "plesati",
+          "pos": "verb",
+          "translation": {
+            "en": "to dance",
+            "pl": "tańczyć"
+          },
+          "image": true
+        },
+        {
+          "lemma": "često",
+          "pos": "adv",
+          "translation": {
+            "en": "often",
+            "pl": "często"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "My hobby",
+        "pl": "Moje hobby"
+      },
+      "words": [
+        {
+          "lemma": "kuhati",
+          "pos": "verb",
+          "translation": {
+            "en": "to cook",
+            "pl": "gotować"
+          },
+          "image": true
+        },
+        {
+          "lemma": "crtati",
+          "pos": "verb",
+          "translation": {
+            "en": "to draw",
+            "pl": "rysować"
+          },
+          "image": true
+        },
+        {
+          "lemma": "slika",
+          "pos": "noun",
+          "translation": {
+            "en": "picture",
+            "pl": "obraz, zdjęcie"
+          },
+          "image": true
+        },
+        {
+          "lemma": "vrt",
+          "pos": "noun",
+          "translation": {
+            "en": "garden",
+            "pl": "ogród"
+          },
+          "image": true
+        },
+        {
+          "lemma": "cvijet",
+          "pos": "noun",
+          "translation": {
+            "en": "flower",
+            "pl": "kwiat"
+          },
+          "image": true
+        },
+        {
+          "lemma": "slobodan",
+          "pos": "adj",
+          "translation": {
+            "en": "free",
+            "pl": "wolny"
+          }
+        },
+        {
+          "lemma": "vrijeme",
+          "pos": "noun",
+          "translation": {
+            "en": "time, weather",
+            "pl": "czas, pogoda"
+          }
+        }
+      ]
+    }
+  ]
+}

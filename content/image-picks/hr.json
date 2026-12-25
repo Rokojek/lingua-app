@@ -70,13 +70,48 @@
     "id": 4868160,
     "notWith": ["voda"]
   },
-  { "lemma": "kruh", "pos": "noun", "query": "bread loaf", "id": 9865309 },
-  { "lemma": "voda", "pos": "noun", "query": "glass of water", "id": 2032980 },
-  { "lemma": "mlijeko", "pos": "noun", "query": "glass milk", "id": 2474993 },
-  { "lemma": "kava", "pos": "noun", "query": "coffee cup", "id": 2714970 },
-  { "lemma": "čaj", "pos": "noun", "query": "tea cup", "id": 2325722 },
-  { "lemma": "jabuka", "pos": "noun", "query": "red apple", "id": 2788599 },
-  { "lemma": "naranča", "pos": "noun", "query": "orange fruit", "id": 1995056 },
+  {
+    "lemma": "kruh",
+    "pos": "noun",
+    "query": "bread loaf",
+    "id": 9865309
+  },
+  {
+    "lemma": "voda",
+    "pos": "noun",
+    "query": "glass of water",
+    "id": 2032980
+  },
+  {
+    "lemma": "mlijeko",
+    "pos": "noun",
+    "query": "glass milk",
+    "id": 2474993
+  },
+  {
+    "lemma": "kava",
+    "pos": "noun",
+    "query": "coffee cup",
+    "id": 2714970
+  },
+  {
+    "lemma": "čaj",
+    "pos": "noun",
+    "query": "tea cup",
+    "id": 2325722
+  },
+  {
+    "lemma": "jabuka",
+    "pos": "noun",
+    "query": "red apple",
+    "id": 2788599
+  },
+  {
+    "lemma": "naranča",
+    "pos": "noun",
+    "query": "orange fruit",
+    "id": 1995056
+  },
   {
     "lemma": "voće",
     "pos": "noun",
@@ -84,10 +119,30 @@
     "id": 4234047,
     "notWith": ["jabuka", "naranča"]
   },
-  { "lemma": "sir", "pos": "noun", "query": "cheese", "id": 10394798 },
-  { "lemma": "jaje", "pos": "noun", "query": "eggs", "id": 6035549 },
-  { "lemma": "meso", "pos": "noun", "query": "raw meat", "id": 4336736 },
-  { "lemma": "riba", "pos": "noun", "query": "cooked fish plate", "id": 4709068 },
+  {
+    "lemma": "sir",
+    "pos": "noun",
+    "query": "cheese",
+    "id": 10394798
+  },
+  {
+    "lemma": "jaje",
+    "pos": "noun",
+    "query": "eggs",
+    "id": 6035549
+  },
+  {
+    "lemma": "meso",
+    "pos": "noun",
+    "query": "raw meat",
+    "id": 4336736
+  },
+  {
+    "lemma": "riba",
+    "pos": "noun",
+    "query": "cooked fish plate",
+    "id": 4709068
+  },
   {
     "lemma": "restoran",
     "pos": "noun",
@@ -123,8 +178,18 @@
     "id": 6398107,
     "notWith": ["majka", "otac"]
   },
-  { "lemma": "majka", "pos": "noun", "query": "mother child", "id": 3046494 },
-  { "lemma": "otac", "pos": "noun", "query": "father child", "id": 1835730 },
+  {
+    "lemma": "majka",
+    "pos": "noun",
+    "query": "mother child",
+    "id": 3046494
+  },
+  {
+    "lemma": "otac",
+    "pos": "noun",
+    "query": "father child",
+    "id": 1835730
+  },
   {
     "lemma": "kuća",
     "pos": "noun",
@@ -139,7 +204,12 @@
     "id": 2788439,
     "crop": "whole"
   },
-  { "lemma": "prozor", "pos": "noun", "query": "window", "id": 2563976 },
+  {
+    "lemma": "prozor",
+    "pos": "noun",
+    "query": "window",
+    "id": 2563976
+  },
   {
     "lemma": "kuhinja",
     "pos": "noun",
@@ -161,7 +231,877 @@
     "id": 1835923,
     "notWith": ["krevet", "stolica", "stol", "prozor", "kuhinja", "vrata", "kuća"]
   },
-  { "lemma": "stolica", "pos": "noun", "query": "wooden chair", "id": 1840011 },
-  { "lemma": "pas", "pos": "noun", "query": "dog", "id": 1903313 },
-  { "lemma": "mačka", "pos": "noun", "query": "cat", "id": 8618301 }
+  {
+    "lemma": "stolica",
+    "pos": "noun",
+    "query": "wooden chair",
+    "id": 1840011
+  },
+  {
+    "lemma": "pas",
+    "pos": "noun",
+    "query": "dog",
+    "id": 1903313
+  },
+  {
+    "lemma": "mačka",
+    "pos": "noun",
+    "query": "cat",
+    "id": 8618301
+  },
+  {
+    "lemma": "sat",
+    "pos": "noun",
+    "query": "wall clock",
+    "id": 1866137
+  },
+  {
+    "lemma": "spavati",
+    "pos": "verb",
+    "query": "sleeping in bed",
+    "id": 1151351,
+    "notWith": ["djevojčica", "krevet", "soba", "umoran"]
+  },
+  {
+    "lemma": "čitati",
+    "pos": "verb",
+    "query": "person reading book",
+    "id": 2178586,
+    "notWith": ["knjiga", "žena", "park", "vrt"]
+  },
+  {
+    "lemma": "škola",
+    "pos": "noun",
+    "query": "pupils in class teacher",
+    "id": 4784917,
+    "notWith": ["učitelj", "student", "djevojčica", "čitati", "pisati"]
+  },
+  {
+    "lemma": "grad",
+    "pos": "noun",
+    "query": "city skyline",
+    "id": 1777986,
+    "notWith": ["ulica", "trg", "trgovina", "hotel", "kuća"]
+  },
+  {
+    "lemma": "ulica",
+    "pos": "noun",
+    "query": "old town street",
+    "id": 6881040,
+    "notWith": ["trg", "kuća", "crkva"]
+  },
+  {
+    "lemma": "trg",
+    "pos": "noun",
+    "query": "town square",
+    "id": 6994803,
+    "notWith": ["kuća", "crkva", "hotel", "park"]
+  },
+  {
+    "lemma": "trgovina",
+    "pos": "noun",
+    "query": "store shelves",
+    "id": 1232944,
+    "notWith": ["kupovati", "voće", "povrće"]
+  },
+  {
+    "lemma": "ljekarna",
+    "pos": "noun",
+    "query": "pharmacy shop sign",
+    "id": 254578,
+    "notWith": ["trgovina"]
+  },
+  {
+    "lemma": "crkva",
+    "pos": "noun",
+    "query": "church building",
+    "id": 4964183,
+    "notWith": ["kuća"]
+  },
+  {
+    "lemma": "most",
+    "pos": "noun",
+    "query": "bridge river",
+    "id": 8487906
+  },
+  {
+    "lemma": "karta",
+    "pos": "noun",
+    "query": "city map paper",
+    "id": 4152197
+  },
+  {
+    "lemma": "hotel",
+    "pos": "noun",
+    "query": "hotel building",
+    "id": 66789,
+    "notWith": ["kuća", "restoran", "prozor", "vrata"]
+  },
+  {
+    "lemma": "muzej",
+    "pos": "noun",
+    "query": "museum gallery",
+    "id": 2590655,
+    "notWith": ["slika"]
+  },
+  {
+    "lemma": "park",
+    "pos": "noun",
+    "query": "city park lawn trees people",
+    "id": 2606317,
+    "notWith": ["drvo", "vrt", "prijatelj", "šuma"]
+  },
+  {
+    "lemma": "otvoren",
+    "pos": "adj",
+    "query": "open sign",
+    "id": 8032702
+  },
+  {
+    "lemma": "zatvoren",
+    "pos": "adj",
+    "query": "closed sign",
+    "id": 4793176
+  },
+  {
+    "lemma": "novac",
+    "pos": "noun",
+    "query": "euro banknotes",
+    "id": 1005464,
+    "notWith": ["euro"]
+  },
+  {
+    "lemma": "euro",
+    "pos": "noun",
+    "query": "euro coin",
+    "id": 400249
+  },
+  {
+    "lemma": "majica",
+    "pos": "noun",
+    "query": "t-shirt",
+    "id": 1278404,
+    "notWith": ["bijel", "muškarac"]
+  },
+  {
+    "lemma": "hlače",
+    "pos": "noun",
+    "query": "jeans hanging",
+    "id": 4014385
+  },
+  {
+    "lemma": "haljina",
+    "pos": "noun",
+    "query": "red dress woman",
+    "id": 1784755,
+    "notWith": [
+      "žena",
+      "majka",
+      "prijatelj",
+      "sretan",
+      "student",
+      "djevojčica",
+      "park",
+      "vrt"
+    ]
+  },
+  {
+    "lemma": "cipela",
+    "pos": "noun",
+    "query": "shoes",
+    "id": 4655403
+  },
+  {
+    "lemma": "kaput",
+    "pos": "noun",
+    "query": "trench coat man",
+    "id": 3954232,
+    "notWith": ["žena", "torba", "hodati", "ulica", "grad", "turist"]
+  },
+  {
+    "lemma": "kapa",
+    "pos": "noun",
+    "query": "winter hat beanie",
+    "id": 5943325,
+    "notWith": ["djevojčica", "dječak"]
+  },
+  {
+    "lemma": "crven",
+    "pos": "adj",
+    "query": "red wall texture",
+    "id": 1108405
+  },
+  {
+    "lemma": "plav",
+    "pos": "adj",
+    "query": "blue paint background",
+    "id": 2917553
+  },
+  {
+    "lemma": "zelen",
+    "pos": "adj",
+    "query": "green background",
+    "id": 176722,
+    "notWith": ["drvo"]
+  },
+  {
+    "lemma": "žut",
+    "pos": "adj",
+    "query": "yellow wall texture",
+    "id": 1845394
+  },
+  {
+    "lemma": "crn",
+    "pos": "adj",
+    "query": "black background plain dark",
+    "id": 932213
+  },
+  {
+    "lemma": "bijel",
+    "pos": "adj",
+    "query": "white wall texture",
+    "id": 2068283
+  },
+  {
+    "lemma": "boja",
+    "pos": "noun",
+    "query": "colored pencils",
+    "id": 179167,
+    "notWith": ["crven", "plav", "zelen", "žut", "olovka", "crtati"]
+  },
+  {
+    "lemma": "kupovati",
+    "pos": "verb",
+    "query": "shopping woman bags",
+    "id": 2581913,
+    "notWith": ["torba", "žena"]
+  },
+  {
+    "lemma": "torba",
+    "pos": "noun",
+    "query": "leather handbag women purse",
+    "id": 2472101,
+    "notWith": ["žut"]
+  },
+  {
+    "lemma": "učitelj",
+    "pos": "noun",
+    "query": "teacher blackboard",
+    "id": 4444443,
+    "notWith": ["muškarac", "student", "otac"]
+  },
+  {
+    "lemma": "knjiga",
+    "pos": "noun",
+    "query": "book",
+    "id": 1868068
+  },
+  {
+    "lemma": "bilježnica",
+    "pos": "noun",
+    "query": "notebook blank",
+    "id": 2850091,
+    "notWith": ["knjiga", "pisati"]
+  },
+  {
+    "lemma": "olovka",
+    "pos": "noun",
+    "query": "pencil graphite sharpened",
+    "id": 1209528,
+    "notWith": ["pisati", "crtati"]
+  },
+  {
+    "lemma": "liječnik",
+    "pos": "noun",
+    "query": "doctor stethoscope",
+    "id": 2141808,
+    "notWith": ["žena", "majka", "prijatelj", "sretan", "student", "djevojčica"]
+  },
+  {
+    "lemma": "konobar",
+    "pos": "noun",
+    "query": "waiter",
+    "id": 939434,
+    "notWith": ["restoran", "večera", "jesti"]
+  },
+  {
+    "lemma": "kuhar",
+    "pos": "noun",
+    "query": "chef man cooking restaurant",
+    "id": 7636393,
+    "notWith": ["muškarac", "kruh", "restoran", "kuhinja", "večera", "jesti", "kuhati"]
+  },
+  {
+    "lemma": "vozač",
+    "pos": "noun",
+    "query": "driver steering wheel",
+    "id": 1876726,
+    "notWith": ["muškarac", "sretan", "auto", "otac"]
+  },
+  {
+    "lemma": "ured",
+    "pos": "noun",
+    "query": "office workspace interior",
+    "id": 730681,
+    "notWith": ["računalo", "sastanak", "soba", "stol"]
+  },
+  {
+    "lemma": "bolnica",
+    "pos": "noun",
+    "query": "hospital bed room",
+    "id": 1802680,
+    "notWith": ["krevet", "soba", "liječnik"]
+  },
+  {
+    "lemma": "pisati",
+    "pos": "verb",
+    "query": "writing hand",
+    "id": 593333,
+    "notWith": ["muškarac"]
+  },
+  {
+    "lemma": "slušati",
+    "pos": "verb",
+    "query": "listening headphones",
+    "id": 977020,
+    "notWith": ["žena", "majka", "prijatelj", "sretan", "student", "djevojčica", "glazba"]
+  },
+  {
+    "lemma": "računalo",
+    "pos": "noun",
+    "query": "office desks",
+    "id": 1868496
+  },
+  {
+    "lemma": "telefon",
+    "pos": "noun",
+    "query": "smartphone",
+    "id": 410324
+  },
+  {
+    "lemma": "sastanak",
+    "pos": "noun",
+    "query": "business meeting",
+    "id": 1979261,
+    "notWith": ["muškarac", "žena", "prijatelj", "računalo"]
+  },
+  {
+    "lemma": "glazba",
+    "pos": "noun",
+    "query": "sheet music",
+    "id": 8413277
+  },
+  {
+    "lemma": "igra",
+    "pos": "noun",
+    "query": "board game",
+    "id": 1744790
+  },
+  {
+    "lemma": "nogomet",
+    "pos": "noun",
+    "query": "soccer players",
+    "id": 7056003,
+    "notWith": ["lopta", "dječak", "trčati"]
+  },
+  {
+    "lemma": "lopta",
+    "pos": "noun",
+    "query": "beach ball colorful",
+    "id": 2469218
+  },
+  {
+    "lemma": "plivati",
+    "pos": "verb",
+    "query": "swimming pool swimmer",
+    "id": 78112,
+    "notWith": ["voda"]
+  },
+  {
+    "lemma": "trčati",
+    "pos": "verb",
+    "query": "running jogging",
+    "id": 1822459,
+    "notWith": ["žena", "hodati", "djevojčica"]
+  },
+  {
+    "lemma": "bicikl",
+    "pos": "noun",
+    "query": "bicycle",
+    "id": 1834265
+  },
+  {
+    "lemma": "kino",
+    "pos": "noun",
+    "query": "cinema",
+    "id": 8569119
+  },
+  {
+    "lemma": "zabava",
+    "pos": "noun",
+    "query": "party people",
+    "id": 206740,
+    "notWith": ["plesati", "prijatelj", "pjevati", "slaviti"]
+  },
+  {
+    "lemma": "poklon",
+    "pos": "noun",
+    "query": "gift box",
+    "id": 4663231
+  },
+  {
+    "lemma": "rođendan",
+    "pos": "noun",
+    "query": "birthday candles",
+    "id": 1114056,
+    "notWith": ["torta", "zabava", "slaviti"]
+  },
+  {
+    "lemma": "pjevati",
+    "pos": "verb",
+    "query": "woman singing",
+    "id": 1047531,
+    "notWith": ["žena", "majka", "prijatelj", "sretan", "student", "djevojčica", "glazba"]
+  },
+  {
+    "lemma": "plesati",
+    "pos": "verb",
+    "query": "dancers dancing tango",
+    "id": 4929734,
+    "notWith": ["muškarac", "žena", "haljina", "crven"]
+  },
+  {
+    "lemma": "kuhati",
+    "pos": "verb",
+    "query": "woman cooking kitchen",
+    "id": 5509156,
+    "notWith": ["žena", "kuhinja", "majka", "večera"]
+  },
+  {
+    "lemma": "crtati",
+    "pos": "verb",
+    "query": "child drawing",
+    "id": 2009817,
+    "notWith": ["dječak", "djevojčica", "boja", "škola"]
+  },
+  {
+    "lemma": "slika",
+    "pos": "noun",
+    "query": "painting frame",
+    "id": 2901057,
+    "notWith": ["drvo", "šuma"]
+  },
+  {
+    "lemma": "vrt",
+    "pos": "noun",
+    "query": "garden landscaping path",
+    "id": 2289978,
+    "notWith": ["cvijet", "proljeće", "drvo"]
+  },
+  {
+    "lemma": "cvijet",
+    "pos": "noun",
+    "query": "flower",
+    "id": 1642461,
+    "notWith": ["proljeće"]
+  },
+  {
+    "lemma": "sunce",
+    "pos": "noun",
+    "query": "bright sun blue sky",
+    "id": 3588618,
+    "notWith": ["nebo", "plav", "ljeto"]
+  },
+  {
+    "lemma": "kiša",
+    "pos": "noun",
+    "query": "rain",
+    "id": 84648,
+    "notWith": ["ulica", "kišobran"]
+  },
+  {
+    "lemma": "snijeg",
+    "pos": "noun",
+    "query": "snow covered field",
+    "id": 6860680,
+    "notWith": ["zima"]
+  },
+  {
+    "lemma": "vjetar",
+    "pos": "noun",
+    "query": "wind trees",
+    "id": 4191369,
+    "notWith": ["drvo", "plaža", "nebo"]
+  },
+  {
+    "lemma": "proljeće",
+    "pos": "noun",
+    "query": "spring blossom",
+    "id": 1225186,
+    "notWith": ["drvo", "nebo"]
+  },
+  {
+    "lemma": "ljeto",
+    "pos": "noun",
+    "query": "summer vacation beach sunglasses",
+    "id": 1283872,
+    "notWith": ["sunce", "plaža", "more"]
+  },
+  {
+    "lemma": "jesen",
+    "pos": "noun",
+    "query": "park bench path",
+    "id": 560435,
+    "notWith": ["park", "drvo", "šuma"]
+  },
+  {
+    "lemma": "zima",
+    "pos": "noun",
+    "query": "winter landscape",
+    "id": 9554107,
+    "notWith": ["šuma", "drvo"]
+  },
+  {
+    "lemma": "mjesec",
+    "pos": "noun",
+    "query": "full moon",
+    "id": 1869760
+  },
+  {
+    "lemma": "more",
+    "pos": "noun",
+    "query": "sea waves",
+    "id": 3473335,
+    "notWith": ["plaža", "otok", "voda"]
+  },
+  {
+    "lemma": "planina",
+    "pos": "noun",
+    "query": "mountain peak",
+    "id": 8568913,
+    "notWith": ["snijeg", "zima", "nebo"]
+  },
+  {
+    "lemma": "rijeka",
+    "pos": "noun",
+    "query": "river",
+    "id": 6918707,
+    "notWith": ["jezero", "planina"]
+  },
+  {
+    "lemma": "jezero",
+    "pos": "noun",
+    "query": "lake",
+    "id": 5337646,
+    "notWith": ["planina", "more", "voda", "rijeka"]
+  },
+  {
+    "lemma": "šuma",
+    "pos": "noun",
+    "query": "forest",
+    "id": 3410836,
+    "notWith": ["drvo"]
+  },
+  {
+    "lemma": "otok",
+    "pos": "noun",
+    "query": "island aerial",
+    "id": 5074304,
+    "notWith": ["more", "plaža", "jezero"]
+  },
+  {
+    "lemma": "drvo",
+    "pos": "noun",
+    "query": "lonely tree",
+    "id": 10293271,
+    "notWith": ["nebo"]
+  },
+  {
+    "lemma": "kišobran",
+    "pos": "noun",
+    "query": "umbrella rain person",
+    "id": 3518956,
+    "notWith": ["muškarac"]
+  },
+  {
+    "lemma": "nebo",
+    "pos": "noun",
+    "query": "blue sky clouds",
+    "id": 49520,
+    "notWith": ["plav"]
+  },
+  {
+    "lemma": "zvijezda",
+    "pos": "noun",
+    "query": "stars night sky milky way",
+    "id": 2695569
+  },
+  {
+    "lemma": "sladoled",
+    "pos": "noun",
+    "query": "ice cream cone",
+    "id": 926426
+  },
+  {
+    "lemma": "oko",
+    "pos": "noun",
+    "query": "eye close up",
+    "id": 6186141
+  },
+  {
+    "lemma": "uho",
+    "pos": "noun",
+    "query": "human ear",
+    "id": 3971050
+  },
+  {
+    "lemma": "nos",
+    "pos": "noun",
+    "query": "woman face nose close",
+    "id": 454564,
+    "notWith": ["oko", "usta", "sretan", "žena"]
+  },
+  {
+    "lemma": "usta",
+    "pos": "noun",
+    "query": "lips mouth",
+    "id": 1690875,
+    "notWith": ["zub"]
+  },
+  {
+    "lemma": "ruka",
+    "pos": "noun",
+    "query": "open hand fingers",
+    "id": 10476543
+  },
+  {
+    "lemma": "noga",
+    "pos": "noun",
+    "query": "legs",
+    "id": 2343558,
+    "notWith": ["trčati", "hodati"]
+  },
+  {
+    "lemma": "bolestan",
+    "pos": "adj",
+    "query": "sick woman tissue flu",
+    "id": 4923113,
+    "notWith": ["žena", "umoran", "temperatura"]
+  },
+  {
+    "lemma": "temperatura",
+    "pos": "noun",
+    "query": "fever thermometer",
+    "id": 3656065,
+    "notWith": ["tableta", "ruka"]
+  },
+  {
+    "lemma": "trbuh",
+    "pos": "noun",
+    "query": "belly abdomen",
+    "id": 5308379,
+    "notWith": ["ruka", "žena"]
+  },
+  {
+    "lemma": "zub",
+    "pos": "noun",
+    "query": "teeth",
+    "id": 1743981
+  },
+  {
+    "lemma": "tableta",
+    "pos": "noun",
+    "query": "pills",
+    "id": 8287535
+  },
+  {
+    "lemma": "povrće",
+    "pos": "noun",
+    "query": "vegetables",
+    "id": 1584999
+  },
+  {
+    "lemma": "hodati",
+    "pos": "verb",
+    "query": "walking hiking",
+    "id": 455338,
+    "notWith": ["muškarac", "turist", "planina"]
+  },
+  {
+    "lemma": "šećer",
+    "pos": "noun",
+    "query": "sugar cubes",
+    "id": 548647
+  },
+  {
+    "lemma": "srce",
+    "pos": "noun",
+    "query": "red heart love symbol",
+    "id": 3085515
+  },
+  {
+    "lemma": "vlak",
+    "pos": "noun",
+    "query": "train",
+    "id": 797072,
+    "notWith": ["kolodvor"]
+  },
+  {
+    "lemma": "autobus",
+    "pos": "noun",
+    "query": "city bus street",
+    "id": 435584,
+    "notWith": ["stanica", "auto"]
+  },
+  {
+    "lemma": "auto",
+    "pos": "noun",
+    "query": "car",
+    "id": 5190050
+  },
+  {
+    "lemma": "avion",
+    "pos": "noun",
+    "query": "airplane",
+    "id": 8607152
+  },
+  {
+    "lemma": "brod",
+    "pos": "noun",
+    "query": "ship",
+    "id": 1578528
+  },
+  {
+    "lemma": "kolodvor",
+    "pos": "noun",
+    "query": "train station platform",
+    "id": 5477042,
+    "notWith": ["vlak"]
+  },
+  {
+    "lemma": "stanica",
+    "pos": "noun",
+    "query": "bus stop",
+    "id": 72171,
+    "notWith": ["žena"]
+  },
+  {
+    "lemma": "putovnica",
+    "pos": "noun",
+    "query": "passport",
+    "id": 2642170,
+    "notWith": ["karta"]
+  },
+  {
+    "lemma": "kofer",
+    "pos": "noun",
+    "query": "suitcase",
+    "id": 1149289,
+    "notWith": ["turist"]
+  },
+  {
+    "lemma": "ključ",
+    "pos": "noun",
+    "query": "door key lock",
+    "id": 2148476
+  },
+  {
+    "lemma": "kupaonica",
+    "pos": "noun",
+    "query": "bathroom",
+    "id": 6799917,
+    "notWith": ["soba", "tuš"]
+  },
+  {
+    "lemma": "ručnik",
+    "pos": "noun",
+    "query": "towels",
+    "id": 8688401,
+    "notWith": ["kupaonica"]
+  },
+  {
+    "lemma": "tuš",
+    "pos": "noun",
+    "query": "shower bathroom water",
+    "id": 2192
+  },
+  {
+    "lemma": "dizalo",
+    "pos": "noun",
+    "query": "elevator doors",
+    "id": 939515
+  },
+  {
+    "lemma": "plaža",
+    "pos": "noun",
+    "query": "beach sand",
+    "id": 6292382,
+    "notWith": ["nebo"]
+  },
+  {
+    "lemma": "turist",
+    "pos": "noun",
+    "query": "tourist backpack",
+    "id": 3222039,
+    "notWith": [
+      "žena",
+      "majka",
+      "prijatelj",
+      "sretan",
+      "student",
+      "djevojčica",
+      "most",
+      "park",
+      "hodati"
+    ]
+  },
+  {
+    "lemma": "razglednica",
+    "pos": "noun",
+    "query": "postcard collection travel",
+    "id": 2851906,
+    "notWith": ["grad"]
+  },
+  {
+    "lemma": "fotografirati",
+    "pos": "verb",
+    "query": "photographer camera",
+    "id": 5584377,
+    "notWith": ["žena", "majka", "prijatelj", "sretan", "student", "djevojčica", "turist"]
+  },
+  {
+    "lemma": "torta",
+    "pos": "noun",
+    "query": "cake",
+    "id": 8233676,
+    "notWith": ["voće"]
+  },
+  {
+    "lemma": "vino",
+    "pos": "noun",
+    "query": "red wine",
+    "id": 3077869,
+    "notWith": ["piti", "čaša", "slaviti"]
+  },
+  {
+    "lemma": "pivo",
+    "pos": "noun",
+    "query": "beer glass",
+    "id": 2439237,
+    "notWith": ["piti", "čaša"]
+  },
+  {
+    "lemma": "čaša",
+    "pos": "noun",
+    "query": "drinking glasses kitchen",
+    "id": 1230651,
+    "notWith": ["voda", "piti"]
+  },
+  {
+    "lemma": "slaviti",
+    "pos": "verb",
+    "query": "friends toasting glasses",
+    "id": 6002736,
+    "notWith": ["piti", "prijatelj"]
+  }
 ]

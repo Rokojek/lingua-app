@@ -1,0 +1,289 @@
+{
+  "slug": "shopping-and-clothes",
+  "position": 6,
+  "cefrLevel": "A1",
+  "title": {
+    "en": "Shopping and clothes",
+    "pl": "Zakupy i ubrania"
+  },
+  "grammarNote": {
+    "en": "## How much is it?\n\n*¿Cuánto cuest**a** el café?* (one thing), *¿Cuánto cuest**an** los zapatos?* (many things).\n\n## Colours and other adjectives\n\nThey stand after the noun and match it:\n\n|  | one | many |\n|---|---|---|\n| masculine | zapato negr**o** | zapatos negr**os** |\n| feminine | gorra negr**a** | gorras negr**as** |\n\n**Verde** and **azul** are the same for both genders: *una gorra verde*. For many things: *verdes*, *azules*.",
+    "pl": "## Ile to kosztuje?\n\n*¿Cuánto cuest**a** el café?* (jedna rzecz), *¿Cuánto cuest**an** los zapatos?* (kilka rzeczy).\n\n## Kolory i inne przymiotniki\n\nStoją po rzeczowniku i pasują do niego:\n\n|  | jeden | kilka |\n|---|---|---|\n| męski | zapato negr**o** | zapatos negr**os** |\n| żeński | gorra negr**a** | gorras negr**as** |\n\n**Verde** i **azul** nie zmieniają się w rodzaju żeńskim: *una gorra verde*. W liczbie mnogiej: *verdes*, *azules*."
+  },
+  "lessons": [
+    {
+      "title": {
+        "en": "How much is it?",
+        "pl": "Ile to kosztuje?"
+      },
+      "words": [
+        {
+          "lemma": "costar",
+          "pos": "verb",
+          "translation": {
+            "en": "to cost",
+            "pl": "kosztować"
+          }
+        },
+        {
+          "lemma": "cuánto",
+          "pos": "adv",
+          "translation": {
+            "en": "how much",
+            "pl": "ile"
+          }
+        },
+        {
+          "lemma": "dinero",
+          "pos": "noun",
+          "translation": {
+            "en": "money",
+            "pl": "pieniądze"
+          },
+          "image": true
+        },
+        {
+          "lemma": "euro",
+          "pos": "noun",
+          "translation": {
+            "en": "euro",
+            "pl": "euro"
+          },
+          "image": true
+        },
+        {
+          "lemma": "caro",
+          "pos": "adj",
+          "translation": {
+            "en": "expensive",
+            "pl": "drogi"
+          }
+        },
+        {
+          "lemma": "barato",
+          "pos": "adj",
+          "translation": {
+            "en": "cheap",
+            "pl": "tani"
+          }
+        },
+        {
+          "lemma": "necesitar",
+          "pos": "verb",
+          "translation": {
+            "en": "to need",
+            "pl": "potrzebować"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Clothes",
+        "pl": "Ubrania"
+      },
+      "words": [
+        {
+          "lemma": "camiseta",
+          "pos": "noun",
+          "translation": {
+            "en": "T-shirt",
+            "pl": "koszulka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "pantalón",
+          "pos": "noun",
+          "translation": {
+            "en": "trousers",
+            "pl": "spodnie"
+          },
+          "image": true
+        },
+        {
+          "lemma": "vestido",
+          "pos": "noun",
+          "translation": {
+            "en": "dress",
+            "pl": "sukienka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "zapato",
+          "pos": "noun",
+          "translation": {
+            "en": "shoe",
+            "pl": "but"
+          },
+          "image": true
+        },
+        {
+          "lemma": "abrigo",
+          "pos": "noun",
+          "translation": {
+            "en": "coat",
+            "pl": "płaszcz"
+          },
+          "image": true
+        },
+        {
+          "lemma": "gorra",
+          "pos": "noun",
+          "translation": {
+            "en": "cap",
+            "pl": "czapka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "llevar",
+          "pos": "verb",
+          "translation": {
+            "en": "to wear, to carry",
+            "pl": "nosić"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Colours",
+        "pl": "Kolory"
+      },
+      "words": [
+        {
+          "lemma": "rojo",
+          "pos": "adj",
+          "translation": {
+            "en": "red",
+            "pl": "czerwony"
+          },
+          "image": true
+        },
+        {
+          "lemma": "azul",
+          "pos": "adj",
+          "translation": {
+            "en": "blue",
+            "pl": "niebieski"
+          },
+          "image": true
+        },
+        {
+          "lemma": "verde",
+          "pos": "adj",
+          "translation": {
+            "en": "green",
+            "pl": "zielony"
+          },
+          "image": true
+        },
+        {
+          "lemma": "amarillo",
+          "pos": "adj",
+          "translation": {
+            "en": "yellow",
+            "pl": "żółty"
+          },
+          "image": true
+        },
+        {
+          "lemma": "negro",
+          "pos": "adj",
+          "translation": {
+            "en": "black",
+            "pl": "czarny"
+          },
+          "image": true
+        },
+        {
+          "lemma": "blanco",
+          "pos": "adj",
+          "translation": {
+            "en": "white",
+            "pl": "biały"
+          },
+          "image": true
+        },
+        {
+          "lemma": "color",
+          "pos": "noun",
+          "translation": {
+            "en": "colour",
+            "pl": "kolor"
+          },
+          "image": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "In the shop",
+        "pl": "W sklepie"
+      },
+      "words": [
+        {
+          "lemma": "comprar",
+          "pos": "verb",
+          "translation": {
+            "en": "to buy",
+            "pl": "kupować"
+          },
+          "image": true
+        },
+        {
+          "lemma": "talla",
+          "pos": "noun",
+          "translation": {
+            "en": "size",
+            "pl": "rozmiar"
+          }
+        },
+        {
+          "lemma": "bolso",
+          "pos": "noun",
+          "translation": {
+            "en": "handbag",
+            "pl": "torebka"
+          },
+          "image": true
+        },
+        {
+          "lemma": "nuevo",
+          "pos": "adj",
+          "translation": {
+            "en": "new",
+            "pl": "nowy"
+          }
+        },
+        {
+          "lemma": "viejo",
+          "pos": "adj",
+          "translation": {
+            "en": "old",
+            "pl": "stary"
+          }
+        },
+        {
+          "lemma": "bonito",
+          "pos": "adj",
+          "translation": {
+            "en": "pretty",
+            "pl": "ładny"
+          }
+        },
+        {
+          "lemma": "solo",
+          "pos": "adv",
+          "translation": {
+            "en": "only",
+            "pl": "tylko"
+          },
+          "accept": ["sólo", "solamente"]
+        }
+      ]
+    }
+  ]
+}

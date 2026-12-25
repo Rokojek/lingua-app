@@ -655,5 +655,1945 @@
     "pl": "Mój pies jest mały.",
     "en": "My dog is small.",
     "accept": ["Moj pas je malen.", "Moj je pas malen."]
+  },
+  {
+    "id": "hr-4-1-1",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "text": "Koliko je sati?",
+    "pl": "Która jest godzina?",
+    "en": "What time is it?"
+  },
+  {
+    "id": "hr-4-1-2",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "text": "Šest je sati.",
+    "pl": "Jest szósta.",
+    "en": "It is six o'clock.",
+    "accept": ["Sada je šest sati."]
+  },
+  {
+    "id": "hr-4-1-3",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "text": "Imam sedam jabuka.",
+    "pl": "Mam siedem jabłek.",
+    "en": "I have seven apples."
+  },
+  {
+    "id": "hr-4-1-4",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "text": "Večera je u osam sati.",
+    "pl": "Kolacja jest o ósmej.",
+    "en": "Dinner is at eight o'clock.",
+    "accept": ["Večera je u osam."]
+  },
+  {
+    "id": "hr-4-1-5",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "text": "Doručak je u devet sati.",
+    "pl": "Śniadanie jest o dziewiątej.",
+    "en": "Breakfast is at nine o'clock.",
+    "accept": ["Doručak je u devet."]
+  },
+  {
+    "id": "hr-4-1-6",
+    "unit": "day-and-time",
+    "lesson": 1,
+    "text": "Koliko mačaka imaš?",
+    "pl": "Ile masz kotów?",
+    "en": "How many cats do you have?",
+    "accept": ["Koliko imaš mačaka?"]
+  },
+  {
+    "id": "hr-4-2-1",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "text": "Dobro jutro!",
+    "pl": "Dzień dobry! (rano)",
+    "en": "Good morning!"
+  },
+  {
+    "id": "hr-4-2-2",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "text": "Dobra večer!",
+    "pl": "Dobry wieczór!",
+    "en": "Good evening!",
+    "accept": ["Dobar večer!"]
+  },
+  {
+    "id": "hr-4-2-3",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "text": "Dan je vruć.",
+    "pl": "Dzień jest gorący.",
+    "en": "The day is hot."
+  },
+  {
+    "id": "hr-4-2-4",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "text": "Kasno je.",
+    "pl": "Jest późno.",
+    "en": "It is late."
+  },
+  {
+    "id": "hr-4-2-5",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "text": "Rano je, nisam gladan.",
+    "pl": "Jest wcześnie, nie jestem głodny.",
+    "en": "It is early, I am not hungry.",
+    "accept": ["Rano je, nisam gladna."]
+  },
+  {
+    "id": "hr-4-2-6",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "text": "Uvijek pijem kavu.",
+    "pl": "Zawsze piję kawę.",
+    "en": "I always drink coffee.",
+    "accept": ["Ja uvijek pijem kavu."]
+  },
+  {
+    "id": "hr-4-2-7",
+    "unit": "day-and-time",
+    "lesson": 2,
+    "text": "Noć je, a mačka je u kući.",
+    "pl": "Jest noc, a kot jest w domu.",
+    "en": "It is night and the cat is in the house."
+  },
+  {
+    "id": "hr-4-3-1",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "text": "Danas je ponedjeljak.",
+    "pl": "Dzisiaj jest poniedziałek.",
+    "en": "Today is Monday."
+  },
+  {
+    "id": "hr-4-3-2",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "text": "Je li danas utorak?",
+    "pl": "Czy dzisiaj jest wtorek?",
+    "en": "Is it Tuesday today?",
+    "accept": ["Da li je danas utorak?"]
+  },
+  {
+    "id": "hr-4-3-3",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "text": "U srijedu sam umoran.",
+    "pl": "W środę jestem zmęczony.",
+    "en": "On Wednesday I am tired.",
+    "accept": ["U srijedu sam umorna."]
+  },
+  {
+    "id": "hr-4-3-4",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "text": "Danas nije četvrtak.",
+    "pl": "Dzisiaj nie jest czwartek.",
+    "en": "Today is not Thursday."
+  },
+  {
+    "id": "hr-4-3-5",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "text": "U petak jedem ribu.",
+    "pl": "W piątek jem rybę.",
+    "en": "On Friday I eat fish.",
+    "accept": ["Petkom jedem ribu."]
+  },
+  {
+    "id": "hr-4-3-6",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "text": "U subotu sam u Zagrebu.",
+    "pl": "W sobotę jestem w Zagrzebiu.",
+    "en": "On Saturday I am in Zagreb."
+  },
+  {
+    "id": "hr-4-3-7",
+    "unit": "day-and-time",
+    "lesson": 3,
+    "text": "U nedjelju imamo dobar doručak.",
+    "pl": "W niedzielę mamy dobre śniadanie.",
+    "en": "On Sunday we have a good breakfast."
+  },
+  {
+    "id": "hr-4-4-1",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "text": "Idem u školu.",
+    "pl": "Idę do szkoły.",
+    "en": "I am going to school.",
+    "accept": ["Ja idem u školu."]
+  },
+  {
+    "id": "hr-4-4-2",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "text": "Radiš li danas?",
+    "pl": "Czy dzisiaj pracujesz?",
+    "en": "Are you working today?",
+    "accept": ["Da li danas radiš?"]
+  },
+  {
+    "id": "hr-4-4-3",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "text": "Sutra ne radim.",
+    "pl": "Jutro nie pracuję.",
+    "en": "I am not working tomorrow.",
+    "accept": ["Ne radim sutra."]
+  },
+  {
+    "id": "hr-4-4-4",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "text": "Moj otac ide na posao.",
+    "pl": "Mój tata idzie do pracy.",
+    "en": "My father is going to work."
+  },
+  {
+    "id": "hr-4-4-5",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "text": "Djevojčica čita u krevetu.",
+    "pl": "Dziewczynka czyta w łóżku.",
+    "en": "The girl is reading in bed."
+  },
+  {
+    "id": "hr-4-4-6",
+    "unit": "day-and-time",
+    "lesson": 4,
+    "text": "Mačka uvijek spava.",
+    "pl": "Kot zawsze śpi.",
+    "en": "The cat is always sleeping."
+  },
+  {
+    "id": "hr-5-1-1",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "text": "Zagreb je velik grad.",
+    "pl": "Zagrzeb to duże miasto.",
+    "en": "Zagreb is a big city.",
+    "accept": ["Zagreb je veliki grad."]
+  },
+  {
+    "id": "hr-5-1-2",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "text": "Moja ulica je mala.",
+    "pl": "Moja ulica jest mała.",
+    "en": "My street is small."
+  },
+  {
+    "id": "hr-5-1-3",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "text": "Ljekarna je na trgu.",
+    "pl": "Apteka jest na placu.",
+    "en": "The pharmacy is on the square."
+  },
+  {
+    "id": "hr-5-1-4",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "text": "Gdje je most?",
+    "pl": "Gdzie jest most?",
+    "en": "Where is the bridge?"
+  },
+  {
+    "id": "hr-5-1-5",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "text": "Idem u trgovinu.",
+    "pl": "Idę do sklepu.",
+    "en": "I am going to the shop.",
+    "accept": ["Ja idem u trgovinu.", "Idem u dućan."]
+  },
+  {
+    "id": "hr-5-1-6",
+    "unit": "city-and-directions",
+    "lesson": 1,
+    "text": "Crkva je vrlo velika.",
+    "pl": "Kościół jest bardzo duży.",
+    "en": "The church is very big.",
+    "accept": ["Crkva je jako velika."]
+  },
+  {
+    "id": "hr-5-2-1",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "text": "Centar je blizu.",
+    "pl": "Centrum jest blisko.",
+    "en": "The centre is near."
+  },
+  {
+    "id": "hr-5-2-2",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "text": "Je li daleko?",
+    "pl": "Czy to daleko?",
+    "en": "Is it far?",
+    "accept": ["Da li je daleko?"]
+  },
+  {
+    "id": "hr-5-2-3",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "text": "Pas je ispred kuće.",
+    "pl": "Pies jest przed domem.",
+    "en": "The dog is in front of the house."
+  },
+  {
+    "id": "hr-5-2-4",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "text": "Trgovina je pored crkve.",
+    "pl": "Sklep jest obok kościoła.",
+    "en": "The shop is next to the church."
+  },
+  {
+    "id": "hr-5-2-5",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "text": "Mačka je iza vrata.",
+    "pl": "Kot jest za drzwiami.",
+    "en": "The cat is behind the door."
+  },
+  {
+    "id": "hr-5-2-6",
+    "unit": "city-and-directions",
+    "lesson": 2,
+    "text": "Tamo je moja škola.",
+    "pl": "Tam jest moja szkoła.",
+    "en": "My school is over there.",
+    "accept": ["Moja škola je tamo."]
+  },
+  {
+    "id": "hr-5-3-1",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "text": "Idi ravno.",
+    "pl": "Idź prosto.",
+    "en": "Go straight ahead.",
+    "accept": ["Idite ravno."]
+  },
+  {
+    "id": "hr-5-3-2",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "text": "Ljekarna je lijevo.",
+    "pl": "Apteka jest po lewej.",
+    "en": "The pharmacy is on the left."
+  },
+  {
+    "id": "hr-5-3-3",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "text": "Trg je desno, pored crkve.",
+    "pl": "Plac jest po prawej, obok kościoła.",
+    "en": "The square is on the right, next to the church."
+  },
+  {
+    "id": "hr-5-3-4",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "text": "Tražim ljekarnu.",
+    "pl": "Szukam apteki.",
+    "en": "I am looking for a pharmacy."
+  },
+  {
+    "id": "hr-5-3-5",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "text": "Ne znam put.",
+    "pl": "Nie znam drogi.",
+    "en": "I do not know the way."
+  },
+  {
+    "id": "hr-5-3-6",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "text": "Imaš li kartu?",
+    "pl": "Czy masz mapę?",
+    "en": "Do you have a map?",
+    "accept": ["Da li imaš kartu?"]
+  },
+  {
+    "id": "hr-5-3-7",
+    "unit": "city-and-directions",
+    "lesson": 3,
+    "text": "Znaš li gdje je most?",
+    "pl": "Czy wiesz, gdzie jest most?",
+    "en": "Do you know where the bridge is?",
+    "accept": ["Da li znaš gdje je most?"]
+  },
+  {
+    "id": "hr-5-4-1",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "text": "Muzej je otvoren.",
+    "pl": "Muzeum jest otwarte.",
+    "en": "The museum is open."
+  },
+  {
+    "id": "hr-5-4-2",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "text": "Banka je zatvorena.",
+    "pl": "Bank jest zamknięty.",
+    "en": "The bank is closed."
+  },
+  {
+    "id": "hr-5-4-3",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "text": "Je li trgovina otvorena?",
+    "pl": "Czy sklep jest otwarty?",
+    "en": "Is the shop open?",
+    "accept": ["Da li je trgovina otvorena?"]
+  },
+  {
+    "id": "hr-5-4-4",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "text": "Pošta je zatvorena u nedjelju.",
+    "pl": "Poczta jest zamknięta w niedzielę.",
+    "en": "The post office is closed on Sunday."
+  },
+  {
+    "id": "hr-5-4-5",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "text": "Tražim hotel u centru.",
+    "pl": "Szukam hotelu w centrum.",
+    "en": "I am looking for a hotel in the centre."
+  },
+  {
+    "id": "hr-5-4-6",
+    "unit": "city-and-directions",
+    "lesson": 4,
+    "text": "Pas je u parku.",
+    "pl": "Pies jest w parku.",
+    "en": "The dog is in the park."
+  },
+  {
+    "id": "hr-6-1-1",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "text": "Koliko košta kava?",
+    "pl": "Ile kosztuje kawa?",
+    "en": "How much does the coffee cost?"
+  },
+  {
+    "id": "hr-6-1-2",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "text": "Kava košta dva eura.",
+    "pl": "Kawa kosztuje dwa euro.",
+    "en": "The coffee costs two euros."
+  },
+  {
+    "id": "hr-6-1-3",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "text": "Riba je skupa.",
+    "pl": "Ryba jest droga.",
+    "en": "The fish is expensive."
+  },
+  {
+    "id": "hr-6-1-4",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "text": "Hotel je jeftin.",
+    "pl": "Hotel jest tani.",
+    "en": "The hotel is cheap."
+  },
+  {
+    "id": "hr-6-1-5",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "text": "Nemam novca.",
+    "pl": "Nie mam pieniędzy.",
+    "en": "I do not have money.",
+    "accept": ["Ja nemam novca.", "Nemam novac."]
+  },
+  {
+    "id": "hr-6-1-6",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "text": "Trebam kartu.",
+    "pl": "Potrzebuję mapy.",
+    "en": "I need a map.",
+    "accept": ["Treba mi karta."]
+  },
+  {
+    "id": "hr-6-1-7",
+    "unit": "shopping-and-clothes",
+    "lesson": 1,
+    "text": "Cijena je dobra.",
+    "pl": "Cena jest dobra.",
+    "en": "The price is good."
+  },
+  {
+    "id": "hr-6-2-1",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "text": "Nosim majicu i hlače.",
+    "pl": "Noszę koszulkę i spodnie.",
+    "en": "I am wearing a T-shirt and trousers."
+  },
+  {
+    "id": "hr-6-2-2",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "text": "Haljina je skupa.",
+    "pl": "Sukienka jest droga.",
+    "en": "The dress is expensive."
+  },
+  {
+    "id": "hr-6-2-3",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "text": "Tražim cipele.",
+    "pl": "Szukam butów.",
+    "en": "I am looking for shoes."
+  },
+  {
+    "id": "hr-6-2-4",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "text": "Moj kaput je velik.",
+    "pl": "Mój płaszcz jest duży.",
+    "en": "My coat is big.",
+    "accept": ["Moj kaput je veliki."]
+  },
+  {
+    "id": "hr-6-2-5",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "text": "Dječak nosi kapu.",
+    "pl": "Chłopiec nosi czapkę.",
+    "en": "The boy is wearing a cap."
+  },
+  {
+    "id": "hr-6-2-6",
+    "unit": "shopping-and-clothes",
+    "lesson": 2,
+    "text": "Gdje su moje cipele?",
+    "pl": "Gdzie są moje buty?",
+    "en": "Where are my shoes?"
+  },
+  {
+    "id": "hr-6-3-1",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "text": "Moja kapa je crvena.",
+    "pl": "Moja czapka jest czerwona.",
+    "en": "My cap is red."
+  },
+  {
+    "id": "hr-6-3-2",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "text": "Kaput je plav.",
+    "pl": "Płaszcz jest niebieski.",
+    "en": "The coat is blue."
+  },
+  {
+    "id": "hr-6-3-3",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "text": "Jabuka je zelena.",
+    "pl": "Jabłko jest zielone.",
+    "en": "The apple is green."
+  },
+  {
+    "id": "hr-6-3-4",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "text": "Sir je žut.",
+    "pl": "Ser jest żółty.",
+    "en": "The cheese is yellow."
+  },
+  {
+    "id": "hr-6-3-5",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "text": "Mačka je crna.",
+    "pl": "Kot jest czarny.",
+    "en": "The cat is black."
+  },
+  {
+    "id": "hr-6-3-6",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "text": "Nosim bijelu majicu.",
+    "pl": "Noszę białą koszulkę.",
+    "en": "I am wearing a white T-shirt."
+  },
+  {
+    "id": "hr-6-3-7",
+    "unit": "shopping-and-clothes",
+    "lesson": 3,
+    "text": "Volim zelenu boju.",
+    "pl": "Lubię zielony kolor.",
+    "en": "I like the colour green."
+  },
+  {
+    "id": "hr-6-4-1",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "text": "Kupujem novu torbu.",
+    "pl": "Kupuję nową torbę.",
+    "en": "I am buying a new bag."
+  },
+  {
+    "id": "hr-6-4-2",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "text": "Haljina je vrlo lijepa.",
+    "pl": "Sukienka jest bardzo ładna.",
+    "en": "The dress is very pretty.",
+    "accept": ["Haljina je jako lijepa."]
+  },
+  {
+    "id": "hr-6-4-3",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "text": "Moje cipele su stare.",
+    "pl": "Moje buty są stare.",
+    "en": "My shoes are old."
+  },
+  {
+    "id": "hr-6-4-4",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "text": "Imam samo pet eura.",
+    "pl": "Mam tylko pięć euro.",
+    "en": "I only have five euros."
+  },
+  {
+    "id": "hr-6-4-5",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "text": "Veličina je dobra.",
+    "pl": "Rozmiar jest dobry.",
+    "en": "The size is good."
+  },
+  {
+    "id": "hr-6-4-6",
+    "unit": "shopping-and-clothes",
+    "lesson": 4,
+    "text": "U subotu kupujem cipele.",
+    "pl": "W sobotę kupuję buty.",
+    "en": "On Saturday I am buying shoes."
+  },
+  {
+    "id": "hr-7-1-1",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "text": "Učim novi jezik.",
+    "pl": "Uczę się nowego języka.",
+    "en": "I am learning a new language."
+  },
+  {
+    "id": "hr-7-1-2",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "text": "Razumiješ li?",
+    "pl": "Czy rozumiesz?",
+    "en": "Do you understand?",
+    "accept": ["Da li razumiješ?"]
+  },
+  {
+    "id": "hr-7-1-3",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "text": "Ne razumijem.",
+    "pl": "Nie rozumiem.",
+    "en": "I do not understand.",
+    "accept": ["Ja ne razumijem."]
+  },
+  {
+    "id": "hr-7-1-4",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "text": "Knjiga je na stolu.",
+    "pl": "Książka jest na stole.",
+    "en": "The book is on the table."
+  },
+  {
+    "id": "hr-7-1-5",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "text": "Moj učitelj je dobar.",
+    "pl": "Mój nauczyciel jest dobry.",
+    "en": "My teacher is good."
+  },
+  {
+    "id": "hr-7-1-6",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "text": "Imaš li olovku?",
+    "pl": "Czy masz ołówek?",
+    "en": "Do you have a pencil?",
+    "accept": ["Da li imaš olovku?"]
+  },
+  {
+    "id": "hr-7-1-7",
+    "unit": "school-and-work",
+    "lesson": 1,
+    "text": "Bilježnica je plava.",
+    "pl": "Zeszyt jest niebieski.",
+    "en": "The notebook is blue."
+  },
+  {
+    "id": "hr-7-2-1",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "text": "Moj brat je kuhar.",
+    "pl": "Mój brat jest kucharzem.",
+    "en": "My brother is a cook."
+  },
+  {
+    "id": "hr-7-2-2",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "text": "Konobar radi u restoranu.",
+    "pl": "Kelner pracuje w restauracji.",
+    "en": "The waiter works in a restaurant."
+  },
+  {
+    "id": "hr-7-2-3",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "text": "Liječnik radi u bolnici.",
+    "pl": "Lekarz pracuje w szpitalu.",
+    "en": "The doctor works in a hospital."
+  },
+  {
+    "id": "hr-7-2-4",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "text": "Prodavač je u trgovini.",
+    "pl": "Sprzedawca jest w sklepie.",
+    "en": "The shop assistant is in the shop."
+  },
+  {
+    "id": "hr-7-2-5",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "text": "Radim u uredu.",
+    "pl": "Pracuję w biurze.",
+    "en": "I work in an office.",
+    "accept": ["Ja radim u uredu."]
+  },
+  {
+    "id": "hr-7-2-6",
+    "unit": "school-and-work",
+    "lesson": 2,
+    "text": "Nisam vozač.",
+    "pl": "Nie jestem kierowcą.",
+    "en": "I am not a driver.",
+    "accept": ["Ja nisam vozač."]
+  },
+  {
+    "id": "hr-7-3-1",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "text": "Govori polako, molim.",
+    "pl": "Mów powoli, proszę.",
+    "en": "Speak slowly, please.",
+    "accept": ["Govorite polako, molim.", "Molim, govori polako."]
+  },
+  {
+    "id": "hr-7-3-2",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "text": "Imam pitanje.",
+    "pl": "Mam pytanie.",
+    "en": "I have a question.",
+    "accept": ["Ja imam pitanje."]
+  },
+  {
+    "id": "hr-7-3-3",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "text": "Ne znam odgovor.",
+    "pl": "Nie znam odpowiedzi.",
+    "en": "I do not know the answer."
+  },
+  {
+    "id": "hr-7-3-4",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "text": "Kako se piše ta riječ?",
+    "pl": "Jak się pisze to słowo?",
+    "en": "How do you write that word?"
+  },
+  {
+    "id": "hr-7-3-5",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "text": "Učitelj govori, a student sluša.",
+    "pl": "Nauczyciel mówi, a student słucha.",
+    "en": "The teacher is speaking and the student is listening."
+  },
+  {
+    "id": "hr-7-3-6",
+    "unit": "school-and-work",
+    "lesson": 3,
+    "text": "Pišem u bilježnicu.",
+    "pl": "Piszę w zeszycie.",
+    "en": "I am writing in the notebook."
+  },
+  {
+    "id": "hr-7-4-1",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "text": "Moje računalo je staro.",
+    "pl": "Mój komputer jest stary.",
+    "en": "My computer is old."
+  },
+  {
+    "id": "hr-7-4-2",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "text": "Gdje je moj telefon?",
+    "pl": "Gdzie jest mój telefon?",
+    "en": "Where is my phone?"
+  },
+  {
+    "id": "hr-7-4-3",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "text": "Sastanak je u deset sati.",
+    "pl": "Spotkanie jest o dziesiątej.",
+    "en": "The meeting is at ten o'clock.",
+    "accept": ["Sastanak je u deset."]
+  },
+  {
+    "id": "hr-7-4-4",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "text": "Pišem poruku.",
+    "pl": "Piszę wiadomość.",
+    "en": "I am writing a message."
+  },
+  {
+    "id": "hr-7-4-5",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "text": "Znaš li moj broj?",
+    "pl": "Czy znasz mój numer?",
+    "en": "Do you know my number?",
+    "accept": ["Da li znaš moj broj?"]
+  },
+  {
+    "id": "hr-7-4-6",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "text": "Trebam pomoć.",
+    "pl": "Potrzebuję pomocy.",
+    "en": "I need help.",
+    "accept": ["Treba mi pomoć."]
+  },
+  {
+    "id": "hr-7-4-7",
+    "unit": "school-and-work",
+    "lesson": 4,
+    "text": "Nemam adresu.",
+    "pl": "Nie mam adresu.",
+    "en": "I do not have the address.",
+    "accept": ["Ja nemam adresu."]
+  },
+  {
+    "id": "hr-8-1-1",
+    "unit": "free-time",
+    "lesson": 1,
+    "text": "Slušam glazbu.",
+    "pl": "Słucham muzyki.",
+    "en": "I am listening to music.",
+    "accept": ["Ja slušam glazbu."]
+  },
+  {
+    "id": "hr-8-1-2",
+    "unit": "free-time",
+    "lesson": 1,
+    "text": "Gledamo dobar film.",
+    "pl": "Oglądamy dobry film.",
+    "en": "We are watching a good film."
+  },
+  {
+    "id": "hr-8-1-3",
+    "unit": "free-time",
+    "lesson": 1,
+    "text": "Pjesma je lijepa.",
+    "pl": "Piosenka jest ładna.",
+    "en": "The song is beautiful."
+  },
+  {
+    "id": "hr-8-1-4",
+    "unit": "free-time",
+    "lesson": 1,
+    "text": "Film je vrlo zanimljiv.",
+    "pl": "Film jest bardzo ciekawy.",
+    "en": "The film is very interesting.",
+    "accept": ["Film je jako zanimljiv."]
+  },
+  {
+    "id": "hr-8-1-5",
+    "unit": "free-time",
+    "lesson": 1,
+    "text": "Gledaš li film?",
+    "pl": "Czy oglądasz film?",
+    "en": "Are you watching a film?",
+    "accept": ["Da li gledaš film?"]
+  },
+  {
+    "id": "hr-8-1-6",
+    "unit": "free-time",
+    "lesson": 1,
+    "text": "Igra je zanimljiva.",
+    "pl": "Gra jest ciekawa.",
+    "en": "The game is interesting."
+  },
+  {
+    "id": "hr-8-2-1",
+    "unit": "free-time",
+    "lesson": 2,
+    "text": "Volim nogomet.",
+    "pl": "Lubię piłkę nożną.",
+    "en": "I like football.",
+    "accept": ["Ja volim nogomet."]
+  },
+  {
+    "id": "hr-8-2-2",
+    "unit": "free-time",
+    "lesson": 2,
+    "text": "Igramo nogomet u nedjelju.",
+    "pl": "W niedzielę gramy w piłkę nożną.",
+    "en": "We play football on Sunday.",
+    "accept": ["U nedjelju igramo nogomet."]
+  },
+  {
+    "id": "hr-8-2-3",
+    "unit": "free-time",
+    "lesson": 2,
+    "text": "Trčim u parku.",
+    "pl": "Biegam w parku.",
+    "en": "I am running in the park."
+  },
+  {
+    "id": "hr-8-2-4",
+    "unit": "free-time",
+    "lesson": 2,
+    "text": "Vozim bicikl.",
+    "pl": "Jeżdżę na rowerze.",
+    "en": "I am riding a bicycle."
+  },
+  {
+    "id": "hr-8-2-5",
+    "unit": "free-time",
+    "lesson": 2,
+    "text": "Plivaš li dobro?",
+    "pl": "Czy dobrze pływasz?",
+    "en": "Do you swim well?",
+    "accept": ["Da li dobro plivaš?"]
+  },
+  {
+    "id": "hr-8-2-6",
+    "unit": "free-time",
+    "lesson": 2,
+    "text": "Gdje je lopta?",
+    "pl": "Gdzie jest piłka?",
+    "en": "Where is the ball?"
+  },
+  {
+    "id": "hr-8-2-7",
+    "unit": "free-time",
+    "lesson": 2,
+    "text": "Voliš li sport?",
+    "pl": "Czy lubisz sport?",
+    "en": "Do you like sport?",
+    "accept": ["Da li voliš sport?"]
+  },
+  {
+    "id": "hr-8-3-1",
+    "unit": "free-time",
+    "lesson": 3,
+    "text": "Često idemo u kino.",
+    "pl": "Często chodzimy do kina.",
+    "en": "We often go to the cinema."
+  },
+  {
+    "id": "hr-8-3-2",
+    "unit": "free-time",
+    "lesson": 3,
+    "text": "Zabava je u subotu.",
+    "pl": "Impreza jest w sobotę.",
+    "en": "The party is on Saturday."
+  },
+  {
+    "id": "hr-8-3-3",
+    "unit": "free-time",
+    "lesson": 3,
+    "text": "Danas je moj rođendan.",
+    "pl": "Dzisiaj są moje urodziny.",
+    "en": "Today is my birthday."
+  },
+  {
+    "id": "hr-8-3-4",
+    "unit": "free-time",
+    "lesson": 3,
+    "text": "Imam poklon.",
+    "pl": "Mam prezent.",
+    "en": "I have a present."
+  },
+  {
+    "id": "hr-8-3-5",
+    "unit": "free-time",
+    "lesson": 3,
+    "text": "Moja majka često pjeva.",
+    "pl": "Moja mama często śpiewa.",
+    "en": "My mother often sings."
+  },
+  {
+    "id": "hr-8-3-6",
+    "unit": "free-time",
+    "lesson": 3,
+    "text": "Volim plesati.",
+    "pl": "Lubię tańczyć.",
+    "en": "I like dancing.",
+    "accept": ["Ja volim plesati."]
+  },
+  {
+    "id": "hr-8-4-1",
+    "unit": "free-time",
+    "lesson": 4,
+    "text": "Volim kuhati.",
+    "pl": "Lubię gotować.",
+    "en": "I like cooking.",
+    "accept": ["Ja volim kuhati."]
+  },
+  {
+    "id": "hr-8-4-2",
+    "unit": "free-time",
+    "lesson": 4,
+    "text": "Djevojčica crta psa.",
+    "pl": "Dziewczynka rysuje psa.",
+    "en": "The girl is drawing a dog."
+  },
+  {
+    "id": "hr-8-4-3",
+    "unit": "free-time",
+    "lesson": 4,
+    "text": "Slika je vrlo lijepa.",
+    "pl": "Obraz jest bardzo ładny.",
+    "en": "The picture is very beautiful.",
+    "accept": ["Slika je jako lijepa."]
+  },
+  {
+    "id": "hr-8-4-4",
+    "unit": "free-time",
+    "lesson": 4,
+    "text": "Otac je u vrtu.",
+    "pl": "Tata jest w ogrodzie.",
+    "en": "Father is in the garden."
+  },
+  {
+    "id": "hr-8-4-5",
+    "unit": "free-time",
+    "lesson": 4,
+    "text": "Cvijet je žut.",
+    "pl": "Kwiat jest żółty.",
+    "en": "The flower is yellow."
+  },
+  {
+    "id": "hr-8-4-6",
+    "unit": "free-time",
+    "lesson": 4,
+    "text": "Nemam vremena.",
+    "pl": "Nie mam czasu.",
+    "en": "I do not have time.",
+    "accept": ["Ja nemam vremena."]
+  },
+  {
+    "id": "hr-8-4-7",
+    "unit": "free-time",
+    "lesson": 4,
+    "text": "Jesi li slobodan u petak?",
+    "pl": "Czy jesteś wolny w piątek?",
+    "en": "Are you free on Friday?",
+    "accept": ["Jesi li slobodna u petak?"]
+  },
+  {
+    "id": "hr-9-1-1",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "text": "Danas je hladno.",
+    "pl": "Dzisiaj jest zimno.",
+    "en": "It is cold today."
+  },
+  {
+    "id": "hr-9-1-2",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "text": "Pada kiša.",
+    "pl": "Pada deszcz.",
+    "en": "It is raining.",
+    "accept": ["Kiša pada."]
+  },
+  {
+    "id": "hr-9-1-3",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "text": "Pada snijeg.",
+    "pl": "Pada śnieg.",
+    "en": "It is snowing.",
+    "accept": ["Snijeg pada."]
+  },
+  {
+    "id": "hr-9-1-4",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "text": "Vjetar je hladan.",
+    "pl": "Wiatr jest zimny.",
+    "en": "The wind is cold."
+  },
+  {
+    "id": "hr-9-1-5",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "text": "Voda je topla.",
+    "pl": "Woda jest ciepła.",
+    "en": "The water is warm."
+  },
+  {
+    "id": "hr-9-1-6",
+    "unit": "weather-and-seasons",
+    "lesson": 1,
+    "text": "Volim sunce.",
+    "pl": "Lubię słońce.",
+    "en": "I like the sun.",
+    "accept": ["Ja volim sunce."]
+  },
+  {
+    "id": "hr-9-2-1",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "text": "Zima je hladna.",
+    "pl": "Zima jest zimna.",
+    "en": "Winter is cold."
+  },
+  {
+    "id": "hr-9-2-2",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "text": "Ljeto je toplo.",
+    "pl": "Lato jest ciepłe.",
+    "en": "Summer is warm."
+  },
+  {
+    "id": "hr-9-2-3",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "text": "Volim proljeće.",
+    "pl": "Lubię wiosnę.",
+    "en": "I like spring.",
+    "accept": ["Ja volim proljeće."]
+  },
+  {
+    "id": "hr-9-2-4",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "text": "U jesen često pada kiša.",
+    "pl": "Jesienią często pada deszcz.",
+    "en": "In autumn it often rains."
+  },
+  {
+    "id": "hr-9-2-5",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "text": "Kada je tvoj rođendan?",
+    "pl": "Kiedy są twoje urodziny?",
+    "en": "When is your birthday?",
+    "accept": ["Kad je tvoj rođendan?"]
+  },
+  {
+    "id": "hr-9-2-6",
+    "unit": "weather-and-seasons",
+    "lesson": 2,
+    "text": "Mjesec je velik.",
+    "pl": "Księżyc jest duży.",
+    "en": "The moon is big."
+  },
+  {
+    "id": "hr-9-3-1",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "text": "More je plavo.",
+    "pl": "Morze jest niebieskie.",
+    "en": "The sea is blue."
+  },
+  {
+    "id": "hr-9-3-2",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "text": "Otok je vrlo lijep.",
+    "pl": "Wyspa jest bardzo ładna.",
+    "en": "The island is very beautiful.",
+    "accept": ["Otok je jako lijep."]
+  },
+  {
+    "id": "hr-9-3-3",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "text": "Plivam u moru.",
+    "pl": "Pływam w morzu.",
+    "en": "I am swimming in the sea."
+  },
+  {
+    "id": "hr-9-3-4",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "text": "Planina je velika.",
+    "pl": "Góra jest duża.",
+    "en": "The mountain is big."
+  },
+  {
+    "id": "hr-9-3-5",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "text": "Idemo na jezero.",
+    "pl": "Jedziemy nad jezioro.",
+    "en": "We are going to the lake."
+  },
+  {
+    "id": "hr-9-3-6",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "text": "Pas trči u šumi.",
+    "pl": "Pies biega w lesie.",
+    "en": "The dog is running in the forest."
+  },
+  {
+    "id": "hr-9-3-7",
+    "unit": "weather-and-seasons",
+    "lesson": 3,
+    "text": "Rijeka je hladna.",
+    "pl": "Rzeka jest zimna.",
+    "en": "The river is cold."
+  },
+  {
+    "id": "hr-9-4-1",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "text": "Trebam kišobran.",
+    "pl": "Potrzebuję parasola.",
+    "en": "I need an umbrella.",
+    "accept": ["Treba mi kišobran."]
+  },
+  {
+    "id": "hr-9-4-2",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "text": "Nebo je plavo.",
+    "pl": "Niebo jest niebieskie.",
+    "en": "The sky is blue."
+  },
+  {
+    "id": "hr-9-4-3",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "text": "Vani je hladno.",
+    "pl": "Na dworze jest zimno.",
+    "en": "It is cold outside.",
+    "accept": ["Hladno je vani."]
+  },
+  {
+    "id": "hr-9-4-4",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "text": "Vjetar je jak.",
+    "pl": "Wiatr jest silny.",
+    "en": "The wind is strong."
+  },
+  {
+    "id": "hr-9-4-5",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "text": "Jedem sladoled.",
+    "pl": "Jem lody.",
+    "en": "I am eating ice cream."
+  },
+  {
+    "id": "hr-9-4-6",
+    "unit": "weather-and-seasons",
+    "lesson": 4,
+    "text": "Pas je mokar.",
+    "pl": "Pies jest mokry.",
+    "en": "The dog is wet."
+  },
+  {
+    "id": "hr-10-1-1",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "text": "Ona ima plave oči.",
+    "pl": "Ona ma niebieskie oczy.",
+    "en": "She has blue eyes.",
+    "accept": ["Ima plave oči."]
+  },
+  {
+    "id": "hr-10-1-2",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "text": "Moj nos je crven.",
+    "pl": "Mój nos jest czerwony.",
+    "en": "My nose is red."
+  },
+  {
+    "id": "hr-10-1-3",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "text": "Moja ruka je hladna.",
+    "pl": "Moja ręka jest zimna.",
+    "en": "My hand is cold."
+  },
+  {
+    "id": "hr-10-1-4",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "text": "Mačka ima male uši.",
+    "pl": "Kot ma małe uszy.",
+    "en": "The cat has small ears."
+  },
+  {
+    "id": "hr-10-1-5",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "text": "Pas ima četiri noge.",
+    "pl": "Pies ma cztery nogi.",
+    "en": "The dog has four legs."
+  },
+  {
+    "id": "hr-10-1-6",
+    "unit": "body-and-health",
+    "lesson": 1,
+    "text": "Moja glava je velika.",
+    "pl": "Moja głowa jest duża.",
+    "en": "My head is big."
+  },
+  {
+    "id": "hr-10-2-1",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "text": "Boli me glava.",
+    "pl": "Boli mnie głowa.",
+    "en": "I have a headache.",
+    "accept": ["Glava me boli."]
+  },
+  {
+    "id": "hr-10-2-2",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "text": "Boli me trbuh.",
+    "pl": "Boli mnie brzuch.",
+    "en": "I have a stomach ache.",
+    "accept": ["Trbuh me boli."]
+  },
+  {
+    "id": "hr-10-2-3",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "text": "Boli li te zub?",
+    "pl": "Czy boli cię ząb?",
+    "en": "Do you have toothache?",
+    "accept": ["Da li te boli zub?"]
+  },
+  {
+    "id": "hr-10-2-4",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "text": "Danas sam bolestan.",
+    "pl": "Dzisiaj jestem chory.",
+    "en": "I am ill today.",
+    "accept": ["Danas sam bolesna.", "Bolestan sam danas."]
+  },
+  {
+    "id": "hr-10-2-5",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "text": "Imam temperaturu.",
+    "pl": "Mam gorączkę.",
+    "en": "I have a fever.",
+    "accept": ["Ja imam temperaturu."]
+  },
+  {
+    "id": "hr-10-2-6",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "text": "Imam kašalj.",
+    "pl": "Mam kaszel.",
+    "en": "I have a cough.",
+    "accept": ["Ja imam kašalj."]
+  },
+  {
+    "id": "hr-10-2-7",
+    "unit": "body-and-health",
+    "lesson": 2,
+    "text": "Djevojčica je zdrava.",
+    "pl": "Dziewczynka jest zdrowa.",
+    "en": "The girl is healthy."
+  },
+  {
+    "id": "hr-10-3-1",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "text": "Moram ići kod liječnika.",
+    "pl": "Muszę iść do lekarza.",
+    "en": "I have to go to the doctor."
+  },
+  {
+    "id": "hr-10-3-2",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "text": "Trebam lijek.",
+    "pl": "Potrzebuję lekarstwa.",
+    "en": "I need medicine.",
+    "accept": ["Treba mi lijek."]
+  },
+  {
+    "id": "hr-10-3-3",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "text": "Ležim u krevetu.",
+    "pl": "Leżę w łóżku.",
+    "en": "I am lying in bed."
+  },
+  {
+    "id": "hr-10-3-4",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "text": "Ne mogu spavati.",
+    "pl": "Nie mogę spać.",
+    "en": "I cannot sleep.",
+    "accept": ["Ja ne mogu spavati."]
+  },
+  {
+    "id": "hr-10-3-5",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "text": "Možeš li ići?",
+    "pl": "Czy możesz iść?",
+    "en": "Can you go?",
+    "accept": ["Da li možeš ići?"]
+  },
+  {
+    "id": "hr-10-3-6",
+    "unit": "body-and-health",
+    "lesson": 3,
+    "text": "Opet me boli glava.",
+    "pl": "Znowu boli mnie głowa.",
+    "en": "I have a headache again."
+  },
+  {
+    "id": "hr-10-4-1",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "text": "Jedem voće i povrće.",
+    "pl": "Jem owoce i warzywa.",
+    "en": "I eat fruit and vegetables.",
+    "accept": ["Jedem povrće i voće."]
+  },
+  {
+    "id": "hr-10-4-2",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "text": "Često hodam u parku.",
+    "pl": "Często chodzę po parku.",
+    "en": "I often walk in the park."
+  },
+  {
+    "id": "hr-10-4-3",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "text": "Želim malo šećera.",
+    "pl": "Chcę trochę cukru.",
+    "en": "I want a little sugar.",
+    "accept": ["Ja želim malo šećera."]
+  },
+  {
+    "id": "hr-10-4-4",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "text": "Moje srce je zdravo.",
+    "pl": "Moje serce jest zdrowe.",
+    "en": "My heart is healthy."
+  },
+  {
+    "id": "hr-10-4-5",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "text": "Malo sam umoran.",
+    "pl": "Jestem trochę zmęczony.",
+    "en": "I am a little tired.",
+    "accept": ["Malo sam umorna."]
+  },
+  {
+    "id": "hr-10-4-6",
+    "unit": "body-and-health",
+    "lesson": 4,
+    "text": "Tijelo je zdravo.",
+    "pl": "Ciało jest zdrowe.",
+    "en": "The body is healthy."
+  },
+  {
+    "id": "hr-11-1-1",
+    "unit": "travel",
+    "lesson": 1,
+    "text": "Vlak je na kolodvoru.",
+    "pl": "Pociąg jest na dworcu.",
+    "en": "The train is at the station."
+  },
+  {
+    "id": "hr-11-1-2",
+    "unit": "travel",
+    "lesson": 1,
+    "text": "Idem autobusom.",
+    "pl": "Jadę autobusem.",
+    "en": "I am going by bus.",
+    "accept": ["Ja idem autobusom."]
+  },
+  {
+    "id": "hr-11-1-3",
+    "unit": "travel",
+    "lesson": 1,
+    "text": "Auto je star.",
+    "pl": "Samochód jest stary.",
+    "en": "The car is old."
+  },
+  {
+    "id": "hr-11-1-4",
+    "unit": "travel",
+    "lesson": 1,
+    "text": "Gdje je stanica?",
+    "pl": "Gdzie jest przystanek?",
+    "en": "Where is the stop?"
+  },
+  {
+    "id": "hr-11-1-5",
+    "unit": "travel",
+    "lesson": 1,
+    "text": "Brod ide na otok.",
+    "pl": "Statek płynie na wyspę.",
+    "en": "The ship is going to the island."
+  },
+  {
+    "id": "hr-11-1-6",
+    "unit": "travel",
+    "lesson": 1,
+    "text": "Avion je velik.",
+    "pl": "Samolot jest duży.",
+    "en": "The plane is big."
+  },
+  {
+    "id": "hr-11-1-7",
+    "unit": "travel",
+    "lesson": 1,
+    "text": "Autobus ide u centar.",
+    "pl": "Autobus jedzie do centrum.",
+    "en": "The bus is going to the centre."
+  },
+  {
+    "id": "hr-11-2-1",
+    "unit": "travel",
+    "lesson": 2,
+    "text": "Putujem u Zagreb.",
+    "pl": "Podróżuję do Zagrzebia.",
+    "en": "I am travelling to Zagreb.",
+    "accept": ["Ja putujem u Zagreb."]
+  },
+  {
+    "id": "hr-11-2-2",
+    "unit": "travel",
+    "lesson": 2,
+    "text": "Gdje je moja putovnica?",
+    "pl": "Gdzie jest mój paszport?",
+    "en": "Where is my passport?"
+  },
+  {
+    "id": "hr-11-2-3",
+    "unit": "travel",
+    "lesson": 2,
+    "text": "Kofer je vrlo velik.",
+    "pl": "Walizka jest bardzo duża.",
+    "en": "The suitcase is very big."
+  },
+  {
+    "id": "hr-11-2-4",
+    "unit": "travel",
+    "lesson": 2,
+    "text": "Idemo na odmor.",
+    "pl": "Jedziemy na urlop.",
+    "en": "We are going on holiday."
+  },
+  {
+    "id": "hr-11-2-5",
+    "unit": "travel",
+    "lesson": 2,
+    "text": "Polazak je u sedam sati.",
+    "pl": "Odjazd jest o siódmej.",
+    "en": "The departure is at seven o'clock.",
+    "accept": ["Polazak je u sedam."]
+  },
+  {
+    "id": "hr-11-2-6",
+    "unit": "travel",
+    "lesson": 2,
+    "text": "Vlak kasni.",
+    "pl": "Pociąg się spóźnia.",
+    "en": "The train is late."
+  },
+  {
+    "id": "hr-11-3-1",
+    "unit": "travel",
+    "lesson": 3,
+    "text": "Imam rezervaciju.",
+    "pl": "Mam rezerwację.",
+    "en": "I have a reservation.",
+    "accept": ["Ja imam rezervaciju."]
+  },
+  {
+    "id": "hr-11-3-2",
+    "unit": "travel",
+    "lesson": 3,
+    "text": "Molim ključ.",
+    "pl": "Poproszę klucz.",
+    "en": "The key, please.",
+    "accept": ["Ključ, molim."]
+  },
+  {
+    "id": "hr-11-3-3",
+    "unit": "travel",
+    "lesson": 3,
+    "text": "Soba ima kupaonicu.",
+    "pl": "Pokój ma łazienkę.",
+    "en": "The room has a bathroom."
+  },
+  {
+    "id": "hr-11-3-4",
+    "unit": "travel",
+    "lesson": 3,
+    "text": "Nemam ručnik.",
+    "pl": "Nie mam ręcznika.",
+    "en": "I do not have a towel.",
+    "accept": ["Ja nemam ručnik."]
+  },
+  {
+    "id": "hr-11-3-5",
+    "unit": "travel",
+    "lesson": 3,
+    "text": "Tuš ne radi.",
+    "pl": "Prysznic nie działa.",
+    "en": "The shower does not work."
+  },
+  {
+    "id": "hr-11-3-6",
+    "unit": "travel",
+    "lesson": 3,
+    "text": "Dizalo je lijevo.",
+    "pl": "Winda jest po lewej.",
+    "en": "The lift is on the left."
+  },
+  {
+    "id": "hr-11-3-7",
+    "unit": "travel",
+    "lesson": 3,
+    "text": "Gost je u sobi.",
+    "pl": "Gość jest w pokoju.",
+    "en": "The guest is in the room."
+  },
+  {
+    "id": "hr-11-4-1",
+    "unit": "travel",
+    "lesson": 4,
+    "text": "Plaža je blizu hotela.",
+    "pl": "Plaża jest blisko hotelu.",
+    "en": "The beach is near the hotel."
+  },
+  {
+    "id": "hr-11-4-2",
+    "unit": "travel",
+    "lesson": 4,
+    "text": "Odakle si?",
+    "pl": "Skąd jesteś?",
+    "en": "Where are you from?"
+  },
+  {
+    "id": "hr-11-4-3",
+    "unit": "travel",
+    "lesson": 4,
+    "text": "Ja sam iz Poljske.",
+    "pl": "Jestem z Polski.",
+    "en": "I am from Poland."
+  },
+  {
+    "id": "hr-11-4-4",
+    "unit": "travel",
+    "lesson": 4,
+    "text": "Pišem razglednicu.",
+    "pl": "Piszę pocztówkę.",
+    "en": "I am writing a postcard."
+  },
+  {
+    "id": "hr-11-4-5",
+    "unit": "travel",
+    "lesson": 4,
+    "text": "Turist traži hotel.",
+    "pl": "Turysta szuka hotelu.",
+    "en": "The tourist is looking for a hotel."
+  },
+  {
+    "id": "hr-11-4-6",
+    "unit": "travel",
+    "lesson": 4,
+    "text": "Fotografiram more.",
+    "pl": "Fotografuję morze.",
+    "en": "I am taking photos of the sea."
+  },
+  {
+    "id": "hr-11-4-7",
+    "unit": "travel",
+    "lesson": 4,
+    "text": "Država je mala.",
+    "pl": "Kraj jest mały.",
+    "en": "The country is small."
+  },
+  {
+    "id": "hr-12-1-1",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "text": "Imaš li plan?",
+    "pl": "Czy masz plan?",
+    "en": "Do you have a plan?",
+    "accept": ["Da li imaš plan?"]
+  },
+  {
+    "id": "hr-12-1-2",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "text": "Sutra ću raditi.",
+    "pl": "Jutro będę pracować.",
+    "en": "I will work tomorrow."
+  },
+  {
+    "id": "hr-12-1-3",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "text": "Vikend je slobodan.",
+    "pl": "Weekend jest wolny.",
+    "en": "The weekend is free."
+  },
+  {
+    "id": "hr-12-1-4",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "text": "Hoćeš li doći?",
+    "pl": "Czy przyjdziesz?",
+    "en": "Will you come?",
+    "accept": ["Da li ćeš doći?"]
+  },
+  {
+    "id": "hr-12-1-5",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "text": "Sljedeći tjedan putujem.",
+    "pl": "W przyszłym tygodniu wyjeżdżam.",
+    "en": "I am travelling next week."
+  },
+  {
+    "id": "hr-12-1-6",
+    "unit": "plans-and-invitations",
+    "lesson": 1,
+    "text": "Poslije idemo u kino.",
+    "pl": "Potem idziemy do kina.",
+    "en": "Afterwards we are going to the cinema.",
+    "accept": ["Idemo poslije u kino."]
+  },
+  {
+    "id": "hr-12-2-1",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "text": "Idemo zajedno u kino.",
+    "pl": "Idziemy razem do kina.",
+    "en": "We are going to the cinema together."
+  },
+  {
+    "id": "hr-12-2-2",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "text": "Naravno, rado!",
+    "pl": "Oczywiście, chętnie!",
+    "en": "Of course, gladly!"
+  },
+  {
+    "id": "hr-12-2-3",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "text": "Možda sutra.",
+    "pl": "Może jutro.",
+    "en": "Maybe tomorrow."
+  },
+  {
+    "id": "hr-12-2-4",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "text": "Nažalost, ne mogu.",
+    "pl": "Niestety nie mogę.",
+    "en": "Unfortunately, I cannot."
+  },
+  {
+    "id": "hr-12-2-5",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "text": "Hvala na pozivu.",
+    "pl": "Dziękuję za zaproszenie.",
+    "en": "Thank you for the invitation."
+  },
+  {
+    "id": "hr-12-2-6",
+    "unit": "plans-and-invitations",
+    "lesson": 2,
+    "text": "To je dobra ideja.",
+    "pl": "To dobry pomysł.",
+    "en": "That is a good idea."
+  },
+  {
+    "id": "hr-12-3-1",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "text": "Čekam te ispred kina.",
+    "pl": "Czekam na ciebie przed kinem.",
+    "en": "I am waiting for you in front of the cinema."
+  },
+  {
+    "id": "hr-12-3-2",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "text": "Vidimo se sutra!",
+    "pl": "Do zobaczenia jutro!",
+    "en": "See you tomorrow!"
+  },
+  {
+    "id": "hr-12-3-3",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "text": "Vidimo se kasnije!",
+    "pl": "Do zobaczenia później!",
+    "en": "See you later!"
+  },
+  {
+    "id": "hr-12-3-4",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "text": "Kasnim deset minuta.",
+    "pl": "Spóźniam się dziesięć minut.",
+    "en": "I am ten minutes late."
+  },
+  {
+    "id": "hr-12-3-5",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "text": "Jesi li gotov?",
+    "pl": "Czy jesteś gotowy?",
+    "en": "Are you ready?",
+    "accept": ["Jesi li gotova?"]
+  },
+  {
+    "id": "hr-12-3-6",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "text": "Uskoro sam tamo.",
+    "pl": "Zaraz tam będę.",
+    "en": "I will be there soon."
+  },
+  {
+    "id": "hr-12-3-7",
+    "unit": "plans-and-invitations",
+    "lesson": 3,
+    "text": "Mjesto je slobodno.",
+    "pl": "Miejsce jest wolne.",
+    "en": "The seat is free."
+  },
+  {
+    "id": "hr-12-4-1",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "text": "Danas slavimo rođendan.",
+    "pl": "Dzisiaj świętujemy urodziny.",
+    "en": "Today we are celebrating a birthday."
+  },
+  {
+    "id": "hr-12-4-2",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "text": "Sretan rođendan!",
+    "pl": "Wszystkiego najlepszego z okazji urodzin!",
+    "en": "Happy birthday!"
+  },
+  {
+    "id": "hr-12-4-3",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "text": "Donijet ću tortu.",
+    "pl": "Przyniosę tort.",
+    "en": "I will bring a cake.",
+    "accept": ["Ja ću donijeti tortu."]
+  },
+  {
+    "id": "hr-12-4-4",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "text": "Molim čašu vina.",
+    "pl": "Poproszę kieliszek wina.",
+    "en": "A glass of wine, please.",
+    "accept": ["Čašu vina, molim."]
+  },
+  {
+    "id": "hr-12-4-5",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "text": "Želiš li pivo?",
+    "pl": "Czy chcesz piwo?",
+    "en": "Do you want a beer?",
+    "accept": ["Da li želiš pivo?"]
+  },
+  {
+    "id": "hr-12-4-6",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "text": "Moj susjed ima psa.",
+    "pl": "Mój sąsiad ma psa.",
+    "en": "My neighbour has a dog."
+  },
+  {
+    "id": "hr-12-4-7",
+    "unit": "plans-and-invitations",
+    "lesson": 4,
+    "text": "Torta je vrlo dobra.",
+    "pl": "Tort jest bardzo dobry.",
+    "en": "The cake is very good.",
+    "accept": ["Torta je jako dobra."]
   }
 ]
