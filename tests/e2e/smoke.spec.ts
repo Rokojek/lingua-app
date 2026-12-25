@@ -79,6 +79,7 @@ for (const path of [
   "/courses/hr-from-pl/grammar",
   "/courses/hr-from-pl/speaking",
   "/courses/hr-from-pl/meeting-people/2/speaking",
+  "/courses/hr-from-pl/placement",
   "/courses/hr-from-pl/settings",
   "/courses/hr-from-pl/sources",
   "/styleguide",

@@ -6,7 +6,7 @@ import { afterAll, beforeAll, expect, it } from "vitest";
 import { sources } from "@/config/sources";
 import type { PrismaClient } from "@/generated/prisma/client";
 import { createPrisma } from "@/lib/create-prisma";
-import { voicesOf } from "@/config/voices";
+import { mainVoice, voicesOf } from "@/config/voices";
 import { readUnits } from "../../scripts/lib/content";
 import { seedEverything } from "../../prisma/seed-everything";
 
@@ -82,11 +82,12 @@ it("has translations and a recording for every word and sentence", async () => {
   ];
   for (const codes of languagesOf) expect(codes.sort()).toEqual(["en", "pl"]);
 
-  for (const { assets } of [...lexemes, ...sentences]) {
-    const voices = assets
-      .filter(({ kind }) => kind === "audio")
-      .map(({ voice }) => voice);
-    expect([[null], voicesOf("hr")]).toContainEqual(voices.sort());
+  for (const { languageCode, assets } of [...lexemes, ...sentences]) {
+    const voices = assets.flatMap(({ kind, voice }) => (kind === "audio" ? [voice] : []));
+    const expected: (string | null)[] = voicesOf(languageCode);
+    // The other voices may come later, but nothing stays silent.
+    expect(voices).toContain(expected.length > 0 ? mainVoice : null);
+    if (expected.length > 0) expect(expected).toEqual(expect.arrayContaining(voices));
     for (const { url } of assets) {
       expect(existsSync(path.join("public", url))).toBe(true);
     }

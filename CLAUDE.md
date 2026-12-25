@@ -115,6 +115,7 @@ Później: kolejne pary językowe, prawdziwi native speakerzy, gamifikacja.
 - Od 2026-12-24 uczymy chorwackiego (z polskiego i angielskiego), bo będzie tester.
 - Zdania chorwackie są nasze własne (źródło "linguaapp"), bo w Tatoebie jest mało prostych. Podpowiedzi psa to pole `tip` w `content/units`.
 - Głos chorwacki: Gemini Flash-Lite TTS (kobieta Sulafat, mężczyzna Achird), nagrywany z góry skryptem. Darmowy limit to 10 zapytań dziennie, więc jedno zapytanie czyta 40 tekstów, a drugi model sprawdza każdy kawałek. Głosy: `src/config/voices.ts`.
+- Kolejność nagrań (2026-12-25): najpierw głos kobiecy dla wszystkich tekstów, potem męski. Kobiecy (`mainVoice`) musi być zawsze, a gdzie męskiego jeszcze nie ma, czyta kobiecy.
 - Wygląd: dalmatyńczyk Točka, mapa wysp, flagi. Rysunki w `src/components/art`, kolory w `tokens.css` (`--color-art-*`).
 - Mówienie (Etap 4, pierwsza część): na końcu ćwiczeń zdania na głos, także jako odpowiedź na pytanie psa (`content/talks`). Rozpoznaje je przeglądarka (`src/lib/speech/recognizer.ts`), a gdy nie potrafi, uczeń nagrywa się i porównuje z lektorem. Błąd w mówieniu nic nie kosztuje, można je też pominąć.
 - Gramatyka: jedna zasada na lekcję w `content/grammar/hr.json` (notatka i 6 pytań), pokazywana po słówkach, w ćwiczeniach i w zakładce Gramatyka. Hiszpański ma na razie tylko ściągi działów.
@@ -126,7 +127,7 @@ Później: kolejne pary językowe, prawdziwi native speakerzy, gamifikacja.
 - Publikacja: `npm run publish:app`. Publiczne repo dostaje same pliki, bez lokalnej historii (jest w niej prywatny e-mail). Nie używaj zwykłego `git push`. Na innej gałęzi niż `main` to samo polecenie tylko zapisuje ją w repo, aplikacja się nie zmienia. Użytkownik chce (2026-12-25), żeby repo było na bieżąco z nową pracą.
 - Główne przyciski lekcji trzyma na dole ekranu `ActionBar`.
 - Cel kursu (zaakceptowany 2026-12-25): od A1 do C2, ok. 80 działów na język: A1 12, A2 14, B1 16, B2 18, C1 12, C2 8. Od B2 potrzebne też dłuższe teksty, słuchanie i rozmowa z AI oraz sprawdzenie treści przez native speakera.
-- Kolejność: hiszpańskie głosy Gemini, potem pełne A1, potem pierwsze działy A2 razem z testem poziomującym.
+- Kolejność: hiszpańskie głosy Gemini, potem pełne A1, potem pierwsze działy A2.
 - Działy A1: 1 Poznawanie ludzi, 2 Jedzenie i picie, 3 Rodzina i dom, 4 Dzień i czas, 5 Miasto i droga, 6 Zakupy i ubrania, 7 Szkoła i praca, 8 Wolny czas, 9 Pogoda i pory roku, 10 Ciało i zdrowie, 11 Podróże, 12 Plany i zaproszenia.
-- Test poziomujący: przy pierwszym wejściu w kurs „Zaczynam od zera” albo „Sprawdź mój poziom” (ok. 5 minut, trudność dopasowuje się do odpowiedzi). Proponuje dział startowy, można go przerwać i powtórzyć w Ustawieniach.
+- Test poziomujący (gotowy 2026-12-25, zrobiony przed A2 na prośbę użytkownika): nad mapą nowego kursu „Zaczynam od zera” albo „Sprawdź mój poziom”, potem także w Ustawieniach. Pyta o jeden dział naraz (4 pytania, dozwolony 1 błąd) i połowi zakres, więc na 12 działów wystarcza do 16 pytań (`src/lib/exercises/placement.ts`). Zna tylko działy, które są w aplikacji, i sam obejmie nowe. Wynik to pole `known` w postępie ucznia.
 - Nowe działy powstają na gałęzi `a1-units` i trafiają do `main` dopiero z nagraniami.

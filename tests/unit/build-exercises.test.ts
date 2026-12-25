@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { getLanguage } from "@/config/languages";
 import { buildExercises, type PracticeWord } from "@/lib/exercises/build-exercises";
+import { buildPlacementSets, seededRandom } from "@/lib/exercises/build-placement";
 import { getTalks, getTopic, toGrammarQuestions } from "@/lib/grammar";
 import { checkAnswer, toWords } from "@/lib/exercises/check-answer";
 import {
@@ -66,6 +67,26 @@ describe.each(["hr", "es"])("%s", (target) => {
       },
     })),
   );
+
+  it.each(units.map(({ slug }) => slug))("has placement questions for %s", (slug) => {
+    const materials = lessons
+      .filter(({ name }) => name.startsWith(`${slug}/`))
+      .map(({ material }) => material);
+    const build = () => buildPlacementSets(materials, seededRandom(slug));
+    const sets = build();
+    expect(sets).toEqual(build()); // the app can be rebuilt without changes
+    expect(sets).toHaveLength(materials.length);
+    for (const set of sets) {
+      expect(set.map(({ type }) => type)).toEqual([
+        expect.stringMatching(/choose|picture/),
+        "word",
+        "order",
+        "gap",
+      ]);
+      const asked = set.map(({ lexemeId, sentenceId }) => lexemeId ?? sentenceId);
+      expect(new Set(asked).size).toBe(4);
+    }
+  });
 
   describe.each(lessons)("$name", ({ material }) => {
     // Many shuffles, because every run picks different exercises.

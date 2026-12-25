@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { Flag } from "@/components/art/Flag";
 import { CourseMap } from "@/components/map/CourseMap";
+import { WhereToStart } from "@/components/placement/WhereToStart";
 import { EmptyState, Heading, Stack } from "@/components/ui";
 import type { CourseWithUnits } from "@/lib/courses";
 
@@ -18,7 +19,10 @@ export async function CourseView({ course }: { course: CourseWithUnits }) {
       {course.units.length === 0 ? (
         <EmptyState title={t("emptyTitle")} description={t("emptyDescription")} />
       ) : (
-        <CourseMap course={course} />
+        <>
+          <WhereToStart course={course.slug} />
+          <CourseMap course={course} />
+        </>
       )}
     </Stack>
   );

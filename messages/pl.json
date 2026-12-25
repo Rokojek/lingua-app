@@ -88,7 +88,9 @@
     "current": "teraz ta lekcja",
     "ahead": "jeszcze przed tobą",
     "grammar": "Gramatyka",
-    "grammarFor": "Gramatyka: {unit}"
+    "grammarFor": "Gramatyka: {unit}",
+    "known": "znasz to z testu",
+    "continue": "Dalej: {lesson}"
   },
   "learn": {
     "back": "Poprzednie słowo",
@@ -121,7 +123,10 @@
     "send": "Wyślij",
     "clear": "Usuń",
     "copied": "Skopiowane. Wklej w wiadomości.",
-    "storage": "Postępy są zapisane tylko w tej przeglądarce, na tym urządzeniu."
+    "storage": "Postępy są zapisane tylko w tej przeglądarce, na tym urządzeniu.",
+    "level": "Mój poziom",
+    "levelHelp": "Krótki test podpowie, od którego działu zacząć. Ukończone lekcje zostają.",
+    "checkLevel": "Sprawdź mój poziom"
   },
   "say": {
     "title": "Posłuchaj i powiedz na głos",
@@ -164,5 +169,23 @@
     "result": "Dobrze powiedziane: {said} z {total}",
     "nextLesson": "Następna lekcja",
     "back": "Wszystkie lekcje mówienia"
+  },
+  "placement": {
+    "title": "Test poziomujący",
+    "question": "Od czego zaczynamy?",
+    "zero": "Zaczynam od zera",
+    "check": "Sprawdź mój poziom",
+    "close": "Przerwij test",
+    "intro": "Sprawdźmy, co już umiesz!",
+    "rules": "To zajmie około 5 minut. Pytania robią się łatwiejsze lub trudniejsze, zależnie od odpowiedzi. Nie zgaduj: jeśli czegoś nie znasz, wybierz „Nie wiem”.",
+    "start": "Zaczynamy",
+    "progress": "Postęp w teście",
+    "result": "Zacznij od działu {number}: {unit}",
+    "resultHelp": "Twój poziom to {level}. {count, plural, one {Pierwszy dział już znasz} few {Pierwsze # działy już znasz} many {Pierwsze # działów już znasz} other {Pierwsze # działu już znasz}}, ale w każdej chwili możesz wrócić.",
+    "resultZeroHelp": "Zaczynamy od podstaw, krok po kroku.",
+    "resultAll": "Znasz już cały kurs!",
+    "resultAllHelp": "To wszystko, co mamy teraz na poziomie {level}. Kolejne działy są w przygotowaniu, a na mapie możesz powtórzyć dowolną lekcję.",
+    "go": "Zacznij tutaj",
+    "map": "Zobacz mapę"
   }
 }

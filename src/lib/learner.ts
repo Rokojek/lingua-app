@@ -11,6 +11,8 @@ const learnerSchema = z.object({
   voice: z.enum(voiceIds).default("female"),
   /** Finished lessons, see lesson-key.ts. */
   completed: z.array(z.string()).default([]),
+  /** The last unit known before starting, for each course. Null means from zero. */
+  known: z.record(z.string(), z.string().nullable()).default({}),
   /** Sentences said well, see spokenKey. */
   spoken: z.array(z.string()).default([]),
   /** Answers the learner thinks are right too. */
@@ -71,6 +73,9 @@ function addTo(list: "completed" | "spoken", key: string) {
 
 export const saveCompleted = (key: string) => addTo("completed", key);
 export const saveSpoken = (key: string) => addTo("spoken", key);
+
+export const saveKnownUnit = (course: string, unit: string | null) =>
+  updateLearner({ known: { ...readLearner().known, [course]: unit } });
 
 export const saveReport = (report: Learner["reports"][number]) =>
   updateLearner({ reports: [...readLearner().reports, report] });

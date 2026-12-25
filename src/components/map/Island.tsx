@@ -2,7 +2,7 @@ import Link from "next/link";
 import { clsx } from "clsx";
 import { Check, Star } from "lucide-react";
 
-export type IslandState = "done" | "current" | "ahead";
+export type IslandState = "done" | "known" | "current" | "ahead";
 
 type IslandProps = {
   href: string;
@@ -15,6 +15,7 @@ type IslandProps = {
 
 const markers = {
   done: "size-14 bg-success text-on-success",
+  known: "size-14 bg-surface text-success",
   current: "size-16 bg-accent text-on-accent ring-8 ring-art-foam/40",
   ahead: "size-14 bg-surface text-text",
 };
@@ -46,7 +47,7 @@ export function Island({ href, title, number, state, stateLabel }: IslandProps) 
             markers[state],
           )}
         >
-          {state === "done" ? (
+          {state === "done" || state === "known" ? (
             <Check aria-hidden size={28} strokeWidth={3} />
           ) : state === "current" ? (
             <Star aria-hidden size={28} fill="currentColor" />

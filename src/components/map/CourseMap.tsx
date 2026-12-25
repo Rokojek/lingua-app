@@ -17,22 +17,43 @@ const RIGHT = 77;
 /** The whole course as a sea route: every lesson is an island. */
 export function CourseMap({ course }: { course: CourseWithUnits }) {
   const t = useTranslations("map");
-  const completed = new Set(useLearner().completed);
+  const learner = useLearner();
+  const completed = new Set(learner.completed);
+  /** Units the learner knew before starting, see the placement test. */
+  const known =
+    course.units.findIndex(({ slug }) => slug === learner.known[course.slug]) + 1;
   const next = course.units
+    .slice(known)
     .flatMap((unit) =>
-      unit.lessons.map(({ position }) => lessonKey(course.slug, unit.slug, position)),
+      unit.lessons.map(({ position, title }) => ({
+        key: lessonKey(course.slug, unit.slug, position),
+        url: `/courses/${course.slug}/${unit.slug}/${position}`,
+        title,
+      })),
     )
-    .find((key) => !completed.has(key));
+    .find(({ key }) => !completed.has(key));
+
+  const firstUnit = course.units[0];
+  const firstKey = firstUnit && lessonKey(course.slug, firstUnit.slug, 1);
 
   return (
     <div className="flex flex-col gap-xl rounded-card bg-linear-to-b from-sea to-sea-deep px-md py-lg max-md:-mx-md max-md:rounded-none">
-      {course.units.map((unit) => {
+      {next && next.key !== firstKey && (
+        <ButtonLink href={next.url} className="mx-auto w-full max-w-map">
+          {t("continue", { lesson: next.title })}
+        </ButtonLink>
+      )}
+      {course.units.map((unit, unitIndex) => {
         const unitUrl = `/courses/${course.slug}/${unit.slug}`;
         const states = unit.lessons.map(({ position }) => {
           const key = lessonKey(course.slug, unit.slug, position);
-          return completed.has(key) ? "done" : key === next ? "current" : "ahead";
+          if (completed.has(key)) return "done";
+          if (unitIndex < known) return "known";
+          return key === next?.key ? "current" : "ahead";
         });
-        const done = states.filter((state) => state === "done").length;
+        const done = states.filter(
+          (state) => state === "done" || state === "known",
+        ).length;
 
         return (
           <section key={unit.id} className="mx-auto w-full max-w-map">

@@ -88,7 +88,9 @@
     "current": "your next lesson",
     "ahead": "still ahead",
     "grammar": "Grammar",
-    "grammarFor": "Grammar: {unit}"
+    "grammarFor": "Grammar: {unit}",
+    "known": "known from the test",
+    "continue": "Next: {lesson}"
   },
   "learn": {
     "back": "Previous word",
@@ -121,7 +123,10 @@
     "send": "Send",
     "clear": "Delete",
     "copied": "Copied. Paste it into a message.",
-    "storage": "Your progress is saved only in this browser, on this device."
+    "storage": "Your progress is saved only in this browser, on this device.",
+    "level": "My level",
+    "levelHelp": "A short test suggests which unit to start with. Finished lessons stay.",
+    "checkLevel": "Check my level"
   },
   "say": {
     "title": "Listen and say it aloud",
@@ -164,5 +169,23 @@
     "result": "Said well: {said} of {total}",
     "nextLesson": "Next lesson",
     "back": "All speaking lessons"
+  },
+  "placement": {
+    "title": "Placement test",
+    "question": "Where do we start?",
+    "zero": "Start from zero",
+    "check": "Check my level",
+    "close": "Leave the test",
+    "intro": "Let's see what you already know!",
+    "rules": "It takes about 5 minutes. The questions get easier or harder depending on your answers. Do not guess: if you do not know something, choose “I don't know”.",
+    "start": "Let's go",
+    "progress": "Progress in the test",
+    "result": "Start with unit {number}: {unit}",
+    "resultHelp": "Your level is {level}. You already know the first {count, plural, one {unit} other {# units}}, and you can go back at any time.",
+    "resultZeroHelp": "We start with the basics, step by step.",
+    "resultAll": "You know the whole course!",
+    "resultAllHelp": "That is all we have at level {level} for now. More units are on the way, and you can repeat any lesson on the map.",
+    "go": "Start here",
+    "map": "See the map"
   }
 }

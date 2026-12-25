@@ -1,6 +1,12 @@
 export const voiceIds = ["female", "male"] as const;
 export type VoiceId = (typeof voiceIds)[number];
 
+/**
+ * Recorded first, for every text. The other voices may still be missing in new units:
+ * the app then plays this one.
+ */
+export const mainVoice: VoiceId = "female";
+
 export const geminiModel = "gemini-3.8-flash-lite-tts";
 
 /** Languages read by Gemini voices. The others have one Piper voice. */

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Flag } from "@/components/art/Flag";
-import { Button, Heading, Text } from "@/components/ui";
+import { Button, ButtonLink, Heading, Text } from "@/components/ui";
 import { publicUrl } from "@/config/site";
 import { voicesOf } from "@/config/voices";
 import { updateLearner, useLearner } from "@/lib/learner";
@@ -76,6 +76,14 @@ export function SettingsForm({ active: activeSlug, courses }: SettingsFormProps)
               </ChoiceCard>
             ))}
         </div>
+      </section>
+
+      <section className="flex flex-col items-start gap-sm">
+        <Heading>{t("level")}</Heading>
+        <Text>{t("levelHelp")}</Text>
+        <ButtonLink href={`/courses/${activeSlug}/placement`} variant="secondary">
+          {t("checkLevel")}
+        </ButtonLink>
       </section>
 
       {voices.length > 1 && (
