@@ -6,9 +6,7 @@ export const geminiModel = "gemini-3.8-flash-lite-tts";
 /** Languages read by Gemini voices. The others have one Piper voice. */
 export const geminiVoices: Record<string, Partial<Record<VoiceId, string>> | undefined> =
   {
-    // Next: add male: "Achird" and run "npm run data:audio -- hr".
-    // With two voices the choice shows up on /settings (not on the map).
-    hr: { female: "Sulafat" },
+    hr: { female: "Sulafat", male: "Achird" },
   };
 
 /** The voices a learner of this language can choose from. */
