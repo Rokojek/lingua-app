@@ -17,8 +17,12 @@ import { findTexts, plain } from "./split-recording";
 const endpoint = "https://generativelanguage.googleapis.com/v1beta";
 /** Checks every recording by writing down what it hears. */
 const listenerModel = "gemini-2.5-flash";
-const style =
-  "a native Croatian teacher reading a vocabulary list slowly and very clearly to beginners, standard Croatian pronunciation, two seconds of complete silence after each item";
+const languages: Record<string, { name: string; accent: string }> = {
+  hr: { name: "Croatian", accent: "standard Croatian pronunciation" },
+  es: { name: "Spanish", accent: "standard pronunciation of Spain" },
+};
+const styleOf = (language: string) =>
+  `a native ${languages[language].name} teacher reading a vocabulary list slowly and very clearly to beginners, ${languages[language].accent}, two seconds of complete silence after each item`;
 
 /** The free plan allows 10 requests a day, so one request reads many texts. */
 const TEXTS_PER_REQUEST = 40;
@@ -27,8 +31,12 @@ const TEXTS_PER_REQUEST = 40;
  * Speaks texts with a Gemini voice. Returns one WAV file for each text, in order.
  * Files are kept in data/raw, so nothing is ever asked for twice.
  */
-export async function recordWithGemini(texts: string[], voice: string) {
-  const folder = path.join("data/raw/speech", geminiModel, voice);
+export async function recordWithGemini(texts: string[], voice: string, language: string) {
+  // Croatian came first and has no folder of its own. Languages can share a word.
+  const folder = path.join(
+    ...["data/raw/speech", geminiModel, voice],
+    language === "hr" ? "" : language,
+  );
   mkdirSync(folder, { recursive: true });
   const nameOf = (text: string) =>
     createHash("sha1").update(text).digest("hex").slice(0, 12);
@@ -51,7 +59,7 @@ export async function recordWithGemini(texts: string[], voice: string) {
       return { text, file };
     });
     if (clips.length === 0) return;
-    const good = await listen(clips);
+    const good = await listen(clips, language);
     for (const clip of clips) {
       if (good.has(clip)) renameSync(clip.file, fileOf(clip.text));
       else rmSync(clip.file);
@@ -70,7 +78,7 @@ export async function recordWithGemini(texts: string[], voice: string) {
     if (existsSync(path.join(folder, `${name}.wav`))) {
       throw new Error(`${name}.wav is not good enough. Delete it to record it again.`);
     }
-    writeFileSync(path.join(folder, `${name}.wav`), await speak(script, voice));
+    writeFileSync(path.join(folder, `${name}.wav`), await speak(script, voice, language));
     writeFileSync(path.join(folder, `${name}.json`), JSON.stringify(batch));
     await cutBatch(name);
     await sleep(21_000); // the free plan allows 3 requests a minute
@@ -84,7 +92,7 @@ type Clip = { text: string; file: string };
  * Another model writes down the clips in a random order. If a clip was cut in the wrong
  * place, its text is not where we expect it, so the clip is not used.
  */
-async function listen(clips: Clip[]): Promise<Set<Clip>> {
+async function listen(clips: Clip[], language: string): Promise<Set<Clip>> {
   const shuffled = clips
     .map((clip) => ({ clip, order: Math.random() }))
     .sort((a, b) => a.order - b.order)
@@ -104,7 +112,7 @@ async function listen(clips: Clip[]): Promise<Set<Clip>> {
         parts: [
           { inlineData: { mimeType: "audio/mp3", data } },
           {
-            text: "These are Croatian words and sentences in a random order, with a pause after each. Write down exactly what you hear, one item per line, nothing else.",
+            text: `These are ${languages[language].name} words and sentences in a random order, with a pause after each. Write down exactly what you hear, one item per line, nothing else.`,
           },
         ],
       },
@@ -141,14 +149,18 @@ function ffmpeg(...args: string[]) {
   execFileSync("ffmpeg", ["-v", "error", ...args]);
 }
 
-async function speak(text: string, voice: string): Promise<Buffer> {
+async function speak(text: string, voice: string, language: string): Promise<Buffer> {
   const reply = (await request("interactions", {
     model: geminiModel,
     input: [
       {
         type: "user_input",
         content: [
-          { type: "text", text, annotations: [{ type: "speech_metadata", style }] },
+          {
+            type: "text",
+            text,
+            annotations: [{ type: "speech_metadata", style: styleOf(language) }],
+          },
         ],
       },
     ],

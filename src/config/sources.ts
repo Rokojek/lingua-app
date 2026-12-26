@@ -39,7 +39,7 @@ export const sources = [
     url: "https://ai.google.dev/gemini-api/docs/speech-generation",
     license: "Gemini API Terms",
     licenseUrl: "https://ai.google.dev/gemini-api/terms",
-    attribution: "Croatian recordings spoken by Google's computer voices.",
+    attribution: "Croatian and Spanish recordings spoken by Google's computer voices.",
   },
   {
     slug: "linguaapp",

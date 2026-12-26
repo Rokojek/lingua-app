@@ -1,8 +1,8 @@
 /**
  * Speaks every word and sentence and saves small MP3 files to public/media/audio.
- * Croatian uses two Gemini voices, Spanish a local one (Piper), see README.
+ * Languages without a Gemini voice use a local one (Piper), see README.
  * Existing files are kept, files no longer used are removed. Needs ffmpeg.
- * Usage: npm run data:audio -- hr
+ * Usage: npm run data:audio -- hr [female|male]
  */
 import { execFile } from "node:child_process";
 import { existsSync, globSync, mkdirSync, mkdtempSync, rmSync } from "node:fs";
@@ -30,6 +30,7 @@ const MIN_TEMPO = { gemini: 0.8, piper: 0.6 };
 
 const target = getTarget();
 const names = geminiVoices[target.code];
+const onlyVoice = process.argv[3];
 const speeches = [
   ...readWords(target.code).map((word) => wordSpeech(target.code, word)),
   ...readSentences(target.code).map(({ text }) => sentenceSpeech(text)),
@@ -48,13 +49,13 @@ for (const voice of names ? voicesOf(target.code) : [undefined]) {
   speeches.forEach((speech) => wanted.add(fileOf(speech)));
 
   const missing = speeches.filter((speech) => !existsSync(fileOf(speech)));
-  if (missing.length === 0) continue;
+  if (missing.length === 0 || (onlyVoice && voice !== onlyVoice)) continue;
   mkdirSync(path.dirname(fileOf(missing[0])), { recursive: true });
 
   const texts = missing.map(spoken);
   const recordings =
     names && voice
-      ? await recordWithGemini(texts, names[voice]!)
+      ? await recordWithGemini(texts, names[voice]!, target.code)
       : recordWithPiper(texts, rawFile(target.voice!), temp);
 
   const minTempo = names ? MIN_TEMPO.gemini : MIN_TEMPO.piper;

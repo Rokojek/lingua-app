@@ -104,7 +104,7 @@ Później: kolejne pary językowe, prawdziwi native speakerzy, gamifikacja.
 - Prisma przypięta do 7.x (CLI i klient muszą mieć tę samą wersję).
 - W tekstach nie używamy długich pauz.
 - Dwa kursy hiszpańskiego: z polskiego (domyślny) i z angielskiego. Każda nowa treść musi mieć obie wersje.
-- Nagrania ludzi z Tatoeby pomijamy: prawie wszystkie mają licencję NC lub nie mają żadnej. Dźwięk robi Piper (głos davefx, CC0).
+- Nagrania ludzi z Tatoeby pomijamy: prawie wszystkie mają licencję NC lub nie mają żadnej. Dźwięk robią głosy Gemini (niżej). Piper (głos davefx, CC0) zostaje dla języków bez głosu Gemini.
 - Przed Etapem 5: lekcje są odtwarzane od zera przy każdym `db:setup`, więc postęp zapisujemy przy słowach, zdaniach i działach, nie przy lekcjach.
 - Ćwiczenia powstają na bieżąco z materiału lekcji (`src/lib/exercises`), nie są zapisane w bazie. Tabela Exercise została usunięta.
 - Inne poprawne odpowiedzi: pole `accept` (i `acceptEn` dla kursu z angielskiego) w `content/`. Zgłoszenia ucznia zostają na jego urządzeniu, wysyła je sam z Ustawień.
@@ -114,7 +114,8 @@ Później: kolejne pary językowe, prawdziwi native speakerzy, gamifikacja.
 - Bez zdjęć zostają słowa, których nie da się pokazać jednoznacznie (np. syn, córka, brat, siostra).
 - Od 2026-12-24 uczymy chorwackiego (z polskiego i angielskiego), bo będzie tester.
 - Zdania chorwackie są nasze własne (źródło "linguaapp"), bo w Tatoebie jest mało prostych. Podpowiedzi psa to pole `tip` w `content/units`.
-- Głos chorwacki: Gemini Flash-Lite TTS (kobieta Sulafat, mężczyzna Achird), nagrywany z góry skryptem. Darmowy limit to 10 zapytań dziennie, więc jedno zapytanie czyta 40 tekstów, a drugi model sprawdza każdy kawałek. Głosy: `src/config/voices.ts`.
+- Głosy: Gemini Flash-Lite TTS (kobieta Sulafat, mężczyzna Achird, po hiszpańsku na razie tylko Sulafat), nagrywane z góry skryptem. Darmowy limit to 10 zapytań dziennie, więc jedno zapytanie czyta 40 tekstów, a drugi model sprawdza każdy kawałek. Lista: `src/config/voices.ts`.
+- Kolejność nagrań (2026-12-25): najpierw głos kobiecy dla wszystkich tekstów, potem męski. Kobiecy (`mainVoice`) musi być zawsze, a gdzie męskiego jeszcze nie ma, czyta kobiecy.
 - Wygląd: dalmatyńczyk Točka, mapa wysp, flagi. Rysunki w `src/components/art`, kolory w `tokens.css` (`--color-art-*`).
 - Mówienie (Etap 4, pierwsza część): na końcu ćwiczeń zdania na głos, także jako odpowiedź na pytanie psa (`content/talks`). Rozpoznaje je przeglądarka (`src/lib/speech/recognizer.ts`), a gdy nie potrafi, uczeń nagrywa się i porównuje z lektorem. Błąd w mówieniu nic nie kosztuje, można je też pominąć.
 - Gramatyka: jedna zasada na lekcję w `content/grammar/hr.json` (notatka i 6 pytań), pokazywana po słówkach, w ćwiczeniach i w zakładce Gramatyka. Hiszpański ma na razie tylko ściągi działów.

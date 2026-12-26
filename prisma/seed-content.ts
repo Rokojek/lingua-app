@@ -1,6 +1,8 @@
+import { existsSync } from "node:fs";
+import path from "node:path";
 import { courses } from "@/config/courses";
 import { sources as sourceList } from "@/config/sources";
-import { geminiVoices, voicesOf } from "@/config/voices";
+import { geminiVoices, mainVoice, voicesOf } from "@/config/voices";
 import type { Prisma } from "@/generated/prisma/client";
 import {
   audioUrl,
@@ -233,9 +235,14 @@ export async function seedContent(db: Prisma.TransactionClient) {
     const source = sources.get(names ? "gemini-tts" : `piper-${languageCode}`);
     if (!source)
       throw new Error(`No voice for "${languageCode}" in src/config/sources.ts`);
+    const recorded = voicesOf(languageCode).filter(
+      (voice) =>
+        voice === mainVoice ||
+        existsSync(path.join("public", audioUrl(languageCode, speech, voice))),
+    );
     await db.asset.deleteMany({ where: { ...owner, kind: "audio" } });
     await db.asset.createMany({
-      data: (names ? voicesOf(languageCode) : [undefined]).map((voice) => ({
+      data: (names ? recorded : [undefined]).map((voice) => ({
         ...owner,
         ...sourceOf(source.slug),
         kind: "audio",

@@ -71,7 +71,7 @@ without downloading anything. `npm run db:setup` loads it into the database.
 To change or add content (needs about 700 MB of disk space, Git Bash and ffmpeg):
 
 1. `npm run data:download -- hr`, then unpack in `data/raw`: `bzip2 -dk *.tsv.bz2 && tar xjf user_languages.tar.bz2`
-2. Croatian voices need a free `GEMINI_API_KEY` in `.env.local` (10 requests a day; run the audio script again the next day if it stops). The Spanish voice is local, install it once: `py -m venv data/tools/piper && data/tools/piper/Scripts/python -m pip install piper-tts`
+2. The voices need a free `GEMINI_API_KEY` in `.env.local` (10 requests a day; run the audio script again the next day if it stops). A language without a Gemini voice in `src/config/voices.ts` uses a local one, install it once: `py -m venv data/tools/piper && data/tools/piper/Scripts/python -m pip install piper-tts`
 3. Edit `content/units`, then `npm run data:words -- hr`
 4. `npm run data:suggest -- hr` lists matching sentences, put the chosen ones in `content/picks`
 5. `npm run data:sentences -- hr`, `npm run data:audio -- hr`, `npm run db:setup`
